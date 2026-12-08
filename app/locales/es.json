@@ -223,6 +223,26 @@
         "title": "Planos Eléctricos Técnicos",
         "description": "CAD y Documentación",
         "longDescription": "Planos eléctricos técnicos para instalaciones y sistemas."
+      },
+      "adepr_church": {
+        "title": "Iglesia ADEPR Gihundwe",
+        "description": "Instalación eléctrica doméstica",
+        "longDescription": "Instalación eléctrica doméstica para la iglesia ADEPR Gihundwe — uno de los muchos proyectos completados."
+      },
+      "kanzenze_housing": {
+        "title": "Vivienda de Kanzenze",
+        "description": "Vivienda para dos familias – Bugesera",
+        "longDescription": "Instalación eléctrica para una vivienda diseñada para dos familias, ubicada en Kanzenze, Bugesera — un proyecto en vías de finalización."
+      },
+      "gihundwe_lighting": {
+        "title": "Iglesia de Gihundwe – Iluminación y tomas",
+        "description": "Iluminación eléctrica y tomas de corriente",
+        "longDescription": "Instalación de iluminación eléctrica y tomas de corriente en la iglesia de Gihundwe."
+      },
+      "kinazi_motor": {
+        "title": "Planta de yuca de Kinazi – Reparación de motor",
+        "description": "Rebobinado de motor y reparación de correa",
+        "longDescription": "Rebobinado de motor eléctrico y reparación de correa transportadora en la planta de yuca de Kinazi."
       }
     }
   },

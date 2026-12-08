@@ -29,9 +29,18 @@
     "description1": "I work across the full electrical lifecycle — generation, transmission, distribution and all electrical installations, both domestic and industrial. My hands-on experience covers installing electrical power protection systems, technical electrical drawings, pneumatic and hydraulic systems, and electrical automation.",
     "description2": "In industrial work, I control electric motors using star-delta, direct-on-line and forward/reverse methods, and I operate and maintain electric generators and transformers. I also use engineering software including FluidSIM, MATLAB, SOLIDWORKS and TIA Portal. Alongside technical work, I have experience as a teacher.",
     "stats": {
-      "years": { "value": "6+", "label": "Years Experience" },
-      "projects": { "value": "2", "label": "Diplomas Earned" },
-      "taught": { "value": "1", "label": "Year Teaching" }
+      "years": {
+        "value": "6+",
+        "label": "Years Experience"
+      },
+      "projects": {
+        "value": "2",
+        "label": "Diplomas Earned"
+      },
+      "taught": {
+        "value": "1",
+        "label": "Year Teaching"
+      }
     },
     "highlights": {
       "backend": {
@@ -104,21 +113,66 @@
     "subtitle": "Electrical and mechatronics services for domestic and industrial projects.",
     "cta": "Discuss Your Project",
     "list": {
-      "android": { "title": "Domestic Electrical Installation", "description": "Domestic electrical installation covering generation, transmission, distribution and complete household wiring." },
-      "application": { "title": "Industrial Electrical Installation", "description": "Industrial electricity installations and electrical systems for industry." },
-      "web_design": { "title": "Motor Control Systems", "description": "Electric motor control using star-delta, direct-on-line and forward/reverse methods." },
-      "web_dev": { "title": "Electrical Automation", "description": "Installation of electrical automation systems." },
-      "ux": { "title": "Pneumatic & Hydraulic Systems", "description": "Installation of pneumatic and hydraulic systems." },
-      "testing": { "title": "Power Protection Systems", "description": "Installation of electrical power protection systems." },
-      "mobile": { "title": "Generator & Transformer Services", "description": "Operating and maintaining electric generators and transformers." },
-      "security": { "title": "Technical Electrical Drawings", "description": "Technical electrical drawings for installations and systems." },
-      "database": { "title": "Motor Winding & Rewinding", "description": "Winding and rewinding of electrical motors." },
-      "microservices": { "title": "Mechatronics Systems Design", "description": "Mechatronics system design and simulation using FluidSIM, MATLAB and SOLIDWORKS." },
-      "api_gateway": { "title": "Automation Programming", "description": "Automation programming and configuration with TIA Portal." },
-      "email": { "title": "System Analysis", "description": "Analysis of electrical and mechatronics systems." },
-      "sms": { "title": "Problem Solving", "description": "Technical problem-solving for electrical installations and equipment." },
-      "payment": { "title": "Teaching & Training", "description": "Teaching electrical and technical subjects." },
-      "ai": { "title": "Electrical Maintenance", "description": "Maintenance of electrical generators, transformers and motor systems." }
+      "android": {
+        "title": "Domestic Electrical Installation",
+        "description": "Domestic electrical installation covering generation, transmission, distribution and complete household wiring."
+      },
+      "application": {
+        "title": "Industrial Electrical Installation",
+        "description": "Industrial electricity installations and electrical systems for industry."
+      },
+      "web_design": {
+        "title": "Motor Control Systems",
+        "description": "Electric motor control using star-delta, direct-on-line and forward/reverse methods."
+      },
+      "web_dev": {
+        "title": "Electrical Automation",
+        "description": "Installation of electrical automation systems."
+      },
+      "ux": {
+        "title": "Pneumatic & Hydraulic Systems",
+        "description": "Installation of pneumatic and hydraulic systems."
+      },
+      "testing": {
+        "title": "Power Protection Systems",
+        "description": "Installation of electrical power protection systems."
+      },
+      "mobile": {
+        "title": "Generator & Transformer Services",
+        "description": "Operating and maintaining electric generators and transformers."
+      },
+      "security": {
+        "title": "Technical Electrical Drawings",
+        "description": "Technical electrical drawings for installations and systems."
+      },
+      "database": {
+        "title": "Motor Winding & Rewinding",
+        "description": "Winding and rewinding of electrical motors."
+      },
+      "microservices": {
+        "title": "Mechatronics Systems Design",
+        "description": "Mechatronics system design and simulation using FluidSIM, MATLAB and SOLIDWORKS."
+      },
+      "api_gateway": {
+        "title": "Automation Programming",
+        "description": "Automation programming and configuration with TIA Portal."
+      },
+      "email": {
+        "title": "System Analysis",
+        "description": "Analysis of electrical and mechatronics systems."
+      },
+      "sms": {
+        "title": "Problem Solving",
+        "description": "Technical problem-solving for electrical installations and equipment."
+      },
+      "payment": {
+        "title": "Teaching & Training",
+        "description": "Teaching electrical and technical subjects."
+      },
+      "ai": {
+        "title": "Electrical Maintenance",
+        "description": "Maintenance of electrical generators, transformers and motor systems."
+      }
     }
   },
   "projects": {
@@ -169,6 +223,26 @@
         "title": "Technical Electrical Drawings",
         "description": "CAD & Documentation",
         "longDescription": "Technical electrical drawings for installations and systems."
+      },
+      "adepr_church": {
+        "title": "ADEPR Gihundwe Church",
+        "description": "Domestic Electrical Installation",
+        "longDescription": "Domestic electrical installation for the ADEPR Gihundwe church — one of many projects completed."
+      },
+      "kanzenze_housing": {
+        "title": "Kanzenze Housing Unit",
+        "description": "Two-Family Housing – Bugesera",
+        "longDescription": "Electrical installation for a housing unit designed for two families, located in Kanzenze, Bugesera — a project nearing completion."
+      },
+      "gihundwe_lighting": {
+        "title": "Gihundwe Church – Lighting & Sockets",
+        "description": "Electrical Lighting & Power Sockets",
+        "longDescription": "Installation of electrical lighting and power sockets at Gihundwe church."
+      },
+      "kinazi_motor": {
+        "title": "Kinazi Cassava Plant – Motor Repair",
+        "description": "Motor Rewinding & Conveyor Belt Fix",
+        "longDescription": "Electrical motor rewinding and conveyor belt repair at the Kinazi cassava plant."
       }
     }
   },
@@ -333,7 +407,28 @@
     "activity_desc": "days with activity",
     "legend_less": "Less",
     "legend_more": "More",
-    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-    "days": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "days": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ]
   }
 }

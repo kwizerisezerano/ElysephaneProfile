@@ -223,6 +223,26 @@
         "title": "Schémas électriques techniques",
         "description": "CAO et documentation",
         "longDescription": "Schémas électriques techniques pour les installations et les systèmes."
+      },
+      "adepr_church": {
+        "title": "Église ADEPR Gihundwe",
+        "description": "Installation électrique domestique",
+        "longDescription": "Installation électrique domestique pour l'église ADEPR Gihundwe — l'un des nombreux projets réalisés."
+      },
+      "kanzenze_housing": {
+        "title": "Unité résidentielle de Kanzenze",
+        "description": "Logement pour deux familles – Bugesera",
+        "longDescription": "Installation électrique pour une unité résidentielle conçue pour deux familles, située à Kanzenze, Bugesera — un projet en voie d'achèvement."
+      },
+      "gihundwe_lighting": {
+        "title": "Église de Gihundwe – Éclairage et prises",
+        "description": "Éclairage électrique et prises de courant",
+        "longDescription": "Installation d'éclairage électrique et de prises de courant à l'église de Gihundwe."
+      },
+      "kinazi_motor": {
+        "title": "Usine de manioc de Kinazi – Réparation moteur",
+        "description": "Rebobinage moteur et réparation courroie",
+        "longDescription": "Rebobinage de moteur électrique et réparation de courroie transporteuse à l'usine de manioc de Kinazi."
       }
     }
   },

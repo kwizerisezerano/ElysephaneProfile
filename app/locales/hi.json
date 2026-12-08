@@ -223,6 +223,26 @@
         "title": "तकनीकी विद्युत आरेख",
         "description": "CAD और दस्तावेज़ीकरण",
         "longDescription": "प्रतिष्ठानों और प्रणालियों के लिए तकनीकी विद्युत आरेख।"
+      },
+      "adepr_church": {
+        "title": "ADEPR Gihundwe चर्च",
+        "description": "घरेलू विद्युत स्थापना",
+        "longDescription": "ADEPR Gihundwe चर्च के लिए घरेलू विद्युत स्थापना — कई पूरी की गई परियोजनाओं में से एक।"
+      },
+      "kanzenze_housing": {
+        "title": "Kanzenze आवासीय इकाई",
+        "description": "दो परिवारों के लिए आवास – Bugesera",
+        "longDescription": "Kanzenze, Bugesera में स्थित दो परिवारों के लिए बनाई गई आवासीय इकाई के लिए विद्युत स्थापना — पूरी होने वाली परियोजना।"
+      },
+      "gihundwe_lighting": {
+        "title": "Gihundwe चर्च – लाइटिंग और सॉकेट",
+        "description": "विद्युत लाइटिंग और पावर सॉकेट",
+        "longDescription": "Gihundwe चर्च में विद्युत लाइटिंग और पावर सॉकेट की स्थापना।"
+      },
+      "kinazi_motor": {
+        "title": "Kinazi कैसावा संयंत्र – मोटर मरम्मत",
+        "description": "मोटर रिवाइंडिंग और कन्वेयर बेल्ट मरम्मत",
+        "longDescription": "Kinazi कैसावा संयंत्र में विद्युत मोटर रिवाइंडिंग और कन्वेयर बेल्ट मरम्मत।"
       }
     }
   },

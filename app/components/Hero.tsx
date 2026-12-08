@@ -1,6 +1,6 @@
 'use client'
 
-import { Mail, ChevronDown, Zap, MessageCircle, Download, Eye } from 'lucide-react'
+import { Mail, ChevronDown, Zap, MessageCircle } from 'lucide-react'
 import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
 
@@ -68,34 +68,6 @@ export default function Hero() {
                 {t('hero.cta')}
               </a>
 
-              {/* Download Resume - saves the PDF in place */}
-              <a
-                href="/resume.pdf"
-                download="MFITIMANA-ELYSEPHANE-Resume.pdf"
-                className={`flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center ${
-                  isDark
-                    ? 'glass text-white hover:border-primary-500/50'
-                    : 'bg-white border border-gray-200 text-gray-900 hover:border-primary-500/50 shadow-sm'
-                }`}
-              >
-                <Download className="w-4 h-4" />
-                {t('hero.download_resume')}
-              </a>
-
-              {/* View Resume - opens the PDF in a new tab */}
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center ${
-                  isDark
-                    ? 'glass text-white hover:border-primary-500/50'
-                    : 'bg-white border border-gray-200 text-gray-900 hover:border-primary-500/50 shadow-sm'
-                }`}
-              >
-                <Eye className="w-4 h-4" />
-                {t('hero.view_resume')}
-              </a>
             </div>
 
             {/* Social Links */}

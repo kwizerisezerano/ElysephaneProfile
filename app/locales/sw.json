@@ -223,6 +223,26 @@
         "title": "Michoro ya Kiufundi ya Umeme",
         "description": "CAD na Nyaraka",
         "longDescription": "Michoro ya kiufundi ya umeme kwa ufungaji na mifumo."
+      },
+      "adepr_church": {
+        "title": "Kanisa la ADEPR Gihundwe",
+        "description": "Usakinishaji wa umeme wa nyumbani",
+        "longDescription": "Usakinishaji wa umeme wa nyumbani kwa kanisa la ADEPR Gihundwe — moja ya miradi mingi iliyokamilika."
+      },
+      "kanzenze_housing": {
+        "title": "Kituo cha Makazi cha Kanzenze",
+        "description": "Makazi ya Familia Mbili – Bugesera",
+        "longDescription": "Usakinishaji wa umeme kwa jengo la makazi lililoundwa kwa ajili ya familia mbili, lililo Kanzenze, Bugesera — mradi unaokaribia kukamilika."
+      },
+      "gihundwe_lighting": {
+        "title": "Kanisa la Gihundwe – Taa na Soketi",
+        "description": "Taa za Umeme na Soketi za Umeme",
+        "longDescription": "Usakinishaji wa taa za umeme na soketi za umeme kanisani Gihundwe."
+      },
+      "kinazi_motor": {
+        "title": "Kiwanda cha Mihogo cha Kinazi – Ukarabati wa Injini",
+        "description": "Kusokota Upya Injini na Ukanda",
+        "longDescription": "Kusokota upya injini ya umeme na ukarabati wa mkanda wa kusafirisha kiwandani mwa mihogo cha Kinazi."
       }
     }
   },
