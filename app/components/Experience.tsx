@@ -38,7 +38,7 @@ export default function Experience() {
       location: t('experience.items.muhura_teach.location'),
       period: t('experience.items.muhura_teach.period'),
       description: t('experience.items.muhura_teach.description'),
-      skills: [t('experience.skill_tags.teaching'), t('experience.skill_tags.networking'), t('experience.skill_tags.programming_basics')],
+      skills: [t('experience.skill_tags.teaching'), t('experience.skill_tags.code_teaching'), t('experience.skill_tags.software_engineering'), t('experience.skill_tags.postgresql'), t('experience.skill_tags.programming_basics')],
     },
   ]
 
