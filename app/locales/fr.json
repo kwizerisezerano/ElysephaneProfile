@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Accueil",
-    "home_name": "MFITIMANA ELYSEPHANE",
+    "home_name": "ELYSEPHANE",
     "about": "À propos",
     "skills": "Compétences",
     "services": "Services",
@@ -14,8 +14,8 @@
   },
   "hero": {
     "badge": "Technicien en électricité et en mécatronique",
-    "greeting": "ELYSEPHANE",
-    "surname": "MFITIMANA",
+    "greeting": "MFITIMANA",
+    "surname": "ELYSEPHANE",
     "description": "Technicien en électricité et en mécatronique titulaire d'un diplôme d'Advanced en technologie de la mécatronique. Spécialisé dans l'installation électrique domestique et industrielle, les systèmes de commande de moteurs, l'automatisation électrique, les systèmes pneumatiques et hydrauliques, et les schémas électriques techniques.",
     "cta": "À propos de moi",
     "scroll": "Faire défiler",
@@ -243,6 +243,26 @@
         "title": "Usine de manioc de Kinazi – Réparation moteur",
         "description": "Rebobinage moteur et réparation courroie",
         "longDescription": "Rebobinage de moteur électrique et réparation de courroie transporteuse à l'usine de manioc de Kinazi."
+      },
+      "traffic_lights": {
+        "title": "Formation à l'installation de feux de circulation",
+        "description": "Instruction de stagiaires",
+        "longDescription": "Enseignement aux stagiaires de l'installation de feux de circulation."
+      },
+      "server_robot": {
+        "title": "Restaurant Robot Serveur",
+        "description": "Projet de fin d’études",
+        "longDescription": "Restaurant robot serveur — projet de fin d’études en mécatronique."
+      },
+      "piping_junction": {
+        "title": "Tuyauterie et boîtiers de jonction",
+        "description": "Préparation d'installation électrique",
+        "longDescription": "Tuyauterie et fixation de boîtiers de jonction aux murs pour préparer l'installation de lumières et de prises de courant."
+      },
+      "pump_maintenance": {
+        "title": "Maintenance de pompe électrique",
+        "description": "Maintenance de pompe",
+        "longDescription": "Maintenance de pompes électriques."
       }
     }
   },

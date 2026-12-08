@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { ExternalLink, Github, ArrowUpRight, Star, Store, BarChart3 } from 'lucide-react'
+import { ArrowUpRight, Star, Store, BarChart3 } from 'lucide-react'
 import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
 
@@ -72,6 +72,46 @@ export default function Projects() {
       longDescription: t('projects.items.kinazi_motor.longDescription'),
       image: '/videos/two.jpeg',
       tags: ['Motor Rewinding', 'Conveyor Belt', 'Kinazi'],
+      link: '#',
+      featured: true
+    },
+    {
+      id: 6,
+      title: t('projects.items.traffic_lights.title'),
+      description: t('projects.items.traffic_lights.description'),
+      longDescription: t('projects.items.traffic_lights.longDescription'),
+      image: '/videos/four.mp4',
+      tags: ['Traffic Lights', 'Training', 'Installation'],
+      link: '#',
+      featured: true
+    },
+    {
+      id: 7,
+      title: t('projects.items.server_robot.title'),
+      description: t('projects.items.server_robot.description'),
+      longDescription: t('projects.items.server_robot.longDescription'),
+      image: '/videos/five.mp4',
+      tags: ['Robotics', 'Restaurant', 'Final Year Project'],
+      link: '#',
+      featured: true
+    },
+    {
+      id: 8,
+      title: t('projects.items.piping_junction.title'),
+      description: t('projects.items.piping_junction.description'),
+      longDescription: t('projects.items.piping_junction.longDescription'),
+      image: '/videos/six.mp4',
+      tags: ['Piping', 'Junction Boxes', 'Electrical Installation'],
+      link: '#',
+      featured: true
+    },
+    {
+      id: 9,
+      title: t('projects.items.pump_maintenance.title'),
+      description: t('projects.items.pump_maintenance.description'),
+      longDescription: t('projects.items.pump_maintenance.longDescription'),
+      image: '/videos/seven.mp4',
+      tags: ['Pump Maintenance', 'Electrical', 'Repair'],
       link: '#',
       featured: true
     }
@@ -162,28 +202,6 @@ export default function Projects() {
                   <h3 className={`text-xl font-bold group-hover:text-primary-400 transition-colors ${isDark ? 'text-white' : 'text-gray-900'}`}>
                     {project.title}
                   </h3>
-                  <div className="flex gap-2">
-                    {project.github && (
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={`p-2 rounded-lg transition-all ${isDark ? 'bg-dark-700 hover:bg-primary-500/20 text-primary-400 hover:text-primary-300' : 'bg-gray-100 hover:bg-primary-100 text-primary-600 hover:text-primary-700'}`}
-                        aria-label="View GitHub"
-                      >
-                        <Github className="w-4 h-4" />
-                      </a>
-                    )}
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`p-2 rounded-lg transition-all ${isDark ? 'bg-dark-700 hover:bg-primary-500/20 text-primary-400 hover:text-primary-300' : 'bg-gray-100 hover:bg-primary-100 text-primary-600 hover:text-primary-700'}`}
-                      aria-label="Visit Website"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
-                  </div>
                 </div>
 
                 <p className={`text-sm font-medium mb-2 ${isDark ? 'text-primary-400' : 'text-primary-600'}`}>

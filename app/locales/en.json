@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Home",
-    "home_name": "MFITIMANA ELYSEPHANE",
+    "home_name": "ELYSEPHANE",
     "about": "About",
     "skills": "Skills",
     "services": "Services",
@@ -14,8 +14,8 @@
   },
   "hero": {
     "badge": "Electrical & Mechatronics Technician",
-    "greeting": "ELYSEPHANE",
-    "surname": "MFITIMANA",
+    "greeting": "MFITIMANA",
+    "surname": "ELYSEPHANE",
     "description": "Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology. Specialized in domestic and industrial electrical installation, motor control systems, electrical automation, pneumatic and hydraulic systems, and technical electrical drawings.",
     "cta": "About Me",
     "scroll": "Scroll down",
@@ -243,6 +243,26 @@
         "title": "Kinazi Cassava Plant – Motor Repair",
         "description": "Motor Rewinding & Conveyor Belt Fix",
         "longDescription": "Electrical motor rewinding and conveyor belt repair at the Kinazi cassava plant."
+      },
+      "traffic_lights": {
+        "title": "Traffic Light Installation Training",
+        "description": "Trainee Instruction",
+        "longDescription": "Teaching trainees how to install traffic lights."
+      },
+      "server_robot": {
+        "title": "Server Robot Restaurant",
+        "description": "Final Year Project",
+        "longDescription": "Server robot restaurant — final year mechatronics project."
+      },
+      "piping_junction": {
+        "title": "Piping & Junction Boxes",
+        "description": "Electrical Installation Prep",
+        "longDescription": "Piping and fixing junction boxes on walls to prepare the installation of lights and power sockets."
+      },
+      "pump_maintenance": {
+        "title": "Electrical Pump Maintenance",
+        "description": "Pump Maintenance",
+        "longDescription": "Maintenance of electrical pumps."
       }
     }
   },

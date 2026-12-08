@@ -33,7 +33,7 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Column - Text */}
           <div className="text-center lg:text-left">
             {/* Badge */}
@@ -43,8 +43,8 @@ export default function Hero() {
             </div>
 
             {/* Name */}
-            <h1 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 animate-slide-up">
-              <span className={isDark ? 'text-white' : 'text-gray-900'}>{t('hero.greeting')}</span>
+            <h1 className="text-[clamp(1.6rem,7vw,3.75rem)] font-bold mb-4 animate-slide-up whitespace-nowrap leading-tight">
+              <span className={isDark ? 'text-white' : 'text-gray-900'}>{t('hero.greeting')}</span>{' '}
               <span className="text-gradient-volt">{t('hero.surname')}</span>
             </h1>
 
@@ -95,12 +95,12 @@ export default function Hero() {
           </div>
 
           {/* Right Column - Profile Image */}
-          <div className="flex justify-center lg:justify-end order-first lg:order-last mb-8 lg:mb-0">
+          <div className="flex justify-center lg:justify-end order-last lg:order-none mb-8 lg:mb-0">
             <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
               {/* Glow Effect */}
               <div className="absolute inset-0 bg-primary-500/20 rounded-full blur-3xl scale-110" />
               {/* Image Container */}
-              <div className="relative w-48 h-48 xs:w-56 xs:h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-full overflow-hidden glass border-2 border-primary-500/20">
+              <div className="relative w-40 h-40 xs:w-44 xs:h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-64 lg:h-64 xl:w-72 xl:h-72 rounded-full overflow-hidden glass border-2 border-primary-500/20">
                 {/* Profile Image */}
                 <img 
                   src="/profile.png" 

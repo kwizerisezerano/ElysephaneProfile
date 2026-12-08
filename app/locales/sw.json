@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Nyumbani",
-    "home_name": "MFITIMANA ELYSEPHANE",
+    "home_name": "ELYSEPHANE",
     "about": "Kuhusu",
     "skills": "Ujuzi",
     "services": "Huduma",
@@ -14,8 +14,8 @@
   },
   "hero": {
     "badge": "Fundi wa Umeme na Mikmekaniki",
-    "greeting": "ELYSEPHANE",
-    "surname": "MFITIMANA",
+    "greeting": "MFITIMANA",
+    "surname": "ELYSEPHANE",
     "description": "Fundi wa Umeme na Mikmekaniki mwenye Diploma ya Juu ya Teknolojia ya Mikmekaniki. Amerelewa katika ufungaji wa umeme wa nyumbani na viwandani, mifumo ya udhibiti wa injini, otomatiki ya umeme, mifumo ya pneumatiki na hidrauliki, na michoro ya kiufundi ya umeme.",
     "cta": "Kuhusu Mimi",
     "scroll": "Sogeza chini",
@@ -243,6 +243,26 @@
         "title": "Kiwanda cha Mihogo cha Kinazi – Ukarabati wa Injini",
         "description": "Kusokota Upya Injini na Ukanda",
         "longDescription": "Kusokota upya injini ya umeme na ukarabati wa mkanda wa kusafirisha kiwandani mwa mihogo cha Kinazi."
+      },
+      "traffic_lights": {
+        "title": "Mafunzo ya Usakinishaji wa Taa za Trafiki",
+        "description": "Mafunzo ya Wanafunzi",
+        "longDescription": "Kufundisha wanafunzi jinsi ya kusakinisha taa za trafiki."
+      },
+      "server_robot": {
+        "title": "Mgahawa wa Roboti Mhudumu",
+        "description": "Mradi wa Mwaka wa Mwisho",
+        "longDescription": "Mgahawa wa roboti mhudumu — mradi wa mwisho wa mekatroniki."
+      },
+      "piping_junction": {
+        "title": "Bomba na Masanduku ya Muunganisho",
+        "description": "Maandalizi ya Usakinishaji wa Umeme",
+        "longDescription": "Kufunga bomba na masanduku ya muunganisho kwenye kuta kuandaa usakinishaji wa taa na soketi za umeme."
+      },
+      "pump_maintenance": {
+        "title": "Matengenezo ya Pampu ya Umeme",
+        "description": "Matengenezo ya Pampu",
+        "longDescription": "Matengenezo ya pampu za umeme."
       }
     }
   },

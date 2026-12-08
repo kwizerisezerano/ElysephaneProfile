@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Inicio",
-    "home_name": "MFITIMANA ELYSEPHANE",
+    "home_name": "ELYSEPHANE",
     "about": "Acerca de",
     "skills": "Habilidades",
     "services": "Servicios",
@@ -14,8 +14,8 @@
   },
   "hero": {
     "badge": "Técnico en Electricidad y Mecatrónica",
-    "greeting": "ELYSEPHANE",
-    "surname": "MFITIMANA",
+    "greeting": "MFITIMANA",
+    "surname": "ELYSEPHANE",
     "description": "Técnico en Electricidad y Mecatrónica con Diploma Avanzado en Tecnología Mecatrónica. Especializado en instalación eléctrica doméstica e industrial, sistemas de control de motores, automatización eléctrica, sistemas neumáticos e hidráulicos, y planos eléctricos técnicos.",
     "cta": "Acerca de mí",
     "scroll": "Desplázate hacia abajo",
@@ -243,6 +243,26 @@
         "title": "Planta de yuca de Kinazi – Reparación de motor",
         "description": "Rebobinado de motor y reparación de correa",
         "longDescription": "Rebobinado de motor eléctrico y reparación de correa transportadora en la planta de yuca de Kinazi."
+      },
+      "traffic_lights": {
+        "title": "Formación en instalación de semáforos",
+        "description": "Instrucción de aprendices",
+        "longDescription": "Enseñanza a aprendices sobre la instalación de semáforos."
+      },
+      "server_robot": {
+        "title": "Restaurante Robot Servidor",
+        "description": "Proyecto de fin de curso",
+        "longDescription": "Restaurante robot servidor — proyecto de fin de curso de mecatrónica."
+      },
+      "piping_junction": {
+        "title": "Tuberías y cajas de derivación",
+        "description": "Preparación de instalación eléctrica",
+        "longDescription": "Tuberías y fijación de cajas de derivación en paredes para preparar la instalación de luces y tomas de corriente."
+      },
+      "pump_maintenance": {
+        "title": "Mantenimiento de bomba eléctrica",
+        "description": "Mantenimiento de bomba",
+        "longDescription": "Mantenimiento de bombas eléctricas."
       }
     }
   },
