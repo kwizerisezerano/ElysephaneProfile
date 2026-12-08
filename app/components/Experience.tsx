@@ -13,11 +13,11 @@ export default function Experience() {
     // Work Experience
     {
       type: 'work',
-      title: t('experience.items.qonics.title'),
-      company: t('experience.items.qonics.company'),
-      location: t('experience.items.qonics.location'),
-      period: t('experience.items.qonics.period'),
-      description: t('experience.items.qonics.description'),
+      title: t('experience.items.electrical_technician.title'),
+      company: t('experience.items.electrical_technician.company'),
+      location: t('experience.items.electrical_technician.location'),
+      period: t('experience.items.electrical_technician.period'),
+      description: t('experience.items.electrical_technician.description'),
       skills: [
         t('experience.skill_tags.golang'),
         t('experience.skill_tags.microservices'),

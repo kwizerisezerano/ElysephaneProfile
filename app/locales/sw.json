@@ -9,7 +9,6 @@
     "experience": "Uzoefu",
     "education": "Elimu",
     "certificates": "Vyeti",
-    "contributions": "Michango",
     "contact": "Wasiliana Nasi"
   },
   "hero": {
@@ -18,9 +17,7 @@
     "surname": "ELYSEPHANE",
     "description": "Fundi wa Umeme na Mikmekaniki mwenye Diploma ya Juu ya Teknolojia ya Mikmekaniki. Amerelewa katika ufungaji wa umeme wa nyumbani na viwandani, mifumo ya udhibiti wa injini, otomatiki ya umeme, mifumo ya pneumatiki na hidrauliki, na michoro ya kiufundi ya umeme.",
     "cta": "Kuhusu Mimi",
-    "scroll": "Sogeza chini",
-    "download_resume": "Pakua Wasifu",
-    "view_resume": "Tazama Wasifu"
+    "scroll": "Sogeza chini"
   },
   "about": {
     "title": "Kuhusu",
@@ -176,54 +173,9 @@
     }
   },
   "projects": {
-    "title": "Miradi",
-    "title_highlight": "Muhimu",
-    "other_title": "Miradi",
-    "other_title_highlight": "Mingine",
     "featured_badge": "Iliyoangaziwa",
     "cta_discuss": "Jadili Mradi",
-    "cta_github": "Wasiliana Nami",
     "items": {
-      "leazi": {
-        "title": "Ufungaji wa Umeme wa Nyumbani",
-        "description": "Uunganishaji Kamili wa Nyumba",
-        "longDescription": "Kazi ya ufungaji wa umeme wa nyumbani inayohusu mizunguko ya nyumba na mifumo ya umeme."
-      },
-      "geco": {
-        "title": "Ufungaji wa Umeme wa Viwandani",
-        "description": "Mifumo ya Umeme ya Viwandani",
-        "longDescription": "Ufungaji wa umeme wa viwandani na kazi ya mifumo ya umeme."
-      },
-      "tmis": {
-        "title": "Mifumo ya Udhibiti wa Injini",
-        "description": "Star-Delta, DOL na Mbele/Nyuma",
-        "longDescription": "Udhibiti wa injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma."
-      },
-      "menya": {
-        "title": "Otomatiki ya Umeme",
-        "description": "Mifumo ya Otomatiki",
-        "longDescription": "Ufungaji wa mifumo ya otomatiki ya umeme."
-      },
-      "marketspot": {
-        "title": "Mifumo ya Pneumatiki na Hidrauliki",
-        "description": "Ufungaji wa Nguvu ya Maji",
-        "longDescription": "Ufungaji wa mifumo ya pneumatiki na hidrauliki."
-      },
-      "smartmarket": {
-        "title": "Kazi ya Jenereta na Transfoma",
-        "description": "Uendeshaji na Matengenezo",
-        "longDescription": "Uendeshaji na matengenezo ya jenereta na transfoma za umeme."
-      },
-      "tontinehub": {
-        "title": "Upangaji na Kupangua Injini",
-        "description": "Kazi ya Injini ya Umeme",
-        "longDescription": "Upangaji na kupangua injini za umeme."
-      },
-      "elverbuena": {
-        "title": "Michoro ya Kiufundi ya Umeme",
-        "description": "CAD na Nyaraka",
-        "longDescription": "Michoro ya kiufundi ya umeme kwa ufungaji na mifumo."
-      },
       "adepr_church": {
         "title": "Kanisa la ADEPR Gihundwe",
         "description": "Usakinishaji wa umeme wa nyumbani",
@@ -284,11 +236,7 @@
       "programming": "TIA Portal",
       "it_systems": "Mikmekaniki",
       "database_management": "Usanifu wa Mifumo",
-      "education": "Elimu",
       "code_teaching": "Mafunzo ya Kiufundi",
-      "software_development": "FluidSIM",
-      "database": "MATLAB",
-      "teamwork": "Kazi ya Pamoja",
       "golang": "SOLIDWORKS",
       "docker": "CAD",
       "postgresql": "Michoro ya Umeme",
@@ -296,12 +244,10 @@
       "microservices": "Udhibiti wa Injini",
       "rest_api": "Star-Delta",
       "krakend": "Direct-On-Line",
-      "api_gateway": "Mbele/Nyuma",
-      "java": "Jenereta",
-      "flutter": "Transfoma"
+      "api_gateway": "Mbele/Nyuma"
     },
     "items": {
-      "qonics": {
+      "electrical_technician": {
         "title": "Fundi wa Umeme",
         "company": "",
         "location": "",
@@ -322,50 +268,12 @@
         "period": "Daraja: A",
         "description": "Nilikamilisha Diploma A2 ya Umeme wa Viwandani kwa misingi imara ya ufungaji wa nyumbani na viwandani, upangaji na kupangua injini za umeme, kuendesha na kutunza jenereta za umeme, pamoja na ujuzi wa utatuzi wa matatizo na uchambuzi wa mifumo kupitia miradi ya vitendo na kazi ya pamoja."
       },
-      "muhura_study": {
-        "title": "Umeme na Mikmekaniki",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      },
       "muhura_teach": {
         "title": "Mwalimu",
         "company": "Mibirizi Saint-Augustin TSS",
         "location": "Gashonga Sector, Rusizi District, Rwanda",
         "period": "2024 – 2025",
         "description": "Alifundisha masomo ya umeme na mekatroniki (2024 – 2025): usakinishaji wa mifumo ya ulinzi wa umeme (vifaa vya kukata umeme, bezia, RCD, SPD na ardhi), michoro ya kiufundi ya umeme (mipangilio ya mzunguko na mbinu za kuanzisha injini kama direct-on-line, mbele/nyuma, star-delta na auto-transformer, pamoja na ubunifu kwa SOLIDWORKS na AutoCAD), usakinishaji wa mifumo ya pneumatiki na hidroliki, na otomatiki ya umeme — kubadilisha shughuli za mwongozo kuwa mifumo ya kiotomatiki."
-      },
-      "bright": {
-        "title": "",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      }
-    },
-    "documents": {
-      "title": "Diploma na Nyaraka",
-      "view": "Tazama Hati",
-      "items": {
-        "advanced_diploma": {
-          "title": "Diploma ya Juu ya Teknolojia ya Mikmekaniki",
-          "issuer": "RP Tumba",
-          "meta": "Daraja la Kwanza ya Juu",
-          "description": "Nilikamilisha Diploma ya Juu ya Teknolojia ya Mikmekaniki kwa Daraja la Kwanza ya Juu, ikifunika mifumo ya mikmekaniki, programu na utatuzi wa kiufundi wa matatizo."
-        },
-        "secondary_diploma": {
-          "title": "Diploma A2 ya Umeme wa Viwandani",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Daraja: A",
-          "description": "Nilikamilisha Diploma A2 ya Umeme wa Viwandani kwa misingi imara ya ufungaji, upangaji wa injini na matengenezo ya jenereta."
-        },
-        "transcript": {
-          "title": "Rekodi ya Masomo ya Umeme wa Viwandani",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Rekodi ya Kitaaluma",
-          "description": "Rekodi rasmi ya masomo inayoorodhesha moduli, mikopo na matokeo ya programu ya Umeme wa Viwandani."
-        }
       }
     }
   },
@@ -407,48 +315,5 @@
     "get_in_touch": "Wasiliana Nasi",
     "back_to_top": "Rudi juu",
     "copyright": "© {year} MFITIMANA ELYSEPHANE. Imetengenezwa kwa Moyo na msimbo."
-  },
-  "github": {
-    "stats": "Takwimu",
-    "total_year": "Jumla ya michango katika {year}",
-    "total_all_time": "Jumla ya michango (wakati wote)",
-    "view_profile": "Tazama Wasifu",
-    "loading": "Inapakia...",
-    "error_load": "Hitilafu: Imeshindwa kupakia data ya GitHub. Tafadhali angalia tokeni na jina lako la mtumiaji.",
-    "error_token": "Hakuna tokeni ya GitHub iliyopatikana kwenye vigezo vya mazingira.",
-    "stats_labels": {
-      "total": "Jumla",
-      "active_days": "Siku amilifu",
-      "longest_streak": "Mfululizo mrefu zaidi",
-      "best_day": "Siku bora",
-      "days": "siku"
-    },
-    "contribution_rate": "Kiwango cha Mchango",
-    "activity_desc": "siku zenye shughuli",
-    "legend_less": "Kidogo",
-    "legend_more": "Zaidi",
-    "months": [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "Mei",
-      "Jun",
-      "Jul",
-      "Ago",
-      "Sep",
-      "Okt",
-      "Nov",
-      "Des"
-    ],
-    "days": [
-      "Jumapili",
-      "Jumatatu",
-      "Jumanne",
-      "Jumatano",
-      "Alhamisi",
-      "Ijumaa",
-      "Jumamosi"
-    ]
   }
 }

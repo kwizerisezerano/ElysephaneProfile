@@ -9,7 +9,6 @@
     "experience": "Expérience",
     "education": "Formation",
     "certificates": "Certificats",
-    "contributions": "Contributions",
     "contact": "Me contacter"
   },
   "hero": {
@@ -18,9 +17,7 @@
     "surname": "ELYSEPHANE",
     "description": "Technicien en électricité et en mécatronique titulaire d'un diplôme d'Advanced en technologie de la mécatronique. Spécialisé dans l'installation électrique domestique et industrielle, les systèmes de commande de moteurs, l'automatisation électrique, les systèmes pneumatiques et hydrauliques, et les schémas électriques techniques.",
     "cta": "À propos de moi",
-    "scroll": "Faire défiler",
-    "download_resume": "Télécharger le CV",
-    "view_resume": "Voir le CV"
+    "scroll": "Faire défiler"
   },
   "about": {
     "title": "À propos",
@@ -176,54 +173,9 @@
     }
   },
   "projects": {
-    "title": "Projets",
-    "title_highlight": "phare",
-    "other_title": "Autres",
-    "other_title_highlight": "projets",
     "featured_badge": "En vedette",
     "cta_discuss": "Discuter du projet",
-    "cta_github": "Me contacter",
     "items": {
-      "leazi": {
-        "title": "Installation électrique domestique",
-        "description": "Câblage domestique complet",
-        "longDescription": "Travaux d'installation électrique domestique couvrant les circuits domestiques et les systèmes électriques."
-      },
-      "geco": {
-        "title": "Installation électrique industrielle",
-        "description": "Systèmes de puissance industrielle",
-        "longDescription": "Travaux d'installation électrique industrielle et de systèmes électriques."
-      },
-      "tmis": {
-        "title": "Systèmes de commande de moteurs",
-        "description": "Étoile-triangle, DOL et avant/arrière",
-        "longDescription": "Commande de moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière."
-      },
-      "menya": {
-        "title": "Automatisation électrique",
-        "description": "Systèmes d'automatisation",
-        "longDescription": "Installation de systèmes d'automatisation électrique."
-      },
-      "marketspot": {
-        "title": "Systèmes pneumatiques et hydrauliques",
-        "description": "Installation de systèmes hydrauliques",
-        "longDescription": "Installation de systèmes pneumatiques et hydrauliques."
-      },
-      "smartmarket": {
-        "title": "Travaux sur générateurs et transformateurs",
-        "description": "Exploitation et maintenance",
-        "longDescription": "Exploitation et maintenance des générateurs et des transformateurs électriques."
-      },
-      "tontinehub": {
-        "title": "Bobinage et rebobinage de moteurs",
-        "description": "Travaux sur moteurs électriques",
-        "longDescription": "Bobinage et rebobinage de moteurs électriques."
-      },
-      "elverbuena": {
-        "title": "Schémas électriques techniques",
-        "description": "CAO et documentation",
-        "longDescription": "Schémas électriques techniques pour les installations et les systèmes."
-      },
       "adepr_church": {
         "title": "Église ADEPR Gihundwe",
         "description": "Installation électrique domestique",
@@ -284,11 +236,7 @@
       "programming": "TIA Portal",
       "it_systems": "Mécatronique",
       "database_management": "Conception de systèmes",
-      "education": "Formation",
       "code_teaching": "Formation technique",
-      "software_development": "FluidSIM",
-      "database": "MATLAB",
-      "teamwork": "Travail d'équipe",
       "golang": "SOLIDWORKS",
       "docker": "CAD",
       "postgresql": "Schéma électrique",
@@ -296,12 +244,10 @@
       "microservices": "Commande de moteurs",
       "rest_api": "Étoile-triangle",
       "krakend": "Direct-On-Line",
-      "api_gateway": "Avant/arrière",
-      "java": "Générateurs",
-      "flutter": "Transformateurs"
+      "api_gateway": "Avant/arrière"
     },
     "items": {
-      "qonics": {
+      "electrical_technician": {
         "title": "Technicien en électricité",
         "company": "",
         "location": "",
@@ -322,50 +268,12 @@
         "period": "Note : A",
         "description": "Obtention du diplôme A2 en électricité industrielle avec de solides bases en installation domestique et industrielle, bobinage et rebobinage de moteurs électriques, exploitation et maintenance de générateurs électriques, ainsi que des compétences en résolution de problèmes et en analyse de systèmes grâce à des projets pratiques et au travail d'équipe."
       },
-      "muhura_study": {
-        "title": "Électricité et mécatronique",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      },
       "muhura_teach": {
         "title": "Enseignant",
         "company": "Mibirizi Saint-Augustin TSS",
         "location": "Gashonga Sector, Rusizi District, Rwanda",
         "period": "2024 – 2025",
         "description": "A enseigné des modules d'électricité et de mécatronique (2024 – 2025) : installation de systèmes de protection électrique (disjoncteurs, fusibles, DDR, parasurtenseurs et mise à la terre), dessins techniques électriques (schémas de circuits et méthodes de démarrage de moteurs telles que direct en ligne, avant/arrière, étoile-triangle et autotransformateur, ainsi que la conception avec SOLIDWORKS et AutoCAD), installation de systèmes pneumatiques et hydrauliques, et automatisation électrique — transformer les opérations manuelles en systèmes automatisés."
-      },
-      "bright": {
-        "title": "",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      }
-    },
-    "documents": {
-      "title": "Diplômes et documents",
-      "view": "Voir le document",
-      "items": {
-        "advanced_diploma": {
-          "title": "Diplôme d'Advanced en technologie de la mécatronique",
-          "issuer": "RP Tumba",
-          "meta": "Deuxième classe supérieure",
-          "description": "Obtention du diplôme d'Advanced en technologie de la mécatronique avec la deuxième classe supérieure, couvrant les systèmes mécanatronés, la programmation et la résolution de problèmes techniques."
-        },
-        "secondary_diploma": {
-          "title": "Diplôme A2 en électricité industrielle",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Note : A",
-          "description": "Obtention du diplôme A2 en électricité industrielle avec de solides bases en installation, bobinage de moteurs et maintenance de générateurs."
-        },
-        "transcript": {
-          "title": "Relevé de notes en électricité industrielle",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Dossier académique",
-          "description": "Relevé de notes officiel listant les modules, les crédits et les résultats du programme d'électricité industrielle."
-        }
       }
     }
   },
@@ -407,48 +315,5 @@
     "get_in_touch": "Me contacter",
     "back_to_top": "Retour en haut",
     "copyright": "© {year} MFITIMANA ELYSEPHANE. Fait avec cœur et code."
-  },
-  "github": {
-    "stats": "Statistiques",
-    "total_year": "Total des contributions en {year}",
-    "total_all_time": "Total des contributions (toutes périodes)",
-    "view_profile": "Voir le profil",
-    "loading": "Chargement...",
-    "error_load": "Erreur : impossible de charger les données GitHub. Veuillez vérifier votre token et votre nom d'utilisateur.",
-    "error_token": "Aucun token GitHub trouvé dans les variables d'environnement.",
-    "stats_labels": {
-      "total": "Total",
-      "active_days": "Jours actifs",
-      "longest_streak": "Série la plus longue",
-      "best_day": "Meilleur jour",
-      "days": "jours"
-    },
-    "contribution_rate": "Taux de contribution",
-    "activity_desc": "jours avec activité",
-    "legend_less": "Moins",
-    "legend_more": "Plus",
-    "months": [
-      "Janv.",
-      "Févr.",
-      "Mars",
-      "Avr.",
-      "Mai",
-      "Juin",
-      "Juil.",
-      "Août",
-      "Sept.",
-      "Oct.",
-      "Nov.",
-      "Déc."
-    ],
-    "days": [
-      "Dim.",
-      "Lun.",
-      "Mar.",
-      "Mer.",
-      "Jeu.",
-      "Ven.",
-      "Sam."
-    ]
   }
 }

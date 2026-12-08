@@ -9,7 +9,6 @@
     "experience": "Experiencia",
     "education": "Educación",
     "certificates": "Certificados",
-    "contributions": "Contribuciones",
     "contact": "Contacto"
   },
   "hero": {
@@ -18,9 +17,7 @@
     "surname": "ELYSEPHANE",
     "description": "Técnico en Electricidad y Mecatrónica con Diploma Avanzado en Tecnología Mecatrónica. Especializado en instalación eléctrica doméstica e industrial, sistemas de control de motores, automatización eléctrica, sistemas neumáticos e hidráulicos, y planos eléctricos técnicos.",
     "cta": "Acerca de mí",
-    "scroll": "Desplázate hacia abajo",
-    "download_resume": "Descargar CV",
-    "view_resume": "Ver CV"
+    "scroll": "Desplázate hacia abajo"
   },
   "about": {
     "title": "Acerca de",
@@ -176,54 +173,9 @@
     }
   },
   "projects": {
-    "title": "Proyectos",
-    "title_highlight": "Destacados",
-    "other_title": "Otros",
-    "other_title_highlight": "Proyectos",
     "featured_badge": "Destacado",
     "cta_discuss": "Analizar Proyecto",
-    "cta_github": "Contáctame",
     "items": {
-      "leazi": {
-        "title": "Instalación Eléctrica Doméstica",
-        "description": "Cableado Doméstico Completo",
-        "longDescription": "Trabajo de instalación eléctrica doméstica que cubre circuitos del hogar y sistemas eléctricos."
-      },
-      "geco": {
-        "title": "Instalación Eléctrica Industrial",
-        "description": "Sistemas Eléctricos Industriales",
-        "longDescription": "Trabajo de instalación eléctrica industrial y sistemas eléctricos."
-      },
-      "tmis": {
-        "title": "Sistemas de Control de Motores",
-        "description": "Star-Delta, DOL y Marcha/Retroceso",
-        "longDescription": "Control de motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso."
-      },
-      "menya": {
-        "title": "Automatización Eléctrica",
-        "description": "Sistemas de Automatización",
-        "longDescription": "Instalación de sistemas de automatización eléctrica."
-      },
-      "marketspot": {
-        "title": "Sistemas Neumáticos e Hidráulicos",
-        "description": "Instalación de Potencia de Fluidos",
-        "longDescription": "Instalación de sistemas neumáticos e hidráulicos."
-      },
-      "smartmarket": {
-        "title": "Trabajo con Generadores y Transformadores",
-        "description": "Operación y Mantenimiento",
-        "longDescription": "Operación y mantenimiento de generadores y transformadores eléctricos."
-      },
-      "tontinehub": {
-        "title": "Bobinado y Rebobinado de Motores",
-        "description": "Trabajo con Motores Eléctricos",
-        "longDescription": "Bobinado y rebobinado de motores eléctricos."
-      },
-      "elverbuena": {
-        "title": "Planos Eléctricos Técnicos",
-        "description": "CAD y Documentación",
-        "longDescription": "Planos eléctricos técnicos para instalaciones y sistemas."
-      },
       "adepr_church": {
         "title": "Iglesia ADEPR Gihundwe",
         "description": "Instalación eléctrica doméstica",
@@ -284,11 +236,7 @@
       "programming": "TIA Portal",
       "it_systems": "Mecatrónica",
       "database_management": "Diseño de Sistemas",
-      "education": "Educación",
       "code_teaching": "Formación Técnica",
-      "software_development": "FluidSIM",
-      "database": "MATLAB",
-      "teamwork": "Trabajo en equipo",
       "golang": "SOLIDWORKS",
       "docker": "CAD",
       "postgresql": "Dibujo Eléctrico",
@@ -296,12 +244,10 @@
       "microservices": "Control de Motores",
       "rest_api": "Star-Delta",
       "krakend": "Direct-On-Line",
-      "api_gateway": "Marcha/Retroceso",
-      "java": "Generadores",
-      "flutter": "Transformadores"
+      "api_gateway": "Marcha/Retroceso"
     },
     "items": {
-      "qonics": {
+      "electrical_technician": {
         "title": "Técnico Eléctrico",
         "company": "",
         "location": "",
@@ -322,50 +268,12 @@
         "period": "Nota: A",
         "description": "Completó el Diploma A2 en Electricidad Industrial con sólidas bases en instalación doméstica e industrial, bobinado y rebobinado de motores eléctricos, operación y mantenimiento de generadores eléctricos, además de habilidades de resolución de problemas y análisis de sistemas mediante proyectos prácticos y trabajo en equipo."
       },
-      "muhura_study": {
-        "title": "Electricidad y Mecatrónica",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      },
       "muhura_teach": {
         "title": "Profesor",
         "company": "Mibirizi Saint-Augustin TSS",
         "location": "Gashonga Sector, Rusizi District, Rwanda",
         "period": "2024 – 2025",
         "description": "Impartió módulos de electricidad y mecatrónica (2024 – 2025): instalación de sistemas de protección eléctrica (interruptores, fusibles, diferenciales, protectores de sobretensión y puesta a tierra), dibujos técnicos eléctricos (diagramas de circuitos y métodos de arranque de motores como directo en línea, adelante/atrás, estrella-triángulo y autotransformador, además de diseño con SOLIDWORKS y AutoCAD), instalación de sistemas neumáticos e hidráulicos, y automatización eléctrica — convertir operaciones manuales en sistemas automatizados."
-      },
-      "bright": {
-        "title": "",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      }
-    },
-    "documents": {
-      "title": "Diplomas y Documentos",
-      "view": "Ver Documento",
-      "items": {
-        "advanced_diploma": {
-          "title": "Diploma Avanzado en Tecnología Mecatrónica",
-          "issuer": "RP Tumba",
-          "meta": "Segunda Clase Superior",
-          "description": "Completó el Diploma Avanzado en Tecnología Mecatrónica con Segunda Clase Superior, abarcando sistemas mecatrónicos, programación y resolución técnica de problemas."
-        },
-        "secondary_diploma": {
-          "title": "Diploma A2 en Electricidad Industrial",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Nota: A",
-          "description": "Completó el Diploma A2 en Electricidad Industrial con sólidas bases en instalación, bobinado de motores y mantenimiento de generadores."
-        },
-        "transcript": {
-          "title": "Certificado Académico en Electricidad Industrial",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Expediente Académico",
-          "description": "Certificado académico oficial que lista los módulos, créditos y resultados del programa de Electricidad Industrial."
-        }
       }
     }
   },
@@ -407,48 +315,5 @@
     "get_in_touch": "Ponerse en Contacto",
     "back_to_top": "Volver arriba",
     "copyright": "© {year} MFITIMANA ELYSEPHANE. Hecho con corazón y código."
-  },
-  "github": {
-    "stats": "Estadísticas",
-    "total_year": "Contribuciones totales en {year}",
-    "total_all_time": "Contribuciones totales (histórico)",
-    "view_profile": "Ver Perfil",
-    "loading": "Cargando...",
-    "error_load": "Error: No se pudieron cargar los datos de GitHub. Por favor, verifica tu token y nombre de usuario.",
-    "error_token": "No se encontró token de GitHub en las variables de entorno.",
-    "stats_labels": {
-      "total": "Total",
-      "active_days": "Días activos",
-      "longest_streak": "Racha más larga",
-      "best_day": "Mejor día",
-      "days": "días"
-    },
-    "contribution_rate": "Tasa de Contribución",
-    "activity_desc": "días con actividad",
-    "legend_less": "Menos",
-    "legend_more": "Más",
-    "months": [
-      "Ene",
-      "Feb",
-      "Mar",
-      "Abr",
-      "May",
-      "Jun",
-      "Jul",
-      "Ago",
-      "Sep",
-      "Oct",
-      "Nov",
-      "Dic"
-    ],
-    "days": [
-      "Dom",
-      "Lun",
-      "Mar",
-      "Mié",
-      "Jue",
-      "Vie",
-      "Sáb"
-    ]
   }
 }

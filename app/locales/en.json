@@ -9,7 +9,6 @@
     "experience": "Experience",
     "education": "Education",
     "certificates": "Certificates",
-    "contributions": "Contributions",
     "contact": "Get In Touch"
   },
   "hero": {
@@ -18,9 +17,7 @@
     "surname": "ELYSEPHANE",
     "description": "Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology. Specialized in domestic and industrial electrical installation, motor control systems, electrical automation, pneumatic and hydraulic systems, and technical electrical drawings.",
     "cta": "About Me",
-    "scroll": "Scroll down",
-    "download_resume": "Download Resume",
-    "view_resume": "View Resume"
+    "scroll": "Scroll down"
   },
   "about": {
     "title": "About",
@@ -176,54 +173,9 @@
     }
   },
   "projects": {
-    "title": "Featured",
-    "title_highlight": "Projects",
-    "other_title": "Other",
-    "other_title_highlight": "Projects",
     "featured_badge": "Featured",
     "cta_discuss": "Discuss Project",
-    "cta_github": "Contact Me",
     "items": {
-      "leazi": {
-        "title": "Domestic Electrical Installation",
-        "description": "Full Domestic Wiring",
-        "longDescription": "Domestic electrical installation work covering household circuits and electrical systems."
-      },
-      "geco": {
-        "title": "Industrial Electrical Installation",
-        "description": "Industrial Power Systems",
-        "longDescription": "Industrial electricity installation and electrical systems work."
-      },
-      "tmis": {
-        "title": "Motor Control Systems",
-        "description": "Star-Delta, DOL & Forward/Reverse",
-        "longDescription": "Electric motor control using star-delta, direct-on-line and forward/reverse methods."
-      },
-      "menya": {
-        "title": "Electrical Automation",
-        "description": "Automation Systems",
-        "longDescription": "Installation of electrical automation systems."
-      },
-      "marketspot": {
-        "title": "Pneumatic & Hydraulic Systems",
-        "description": "Fluid Power Installation",
-        "longDescription": "Installation of pneumatic and hydraulic systems."
-      },
-      "smartmarket": {
-        "title": "Generator & Transformer Work",
-        "description": "Operation & Maintenance",
-        "longDescription": "Operating and maintaining electric generators and transformers."
-      },
-      "tontinehub": {
-        "title": "Motor Winding & Rewinding",
-        "description": "Electric Motor Work",
-        "longDescription": "Winding and rewinding of electrical motors."
-      },
-      "elverbuena": {
-        "title": "Technical Electrical Drawings",
-        "description": "CAD & Documentation",
-        "longDescription": "Technical electrical drawings for installations and systems."
-      },
       "adepr_church": {
         "title": "ADEPR Gihundwe Church",
         "description": "Domestic Electrical Installation",
@@ -284,11 +236,7 @@
       "programming": "TIA Portal",
       "it_systems": "Mechatronics",
       "database_management": "System Design",
-      "education": "Education",
       "code_teaching": "Technical Training",
-      "software_development": "FluidSIM",
-      "database": "MATLAB",
-      "teamwork": "Teamwork",
       "golang": "SOLIDWORKS",
       "docker": "CAD",
       "postgresql": "Electrical Drawing",
@@ -296,12 +244,10 @@
       "microservices": "Motor Control",
       "rest_api": "Star-Delta",
       "krakend": "Direct-On-Line",
-      "api_gateway": "Forward/Reverse",
-      "java": "Generators",
-      "flutter": "Transformers"
+      "api_gateway": "Forward/Reverse"
     },
     "items": {
-      "qonics": {
+      "electrical_technician": {
         "title": "Electrical Technician",
         "company": "",
         "location": "",
@@ -322,50 +268,12 @@
         "period": "Grade: A",
         "description": "Completed Diploma A2 in Industrial Electricity with strong foundations in domestic and industrial installation, winding and rewinding electrical motors, operating and maintaining electrical generators, plus problem-solving and system analysis skills through hands-on projects and teamwork."
       },
-      "muhura_study": {
-        "title": "Electrical & Mechatronics",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      },
       "muhura_teach": {
         "title": "Teacher",
         "company": "Mibirizi Saint-Augustin TSS",
         "location": "Gashonga Sector, Rusizi District, Rwanda",
         "period": "2024 – 2025",
         "description": "Taught electrical and mechatronics modules (2024 – 2025): installation of electrical power protection systems (circuit breakers, fuses, RCDs, SPDs and earthing/grounding), technical electrical drawings (circuit diagrams and motor starting methods such as direct-on-line, forward/reverse, star-delta and auto-transformer, plus design work in SOLIDWORKS and AutoCAD), installation of pneumatic and hydraulic systems, and electrical automation — converting manual operations into automated systems."
-      },
-      "bright": {
-        "title": "",
-        "company": "",
-        "location": "",
-        "period": "",
-        "description": ""
-      }
-    },
-    "documents": {
-      "title": "Diplomas & Documents",
-      "view": "View Document",
-      "items": {
-        "advanced_diploma": {
-          "title": "Advanced Diploma in Mechatronics Technology",
-          "issuer": "RP Tumba",
-          "meta": "Second Upper Class",
-          "description": "Completed the Advanced Diploma in Mechatronics Technology with Second Upper Class, covering mechatronics systems, programming and technical problem-solving."
-        },
-        "secondary_diploma": {
-          "title": "Diploma A2 in Industrial Electricity",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Grade: A",
-          "description": "Completed the Diploma A2 in Industrial Electricity with strong foundations in installation, motor winding and generator maintenance."
-        },
-        "transcript": {
-          "title": "Transcript in Industrial Electricity",
-          "issuer": "MIBILIZI Sainte Augustin TSS",
-          "meta": "Academic Record",
-          "description": "Official academic transcript listing the modules, credits and results of the Industrial Electricity program."
-        }
       }
     }
   },
@@ -407,48 +315,5 @@
     "get_in_touch": "Get in Touch",
     "back_to_top": "Back to top",
     "copyright": "© {year} MFITIMANA ELYSEPHANE. Made with Heart and code."
-  },
-  "github": {
-    "stats": "Stats",
-    "total_year": "Total contributions in {year}",
-    "total_all_time": "Total contributions (all time)",
-    "view_profile": "View Profile",
-    "loading": "Loading...",
-    "error_load": "Error: Could not load GitHub data. Please check your token and username.",
-    "error_token": "No GitHub token found in environment variables.",
-    "stats_labels": {
-      "total": "Total",
-      "active_days": "Active days",
-      "longest_streak": "Longest streak",
-      "best_day": "Best day",
-      "days": "days"
-    },
-    "contribution_rate": "Contribution Rate",
-    "activity_desc": "days with activity",
-    "legend_less": "Less",
-    "legend_more": "More",
-    "months": [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "May",
-      "Jun",
-      "Jul",
-      "Aug",
-      "Sep",
-      "Oct",
-      "Nov",
-      "Dec"
-    ],
-    "days": [
-      "Sun",
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
-    ]
   }
 }

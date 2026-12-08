@@ -57,16 +57,6 @@ export default function Projects() {
     },
     {
       id: 4,
-      title: t('projects.items.gihundwe_lighting.title'),
-      description: t('projects.items.gihundwe_lighting.description'),
-      longDescription: t('projects.items.gihundwe_lighting.longDescription'),
-      image: '/videos/one.jpeg',
-      tags: ['Lighting', 'Power Sockets', 'Gihundwe Church'],
-      link: '#',
-      featured: true
-    },
-    {
-      id: 5,
       title: t('projects.items.kinazi_motor.title'),
       description: t('projects.items.kinazi_motor.description'),
       longDescription: t('projects.items.kinazi_motor.longDescription'),
@@ -223,53 +213,6 @@ export default function Projects() {
             </div>
           ))}
         </div>
-
-        {/* Other Projects */}
-        {otherProjects.length > 0 && (
-          <div className="mt-12">
-            <h3 className={`text-2xl font-bold mb-8 text-center ${isDark ? 'text-white' : 'text-gray-900'}`}>
-              {t('projects.other_title')} <span className="text-gradient">{t('projects.other_title_highlight')}</span>
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {otherProjects.map((project) => {
-                // Get icon based on project
-                const ProjectIcon = project.id === 7 ? Store : project.id === 8 ? BarChart3 : ArrowUpRight;
-                
-                return (
-                <div
-                  key={project.id}
-                  className={`group flex items-start gap-4 p-4 rounded-xl border transition-all duration-300 ${isDark ? 'bg-dark-800 border-dark-700 hover:border-primary-500/30' : 'bg-white border-gray-200 hover:border-primary-500/50 shadow-sm'}`}
-                >
-                  <div className={`w-16 h-16 flex items-center justify-center flex-shrink-0 ${isDark ? 'text-primary-400' : 'text-primary-600'}`}>
-                    <ProjectIcon className="w-8 h-8" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center justify-between mb-1">
-                      <h4 className={`font-semibold group-hover:text-primary-400 transition-colors truncate ${isDark ? 'text-white' : 'text-gray-900'}`}>
-                        {project.title}
-                      </h4>
-                      <a
-                        href={project.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={`transition-colors ${isDark ? 'text-primary-400 hover:text-primary-300' : 'text-primary-600 hover:text-primary-700'}`}
-                      >
-                        <ArrowUpRight className="w-4 h-4" />
-                      </a>
-                    </div>
-                    <p className={`text-sm font-medium mb-1 ${isDark ? 'text-primary-400' : 'text-primary-600'}`}>
-                      {project.description}
-                    </p>
-                    <p className={`text-sm line-clamp-2 ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-                      {project.longDescription}
-                    </p>
-                  </div>
-                </div>
-                );
-              })}
-            </div>
-          </div>
-        )}
 
         {/* CTA Buttons - Same style in both modes: primary-500 bg, white text */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12">

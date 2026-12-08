@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://my-profile-sandy-ten.vercel.app'
+  const base = 'https://elysephane-profile.vercel.app'
   const now = new Date()
 
   return [

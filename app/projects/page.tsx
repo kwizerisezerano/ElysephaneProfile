@@ -4,16 +4,16 @@ import Projects from '../components/Projects'
 import Footer from '../components/Footer'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://my-profile-sandy-ten.vercel.app'),
+  metadataBase: new URL('https://elysephane-profile.vercel.app'),
   title: 'Projects - MFITIMANA ELYSEPHANE | Electrical & Mechatronics Technician',
   description: 'Featured projects by MFITIMANA ELYSEPHANE: ADEPR Gihundwe Church domestic electrical installation and a two-family housing unit in Kanzenze, Bugesera.',
   keywords: ['Projects', 'ADEPR Gihundwe', 'Kanzenze', 'Bugesera', 'Electrical Installation', 'MFITIMANA ELYSEPHANE'],
   authors: [{ name: 'MFITIMANA ELYSEPHANE' }],
-  alternates: { canonical: 'https://my-profile-sandy-ten.vercel.app/projects' },
+  alternates: { canonical: 'https://elysephane-profile.vercel.app/projects' },
   openGraph: {
     title: 'Projects - MFITIMANA ELYSEPHANE | Electrical & Mechatronics Technician',
     description: 'Featured projects: ADEPR Gihundwe Church and Kanzenze housing unit, Bugesera.',
-    url: 'https://my-profile-sandy-ten.vercel.app/projects',
+    url: 'https://elysephane-profile.vercel.app/projects',
     type: 'website',
     siteName: 'MFITIMANA ELYSEPHANE Portfolio',
   },

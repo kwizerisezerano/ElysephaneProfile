@@ -4,16 +4,16 @@ import About from '../components/About'
 import Footer from '../components/Footer'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://my-profile-sandy-ten.vercel.app'),
+  metadataBase: new URL('https://elysephane-profile.vercel.app'),
   title: 'About - MFITIMANA ELYSEPHANE | Electrical & Mechatronics Technician',
   description: 'Learn about MFITIMANA ELYSEPHANE, an Electrical & Mechatronics Technician with an Advanced Diploma in Mechatronics Technology from RP Tumba.',
   keywords: ['About', 'MFITIMANA ELYSEPHANE', 'Electrical Technician', 'Mechatronics', 'Motor Control', 'Automation', 'RP Tumba', 'Rwanda'],
   authors: [{ name: 'MFITIMANA ELYSEPHANE' }],
-  alternates: { canonical: 'https://my-profile-sandy-ten.vercel.app/about' },
+  alternates: { canonical: 'https://elysephane-profile.vercel.app/about' },
   openGraph: {
     title: 'About - MFITIMANA ELYSEPHANE | Electrical & Mechatronics Technician',
     description: 'Learn about MFITIMANA ELYSEPHANE, an Electrical & Mechatronics Technician.',
-    url: 'https://my-profile-sandy-ten.vercel.app/about',
+    url: 'https://elysephane-profile.vercel.app/about',
     type: 'profile',
     siteName: 'MFITIMANA ELYSEPHANE Portfolio',
   },
