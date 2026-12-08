@@ -1,0 +1,414 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "home_name": "MFITIMANA ELYSEPHANE",
+    "about": "À propos",
+    "skills": "Compétences",
+    "services": "Services",
+    "projects": "Projets",
+    "experience": "Expérience",
+    "education": "Formation",
+    "certificates": "Certificats",
+    "contributions": "Contributions",
+    "contact": "Me contacter"
+  },
+  "hero": {
+    "badge": "Technicien en électricité et en mécatronique",
+    "greeting": "ELYSEPHANE",
+    "surname": "MFITIMANA",
+    "description": "Technicien en électricité et en mécatronique titulaire d'un diplôme d'Advanced en technologie de la mécatronique. Spécialisé dans l'installation électrique domestique et industrielle, les systèmes de commande de moteurs, l'automatisation électrique, les systèmes pneumatiques et hydrauliques, et les schémas électriques techniques.",
+    "cta": "À propos de moi",
+    "scroll": "Faire défiler",
+    "download_resume": "Télécharger le CV",
+    "view_resume": "Voir le CV"
+  },
+  "about": {
+    "title": "À propos",
+    "title_highlight": "de moi",
+    "subtitle": "Technicien en électricité et en mécatronique titulaire d'un diplôme d'Advanced en technologie de la mécatronique, spécialisé dans l'installation électrique, la commande des moteurs, les systèmes d'automatisation et les schémas électriques techniques.",
+    "description1": "Je travaille sur l'ensemble du cycle de vie de l'électricité — de la production, du transport et de la distribution jusqu'aux installations électriques, domestiques et industrielles. Mon expérience pratique couvre l'installation de systèmes de protection électrique, la réalisation de schémas électriques techniques, les systèmes pneumatiques et hydrauliques, ainsi que l'automatisation électrique.",
+    "description2": "Dans le domaine industriel, je commande les moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière, et j'exploite et assure la maintenance des générateurs et des transformateurs électriques. J'utilise également des logiciels d'ingénierie tels que FluidSIM, MATLAB, SOLIDWORKS et TIA Portal. En parallèle du travail technique, j'ai de l'expérience dans l'enseignement.",
+    "stats": {
+      "years": {
+        "value": "6+",
+        "label": "Années d'expérience"
+      },
+      "projects": {
+        "value": "2",
+        "label": "Diplômes obtenus"
+      },
+      "taught": {
+        "value": "1",
+        "label": "Année d'enseignement"
+      }
+    },
+    "highlights": {
+      "backend": {
+        "title": "Installation électrique",
+        "description": "Installation électrique domestique et industrielle, systèmes de protection électrique et schémas électriques techniques"
+      },
+      "problem_solving": {
+        "title": "Commande de moteurs",
+        "description": "Commande de moteurs étoile-triangle, Direct-On-Line et avant/arrière, ainsi que l'exploitation de générateurs et de transformateurs"
+      },
+      "mentoring": {
+        "title": "Enseignement",
+        "description": "Expérience d'enseignement en parallèle du travail technique en électricité et en mécatronique"
+      },
+      "experience": {
+        "title": "Automatisation et hydraulique",
+        "description": "Automatisation électrique, installation de systèmes pneumatiques et hydrauliques, et logiciels de CAO/conception"
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences",
+    "title_highlight": "techniques",
+    "subtitle": "Compétences en installation électrique, commande de moteurs, automatisation et conception mécatronique, alliant travail pratique sur le terrain et logiciels d'ingénierie.",
+    "top_skills": "Compétences clés",
+    "categories": {
+      "backend": "Installation électrique",
+      "microservices": "Commande de moteurs et systèmes de puissance",
+      "databases": "Automatisation et hydraulique",
+      "devops": "Logiciels d'ingénierie",
+      "mobile": "Systèmes électriques"
+    },
+    "job_titles": [
+      "Technicien en électricité",
+      "Technicien en mécatronique",
+      "Installateur électrique",
+      "Technicien en automatisation"
+    ],
+    "top_skills_list": [
+      "Installation électrique",
+      "Systèmes de commande de moteurs",
+      "Automatisation électrique",
+      "Schéma électrique technique",
+      "Résolution de problèmes"
+    ],
+    "skill_names": {
+      "domestic_installation": "Installation domestique",
+      "industrial_installation": "Installation industrielle",
+      "power_protection": "Systèmes de protection électrique",
+      "electrical_drawing": "Schéma électrique technique",
+      "star_delta": "Commande étoile-triangle",
+      "direct_online": "Direct-On-Line (DOL)",
+      "forward_reverse": "Commande avant et arrière",
+      "generators": "Générateurs",
+      "transformers": "Transformateurs",
+      "plc": "PLC / TIA Portal",
+      "fluidsim": "FluidSIM",
+      "matlab": "MATLAB",
+      "solidworks": "SOLIDWORKS",
+      "pneumatic": "Systèmes pneumatiques",
+      "hydraulic": "Systèmes hydrauliques",
+      "winding": "Bobinage et rebobinage de moteurs",
+      "troubleshooting": "Résolution de problèmes",
+      "system_analysis": "Analyse de systèmes"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "title_highlight": "proposés",
+    "subtitle": "Services d'électricité et de mécatronique pour les projets domestiques et industriels.",
+    "cta": "Discutons de votre projet",
+    "list": {
+      "android": {
+        "title": "Installation électrique domestique",
+        "description": "Installation électrique domestique couvrant la production, le transport, la distribution et le câblage complet des habitations."
+      },
+      "application": {
+        "title": "Installation électrique industrielle",
+        "description": "Installations électriques industrielles et systèmes électriques pour l'industrie."
+      },
+      "web_design": {
+        "title": "Systèmes de commande de moteurs",
+        "description": "Commande de moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière."
+      },
+      "web_dev": {
+        "title": "Automatisation électrique",
+        "description": "Installation de systèmes d'automatisation électrique."
+      },
+      "ux": {
+        "title": "Systèmes pneumatiques et hydrauliques",
+        "description": "Installation de systèmes pneumatiques et hydrauliques."
+      },
+      "testing": {
+        "title": "Systèmes de protection électrique",
+        "description": "Installation de systèmes de protection de l'alimentation électrique."
+      },
+      "mobile": {
+        "title": "Services de générateurs et de transformateurs",
+        "description": "Exploitation et maintenance des générateurs et des transformateurs électriques."
+      },
+      "security": {
+        "title": "Schémas électriques techniques",
+        "description": "Schémas électriques techniques pour les installations et les systèmes."
+      },
+      "database": {
+        "title": "Bobinage et rebobinage de moteurs",
+        "description": "Bobinage et rebobinage de moteurs électriques."
+      },
+      "microservices": {
+        "title": "Conception de systèmes mécanatronés",
+        "description": "Conception et simulation de systèmes mécanatronés à l'aide de FluidSIM, MATLAB et SOLIDWORKS."
+      },
+      "api_gateway": {
+        "title": "Programmation d'automatisation",
+        "description": "Programmation et configuration d'automatisation avec TIA Portal."
+      },
+      "email": {
+        "title": "Analyse de systèmes",
+        "description": "Analyse des systèmes électriques et mécanatronés."
+      },
+      "sms": {
+        "title": "Résolution de problèmes",
+        "description": "Résolution de problèmes techniques pour les installations électriques et les équipements."
+      },
+      "payment": {
+        "title": "Enseignement et formation",
+        "description": "Enseignement de matières d'électricité et de technique."
+      },
+      "ai": {
+        "title": "Maintenance électrique",
+        "description": "Maintenance des générateurs électriques, des transformateurs et des systèmes de moteurs."
+      }
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "title_highlight": "phare",
+    "other_title": "Autres",
+    "other_title_highlight": "projets",
+    "featured_badge": "En vedette",
+    "cta_discuss": "Discuter du projet",
+    "cta_github": "Me contacter",
+    "items": {
+      "leazi": {
+        "title": "Installation électrique domestique",
+        "description": "Câblage domestique complet",
+        "longDescription": "Travaux d'installation électrique domestique couvrant les circuits domestiques et les systèmes électriques."
+      },
+      "geco": {
+        "title": "Installation électrique industrielle",
+        "description": "Systèmes de puissance industrielle",
+        "longDescription": "Travaux d'installation électrique industrielle et de systèmes électriques."
+      },
+      "tmis": {
+        "title": "Systèmes de commande de moteurs",
+        "description": "Étoile-triangle, DOL et avant/arrière",
+        "longDescription": "Commande de moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière."
+      },
+      "menya": {
+        "title": "Automatisation électrique",
+        "description": "Systèmes d'automatisation",
+        "longDescription": "Installation de systèmes d'automatisation électrique."
+      },
+      "marketspot": {
+        "title": "Systèmes pneumatiques et hydrauliques",
+        "description": "Installation de systèmes hydrauliques",
+        "longDescription": "Installation de systèmes pneumatiques et hydrauliques."
+      },
+      "smartmarket": {
+        "title": "Travaux sur générateurs et transformateurs",
+        "description": "Exploitation et maintenance",
+        "longDescription": "Exploitation et maintenance des générateurs et des transformateurs électriques."
+      },
+      "tontinehub": {
+        "title": "Bobinage et rebobinage de moteurs",
+        "description": "Travaux sur moteurs électriques",
+        "longDescription": "Bobinage et rebobinage de moteurs électriques."
+      },
+      "elverbuena": {
+        "title": "Schémas électriques techniques",
+        "description": "CAO et documentation",
+        "longDescription": "Schémas électriques techniques pour les installations et les systèmes."
+      }
+    }
+  },
+  "experience": {
+    "title": "Expérience",
+    "subtitle": "Parcours professionnel et expérience pratique dans les systèmes électriques et mécanatronés.",
+    "types": {
+      "work": "Professionnel",
+      "teaching": "Enseignement",
+      "study": "Formation"
+    },
+    "skill_tags": {
+      "software_engineering": "Installation électrique",
+      "database_systems": "Commande de moteurs",
+      "network_security": "Systèmes de puissance",
+      "teaching": "Enseignement",
+      "networking": "Systèmes électriques",
+      "programming_basics": "Automatisation",
+      "programming": "TIA Portal",
+      "it_systems": "Mécatronique",
+      "database_management": "Conception de systèmes",
+      "education": "Formation",
+      "code_teaching": "Formation technique",
+      "software_development": "FluidSIM",
+      "database": "MATLAB",
+      "teamwork": "Travail d'équipe",
+      "golang": "SOLIDWORKS",
+      "docker": "CAD",
+      "postgresql": "Schéma électrique",
+      "redis": "Résolution de problèmes",
+      "microservices": "Commande de moteurs",
+      "rest_api": "Étoile-triangle",
+      "krakend": "Direct-On-Line",
+      "api_gateway": "Avant/arrière",
+      "java": "Générateurs",
+      "flutter": "Transformateurs"
+    },
+    "items": {
+      "qonics": {
+        "title": "Technicien en électricité",
+        "company": "",
+        "location": "",
+        "period": "2018 – 2023",
+        "description": "Installation de systèmes de protection de l'alimentation électrique, réalisation de schémas électriques techniques, et installation de systèmes pneumatiques et hydrauliques et d'automatisation électrique. Travaux sur l'installation électrique domestique et l'électricité industrielle — production, transport, distribution et toutes les installations électriques. Commande de moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière, et exploitation et maintenance de générateurs et de transformateurs électriques."
+      },
+      "ukigali": {
+        "title": "Diplôme d'Advanced en technologie de la mécatronique",
+        "company": "RP Tumba",
+        "location": "Janv. 2021 – Mai 2025",
+        "period": "Deuxième classe supérieure",
+        "description": "Obtention du diplôme d'Advanced en technologie de la mécatronique avec la deuxième classe supérieure, acquérant des connaissances approfondies en programmation de systèmes mécanatronés et en résolution de problèmes techniques."
+      },
+      "tumba": {
+        "title": "Diplôme A2 en électricité industrielle",
+        "company": "MIBILIZI Sainte Augustin TSS",
+        "location": "Janv. 2017 – Juil. 2019",
+        "period": "Note : A",
+        "description": "Obtention du diplôme A2 en électricité industrielle avec de solides bases en installation domestique et industrielle, bobinage et rebobinage de moteurs électriques, exploitation et maintenance de générateurs électriques, ainsi que des compétences en résolution de problèmes et en analyse de systèmes grâce à des projets pratiques et au travail d'équipe."
+      },
+      "muhura_study": {
+        "title": "Électricité et mécatronique",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      },
+      "muhura_teach": {
+        "title": "Enseignant",
+        "company": "",
+        "location": "",
+        "period": "2024 – 2025",
+        "description": "Enseignant (2024 – 2025)."
+      },
+      "bright": {
+        "title": "",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      }
+    },
+    "documents": {
+      "title": "Diplômes et documents",
+      "view": "Voir le document",
+      "items": {
+        "advanced_diploma": {
+          "title": "Diplôme d'Advanced en technologie de la mécatronique",
+          "issuer": "RP Tumba",
+          "meta": "Deuxième classe supérieure",
+          "description": "Obtention du diplôme d'Advanced en technologie de la mécatronique avec la deuxième classe supérieure, couvrant les systèmes mécanatronés, la programmation et la résolution de problèmes techniques."
+        },
+        "secondary_diploma": {
+          "title": "Diplôme A2 en électricité industrielle",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Note : A",
+          "description": "Obtention du diplôme A2 en électricité industrielle avec de solides bases en installation, bobinage de moteurs et maintenance de générateurs."
+        },
+        "transcript": {
+          "title": "Relevé de notes en électricité industrielle",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Dossier académique",
+          "description": "Relevé de notes officiel listant les modules, les crédits et les résultats du programme d'électricité industrielle."
+        }
+      }
+    }
+  },
+  "education": {
+    "title": "Formation",
+    "title_highlight": "et parcours",
+    "subtitle": "Qualifications académiques, diplômes et certificats."
+  },
+  "certificates": {
+    "title": "Certificats",
+    "subtitle": "Certificats et titres professionnels.",
+    "featured_badge": "Certificat professionnel",
+    "view": "Voir le document",
+    "items": {
+      "ef_set": {
+        "title": "Certificat de compétence en anglais",
+        "issuer": "EF Education First",
+        "level": "Niveau 7 – Intermédiaire",
+        "description": "A terminé un Programme de développement des compétences en anglais de 12 mois, dispensé en partenariat avec la Mastercard Foundation et le Rwanda Development Board, et certifié par EF Education First."
+      }
+    }
+  },
+  "contact": {
+    "title": "Me",
+    "title_highlight": "contacter",
+    "whatsapp": "Envoyer un message sur WhatsApp",
+    "location_value": "Rwanda",
+    "labels": {
+      "email": "EMAIL",
+      "phone": "TÉLÉPHONE",
+      "location": "LOCALISATION"
+    }
+  },
+  "footer": {
+    "description": "Technicien en électricité et en mécatronique titulaire d'un diplôme d'Advanced en technologie de la mécatronique. Spécialisé dans l'installation électrique, la commande de moteurs, l'automatisation et les schémas électriques techniques.",
+    "quick_links": "Liens rapides",
+    "connect": "Restons en contact",
+    "connect_desc": "Vous avez un projet d'électricité ou de mécatronique en tête ? Discutons de la façon dont nous pouvons travailler ensemble.",
+    "get_in_touch": "Me contacter",
+    "back_to_top": "Retour en haut",
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Fait avec cœur et code."
+  },
+  "github": {
+    "stats": "Statistiques",
+    "total_year": "Total des contributions en {year}",
+    "total_all_time": "Total des contributions (toutes périodes)",
+    "view_profile": "Voir le profil",
+    "loading": "Chargement...",
+    "error_load": "Erreur : impossible de charger les données GitHub. Veuillez vérifier votre token et votre nom d'utilisateur.",
+    "error_token": "Aucun token GitHub trouvé dans les variables d'environnement.",
+    "stats_labels": {
+      "total": "Total",
+      "active_days": "Jours actifs",
+      "longest_streak": "Série la plus longue",
+      "best_day": "Meilleur jour",
+      "days": "jours"
+    },
+    "contribution_rate": "Taux de contribution",
+    "activity_desc": "jours avec activité",
+    "legend_less": "Moins",
+    "legend_more": "Plus",
+    "months": [
+      "Janv.",
+      "Févr.",
+      "Mars",
+      "Avr.",
+      "Mai",
+      "Juin",
+      "Juil.",
+      "Août",
+      "Sept.",
+      "Oct.",
+      "Nov.",
+      "Déc."
+    ],
+    "days": [
+      "Dim.",
+      "Lun.",
+      "Mar.",
+      "Mer.",
+      "Jeu.",
+      "Ven.",
+      "Sam."
+    ]
+  }
+}

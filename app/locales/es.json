@@ -1,0 +1,414 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "home_name": "MFITIMANA ELYSEPHANE",
+    "about": "Acerca de",
+    "skills": "Habilidades",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "education": "Educación",
+    "certificates": "Certificados",
+    "contributions": "Contribuciones",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "badge": "Técnico en Electricidad y Mecatrónica",
+    "greeting": "ELYSEPHANE",
+    "surname": "MFITIMANA",
+    "description": "Técnico en Electricidad y Mecatrónica con Diploma Avanzado en Tecnología Mecatrónica. Especializado en instalación eléctrica doméstica e industrial, sistemas de control de motores, automatización eléctrica, sistemas neumáticos e hidráulicos, y planos eléctricos técnicos.",
+    "cta": "Acerca de mí",
+    "scroll": "Desplázate hacia abajo",
+    "download_resume": "Descargar CV",
+    "view_resume": "Ver CV"
+  },
+  "about": {
+    "title": "Acerca de",
+    "title_highlight": "mí",
+    "subtitle": "Técnico en Electricidad y Mecatrónica con Diploma Avanzado en Tecnología Mecatrónica, especializado en instalación eléctrica, control de motores, sistemas de automatización y planos eléctricos técnicos.",
+    "description1": "Trabajo en todo el ciclo de vida eléctrico: generación, transmisión, distribución y todas las instalaciones eléctricas, tanto domésticas como industriales. Mi experiencia práctica abarca la instalación de sistemas de protección eléctrica, planos eléctricos técnicos, sistemas neumáticos e hidráulicos, y automatización eléctrica.",
+    "description2": "En el trabajo industrial, controlo motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso, y opero y mantengo generadores y transformadores eléctricos. También utilizo software de ingeniería, incluidos FluidSIM, MATLAB, SOLIDWORKS y TIA Portal. Además del trabajo técnico, tengo experiencia como profesor.",
+    "stats": {
+      "years": {
+        "value": "6+",
+        "label": "Años de experiencia"
+      },
+      "projects": {
+        "value": "2",
+        "label": "Diplomas obtenidos"
+      },
+      "taught": {
+        "value": "1",
+        "label": "Año de docencia"
+      }
+    },
+    "highlights": {
+      "backend": {
+        "title": "Instalación Eléctrica",
+        "description": "Instalación eléctrica doméstica e industrial, sistemas de protección eléctrica y planos eléctricos técnicos"
+      },
+      "problem_solving": {
+        "title": "Control de Motores",
+        "description": "Control de motores star-delta, direct-on-line y marcha/retroceso, además de operación de generadores y transformadores"
+      },
+      "mentoring": {
+        "title": "Docencia",
+        "description": "Experiencia docente junto al trabajo técnico eléctrico y de mecatrónica"
+      },
+      "experience": {
+        "title": "Automatización y Potencia de Fluidos",
+        "description": "Automatización eléctrica, instalación de sistemas neumáticos e hidráulicos, y software CAD/diseño"
+      }
+    }
+  },
+  "skills": {
+    "title": "Habilidades",
+    "title_highlight": "Técnicas",
+    "subtitle": "Habilidades en instalación eléctrica, control de motores, automatización y diseño mecatrónico, combinando trabajo de campo práctico con software de ingeniería.",
+    "top_skills": "Principales Habilidades",
+    "categories": {
+      "backend": "Instalación Eléctrica",
+      "microservices": "Control de Motores y Sistemas de Potencia",
+      "databases": "Automatización y Potencia de Fluidos",
+      "devops": "Software de Ingeniería",
+      "mobile": "Sistemas Eléctricos"
+    },
+    "job_titles": [
+      "Técnico Eléctrico",
+      "Técnico en Mecatrónica",
+      "Instalador Eléctrico",
+      "Técnico de Automatización"
+    ],
+    "top_skills_list": [
+      "Instalación Eléctrica",
+      "Sistemas de Control de Motores",
+      "Automatización Eléctrica",
+      "Dibujo Eléctrico Técnico",
+      "Resolución de Problemas"
+    ],
+    "skill_names": {
+      "domestic_installation": "Instalación Doméstica",
+      "industrial_installation": "Instalación Industrial",
+      "power_protection": "Sistemas de Protección Eléctrica",
+      "electrical_drawing": "Dibujo Eléctrico Técnico",
+      "star_delta": "Control Star-Delta",
+      "direct_online": "Arranque Directo (Direct-On-Line)",
+      "forward_reverse": "Control de Marcha y Retroceso",
+      "generators": "Generadores",
+      "transformers": "Transformadores",
+      "plc": "PLC / TIA Portal",
+      "fluidsim": "FluidSIM",
+      "matlab": "MATLAB",
+      "solidworks": "SOLIDWORKS",
+      "pneumatic": "Sistemas Neumáticos",
+      "hydraulic": "Sistemas Hidráulicos",
+      "winding": "Bobinado y Rebobinado de Motores",
+      "troubleshooting": "Resolución de Problemas",
+      "system_analysis": "Análisis de Sistemas"
+    }
+  },
+  "services": {
+    "title": "Servicios",
+    "title_highlight": "Ofrecidos",
+    "subtitle": "Servicios eléctricos y de mecatrónica para proyectos domésticos e industriales.",
+    "cta": "Analicemos Tu Proyecto",
+    "list": {
+      "android": {
+        "title": "Instalación Eléctrica Doméstica",
+        "description": "Instalación eléctrica doméstica que cubre generación, transmisión, distribución y cableado completo del hogar."
+      },
+      "application": {
+        "title": "Instalación Eléctrica Industrial",
+        "description": "Instalaciones eléctricas industriales y sistemas eléctricos para la industria."
+      },
+      "web_design": {
+        "title": "Sistemas de Control de Motores",
+        "description": "Control de motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso."
+      },
+      "web_dev": {
+        "title": "Automatización Eléctrica",
+        "description": "Instalación de sistemas de automatización eléctrica."
+      },
+      "ux": {
+        "title": "Sistemas Neumáticos e Hidráulicos",
+        "description": "Instalación de sistemas neumáticos e hidráulicos."
+      },
+      "testing": {
+        "title": "Sistemas de Protección Eléctrica",
+        "description": "Instalación de sistemas de protección de la energía eléctrica."
+      },
+      "mobile": {
+        "title": "Servicios de Generadores y Transformadores",
+        "description": "Operación y mantenimiento de generadores y transformadores eléctricos."
+      },
+      "security": {
+        "title": "Planos Eléctricos Técnicos",
+        "description": "Planos eléctricos técnicos para instalaciones y sistemas."
+      },
+      "database": {
+        "title": "Bobinado y Rebobinado de Motores",
+        "description": "Bobinado y rebobinado de motores eléctricos."
+      },
+      "microservices": {
+        "title": "Diseño de Sistemas Mecatrónicos",
+        "description": "Diseño y simulación de sistemas mecatrónicos con FluidSIM, MATLAB y SOLIDWORKS."
+      },
+      "api_gateway": {
+        "title": "Programación de Automatización",
+        "description": "Programación y configuración de automatización con TIA Portal."
+      },
+      "email": {
+        "title": "Análisis de Sistemas",
+        "description": "Análisis de sistemas eléctricos y mecatrónicos."
+      },
+      "sms": {
+        "title": "Resolución de Problemas",
+        "description": "Resolución técnica de problemas en instalaciones y equipos eléctricos."
+      },
+      "payment": {
+        "title": "Docencia y Formación",
+        "description": "Enseñanza de materias eléctricas y técnicas."
+      },
+      "ai": {
+        "title": "Mantenimiento Eléctrico",
+        "description": "Mantenimiento de generadores eléctricos, transformadores y sistemas de motores."
+      }
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "title_highlight": "Destacados",
+    "other_title": "Otros",
+    "other_title_highlight": "Proyectos",
+    "featured_badge": "Destacado",
+    "cta_discuss": "Analizar Proyecto",
+    "cta_github": "Contáctame",
+    "items": {
+      "leazi": {
+        "title": "Instalación Eléctrica Doméstica",
+        "description": "Cableado Doméstico Completo",
+        "longDescription": "Trabajo de instalación eléctrica doméstica que cubre circuitos del hogar y sistemas eléctricos."
+      },
+      "geco": {
+        "title": "Instalación Eléctrica Industrial",
+        "description": "Sistemas Eléctricos Industriales",
+        "longDescription": "Trabajo de instalación eléctrica industrial y sistemas eléctricos."
+      },
+      "tmis": {
+        "title": "Sistemas de Control de Motores",
+        "description": "Star-Delta, DOL y Marcha/Retroceso",
+        "longDescription": "Control de motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso."
+      },
+      "menya": {
+        "title": "Automatización Eléctrica",
+        "description": "Sistemas de Automatización",
+        "longDescription": "Instalación de sistemas de automatización eléctrica."
+      },
+      "marketspot": {
+        "title": "Sistemas Neumáticos e Hidráulicos",
+        "description": "Instalación de Potencia de Fluidos",
+        "longDescription": "Instalación de sistemas neumáticos e hidráulicos."
+      },
+      "smartmarket": {
+        "title": "Trabajo con Generadores y Transformadores",
+        "description": "Operación y Mantenimiento",
+        "longDescription": "Operación y mantenimiento de generadores y transformadores eléctricos."
+      },
+      "tontinehub": {
+        "title": "Bobinado y Rebobinado de Motores",
+        "description": "Trabajo con Motores Eléctricos",
+        "longDescription": "Bobinado y rebobinado de motores eléctricos."
+      },
+      "elverbuena": {
+        "title": "Planos Eléctricos Técnicos",
+        "description": "CAD y Documentación",
+        "longDescription": "Planos eléctricos técnicos para instalaciones y sistemas."
+      }
+    }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Trayectoria profesional y experiencia práctica en sistemas eléctricos y de mecatrónica.",
+    "types": {
+      "work": "Profesional",
+      "teaching": "Docencia",
+      "study": "Educación"
+    },
+    "skill_tags": {
+      "software_engineering": "Instalación Eléctrica",
+      "database_systems": "Control de Motores",
+      "network_security": "Sistemas de Potencia",
+      "teaching": "Docencia",
+      "networking": "Sistemas Eléctricos",
+      "programming_basics": "Automatización",
+      "programming": "TIA Portal",
+      "it_systems": "Mecatrónica",
+      "database_management": "Diseño de Sistemas",
+      "education": "Educación",
+      "code_teaching": "Formación Técnica",
+      "software_development": "FluidSIM",
+      "database": "MATLAB",
+      "teamwork": "Trabajo en equipo",
+      "golang": "SOLIDWORKS",
+      "docker": "CAD",
+      "postgresql": "Dibujo Eléctrico",
+      "redis": "Resolución de Problemas",
+      "microservices": "Control de Motores",
+      "rest_api": "Star-Delta",
+      "krakend": "Direct-On-Line",
+      "api_gateway": "Marcha/Retroceso",
+      "java": "Generadores",
+      "flutter": "Transformadores"
+    },
+    "items": {
+      "qonics": {
+        "title": "Técnico Eléctrico",
+        "company": "",
+        "location": "",
+        "period": "2018 – 2023",
+        "description": "Instaló sistemas de protección eléctrica, elaboró planos eléctricos técnicos e instaló sistemas neumáticos e hidráulicos y automatización eléctrica. Trabajó en instalación eléctrica doméstica y electricidad industrial: generación, transmisión, distribución y todas las instalaciones eléctricas. Controló motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso, y operó y mantuvo generadores y transformadores eléctricos."
+      },
+      "ukigali": {
+        "title": "Diploma Avanzado en Tecnología Mecatrónica",
+        "company": "RP Tumba",
+        "location": "Ene 2021 – May 2025",
+        "period": "Segunda Clase Superior",
+        "description": "Completó el Diploma Avanzado en Tecnología Mecatrónica con Segunda Clase Superior, adquiriendo conocimientos integrales en programación de sistemas mecatrónicos y resolución técnica de problemas."
+      },
+      "tumba": {
+        "title": "Diploma A2 en Electricidad Industrial",
+        "company": "MIBILIZI Sainte Augustin TSS",
+        "location": "Ene 2017 – Jul 2019",
+        "period": "Nota: A",
+        "description": "Completó el Diploma A2 en Electricidad Industrial con sólidas bases en instalación doméstica e industrial, bobinado y rebobinado de motores eléctricos, operación y mantenimiento de generadores eléctricos, además de habilidades de resolución de problemas y análisis de sistemas mediante proyectos prácticos y trabajo en equipo."
+      },
+      "muhura_study": {
+        "title": "Electricidad y Mecatrónica",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      },
+      "muhura_teach": {
+        "title": "Profesor",
+        "company": "",
+        "location": "",
+        "period": "2024 – 2025",
+        "description": "Profesor (2024 – 2025)."
+      },
+      "bright": {
+        "title": "",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      }
+    },
+    "documents": {
+      "title": "Diplomas y Documentos",
+      "view": "Ver Documento",
+      "items": {
+        "advanced_diploma": {
+          "title": "Diploma Avanzado en Tecnología Mecatrónica",
+          "issuer": "RP Tumba",
+          "meta": "Segunda Clase Superior",
+          "description": "Completó el Diploma Avanzado en Tecnología Mecatrónica con Segunda Clase Superior, abarcando sistemas mecatrónicos, programación y resolución técnica de problemas."
+        },
+        "secondary_diploma": {
+          "title": "Diploma A2 en Electricidad Industrial",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Nota: A",
+          "description": "Completó el Diploma A2 en Electricidad Industrial con sólidas bases en instalación, bobinado de motores y mantenimiento de generadores."
+        },
+        "transcript": {
+          "title": "Certificado Académico en Electricidad Industrial",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Expediente Académico",
+          "description": "Certificado académico oficial que lista los módulos, créditos y resultados del programa de Electricidad Industrial."
+        }
+      }
+    }
+  },
+  "education": {
+    "title": "Educación",
+    "title_highlight": "y Formación",
+    "subtitle": "Cualificaciones académicas, títulos y diplomas."
+  },
+  "certificates": {
+    "title": "Certificados",
+    "subtitle": "Certificados y credenciales profesionales.",
+    "featured_badge": "Certificado profesional",
+    "view": "Ver Documento",
+    "items": {
+      "ef_set": {
+        "title": "Certificado de competencia en inglés",
+        "issuer": "EF Education First",
+        "level": "Nivel 7 – Intermedio",
+        "description": "Completó un Programa de Desarrollo de Competencias en Inglés de 12 meses impartido en asociación con la Mastercard Foundation y la Rwanda Development Board, y certificado por EF Education First."
+      }
+    }
+  },
+  "contact": {
+    "title": "Ponte en",
+    "title_highlight": "contacto",
+    "whatsapp": "Mensaje por WhatsApp",
+    "location_value": "Ruanda",
+    "labels": {
+      "email": "CORREO",
+      "phone": "TELÉFONO",
+      "location": "UBICACIÓN"
+    }
+  },
+  "footer": {
+    "description": "Técnico en Electricidad y Mecatrónica con Diploma Avanzado en Tecnología Mecatrónica. Especializado en instalación eléctrica, control de motores, automatización y planos eléctricos técnicos.",
+    "quick_links": "Enlaces Rápidos",
+    "connect": "Conectemos",
+    "connect_desc": "¿Tienes un proyecto eléctrico o de mecatrónica en mente? Hablemos sobre cómo podemos trabajar juntos.",
+    "get_in_touch": "Ponerse en Contacto",
+    "back_to_top": "Volver arriba",
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Hecho con corazón y código."
+  },
+  "github": {
+    "stats": "Estadísticas",
+    "total_year": "Contribuciones totales en {year}",
+    "total_all_time": "Contribuciones totales (histórico)",
+    "view_profile": "Ver Perfil",
+    "loading": "Cargando...",
+    "error_load": "Error: No se pudieron cargar los datos de GitHub. Por favor, verifica tu token y nombre de usuario.",
+    "error_token": "No se encontró token de GitHub en las variables de entorno.",
+    "stats_labels": {
+      "total": "Total",
+      "active_days": "Días activos",
+      "longest_streak": "Racha más larga",
+      "best_day": "Mejor día",
+      "days": "días"
+    },
+    "contribution_rate": "Tasa de Contribución",
+    "activity_desc": "días con actividad",
+    "legend_less": "Menos",
+    "legend_more": "Más",
+    "months": [
+      "Ene",
+      "Feb",
+      "Mar",
+      "Abr",
+      "May",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dic"
+    ],
+    "days": [
+      "Dom",
+      "Lun",
+      "Mar",
+      "Mié",
+      "Jue",
+      "Vie",
+      "Sáb"
+    ]
+  }
+}

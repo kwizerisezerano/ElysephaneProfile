@@ -1,0 +1,339 @@
+{
+  "navigation": {
+    "home": "Home",
+    "home_name": "MFITIMANA ELYSEPHANE",
+    "about": "About",
+    "skills": "Skills",
+    "services": "Services",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "certificates": "Certificates",
+    "contributions": "Contributions",
+    "contact": "Get In Touch"
+  },
+  "hero": {
+    "badge": "Electrical & Mechatronics Technician",
+    "greeting": "ELYSEPHANE",
+    "surname": "MFITIMANA",
+    "description": "Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology. Specialized in domestic and industrial electrical installation, motor control systems, electrical automation, pneumatic and hydraulic systems, and technical electrical drawings.",
+    "cta": "About Me",
+    "scroll": "Scroll down",
+    "download_resume": "Download Resume",
+    "view_resume": "View Resume"
+  },
+  "about": {
+    "title": "About",
+    "title_highlight": "Me",
+    "subtitle": "Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology, specializing in electrical installation, motor control, automation systems and technical electrical drawings.",
+    "description1": "I work across the full electrical lifecycle — generation, transmission, distribution and all electrical installations, both domestic and industrial. My hands-on experience covers installing electrical power protection systems, technical electrical drawings, pneumatic and hydraulic systems, and electrical automation.",
+    "description2": "In industrial work, I control electric motors using star-delta, direct-on-line and forward/reverse methods, and I operate and maintain electric generators and transformers. I also use engineering software including FluidSIM, MATLAB, SOLIDWORKS and TIA Portal. Alongside technical work, I have experience as a teacher.",
+    "stats": {
+      "years": { "value": "6+", "label": "Years Experience" },
+      "projects": { "value": "2", "label": "Diplomas Earned" },
+      "taught": { "value": "1", "label": "Year Teaching" }
+    },
+    "highlights": {
+      "backend": {
+        "title": "Electrical Installation",
+        "description": "Domestic and industrial electrical installation, power protection systems and technical electrical drawings"
+      },
+      "problem_solving": {
+        "title": "Motor Control",
+        "description": "Star-delta, direct-on-line and forward/reverse motor control, plus generator and transformer operation"
+      },
+      "mentoring": {
+        "title": "Teaching",
+        "description": "Teaching experience alongside technical electrical and mechatronics work"
+      },
+      "experience": {
+        "title": "Automation & Fluid Power",
+        "description": "Electrical automation, pneumatic and hydraulic system installation, and CAD/design software"
+      }
+    }
+  },
+  "skills": {
+    "title": "Technical",
+    "title_highlight": "Skills",
+    "subtitle": "Skills across electrical installation, motor control, automation and mechatronics design, combining hands-on field work with engineering software.",
+    "top_skills": "Top Skills",
+    "categories": {
+      "backend": "Electrical Installation",
+      "microservices": "Motor Control & Power Systems",
+      "databases": "Automation & Fluid Power",
+      "devops": "Engineering Software",
+      "mobile": "Electrical Systems"
+    },
+    "job_titles": [
+      "Electrical Technician",
+      "Mechatronics Technician",
+      "Electrical Installer",
+      "Automation Technician"
+    ],
+    "top_skills_list": [
+      "Electrical Installation",
+      "Motor Control Systems",
+      "Electrical Automation",
+      "Technical Electrical Drawing",
+      "Problem Solving"
+    ],
+    "skill_names": {
+      "domestic_installation": "Domestic Installation",
+      "industrial_installation": "Industrial Installation",
+      "power_protection": "Power Protection Systems",
+      "electrical_drawing": "Technical Electrical Drawing",
+      "star_delta": "Star-Delta Control",
+      "direct_online": "Direct-On-Line (DOL)",
+      "forward_reverse": "Forward & Reverse Control",
+      "generators": "Generators",
+      "transformers": "Transformers",
+      "plc": "PLC / TIA Portal",
+      "fluidsim": "FluidSIM",
+      "matlab": "MATLAB",
+      "solidworks": "SOLIDWORKS",
+      "pneumatic": "Pneumatic Systems",
+      "hydraulic": "Hydraulic Systems",
+      "winding": "Motor Winding & Rewinding",
+      "troubleshooting": "Problem Solving",
+      "system_analysis": "System Analysis"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "title_highlight": "Offered",
+    "subtitle": "Electrical and mechatronics services for domestic and industrial projects.",
+    "cta": "Discuss Your Project",
+    "list": {
+      "android": { "title": "Domestic Electrical Installation", "description": "Domestic electrical installation covering generation, transmission, distribution and complete household wiring." },
+      "application": { "title": "Industrial Electrical Installation", "description": "Industrial electricity installations and electrical systems for industry." },
+      "web_design": { "title": "Motor Control Systems", "description": "Electric motor control using star-delta, direct-on-line and forward/reverse methods." },
+      "web_dev": { "title": "Electrical Automation", "description": "Installation of electrical automation systems." },
+      "ux": { "title": "Pneumatic & Hydraulic Systems", "description": "Installation of pneumatic and hydraulic systems." },
+      "testing": { "title": "Power Protection Systems", "description": "Installation of electrical power protection systems." },
+      "mobile": { "title": "Generator & Transformer Services", "description": "Operating and maintaining electric generators and transformers." },
+      "security": { "title": "Technical Electrical Drawings", "description": "Technical electrical drawings for installations and systems." },
+      "database": { "title": "Motor Winding & Rewinding", "description": "Winding and rewinding of electrical motors." },
+      "microservices": { "title": "Mechatronics Systems Design", "description": "Mechatronics system design and simulation using FluidSIM, MATLAB and SOLIDWORKS." },
+      "api_gateway": { "title": "Automation Programming", "description": "Automation programming and configuration with TIA Portal." },
+      "email": { "title": "System Analysis", "description": "Analysis of electrical and mechatronics systems." },
+      "sms": { "title": "Problem Solving", "description": "Technical problem-solving for electrical installations and equipment." },
+      "payment": { "title": "Teaching & Training", "description": "Teaching electrical and technical subjects." },
+      "ai": { "title": "Electrical Maintenance", "description": "Maintenance of electrical generators, transformers and motor systems." }
+    }
+  },
+  "projects": {
+    "title": "Featured",
+    "title_highlight": "Projects",
+    "other_title": "Other",
+    "other_title_highlight": "Projects",
+    "featured_badge": "Featured",
+    "cta_discuss": "Discuss Project",
+    "cta_github": "Contact Me",
+    "items": {
+      "leazi": {
+        "title": "Domestic Electrical Installation",
+        "description": "Full Domestic Wiring",
+        "longDescription": "Domestic electrical installation work covering household circuits and electrical systems."
+      },
+      "geco": {
+        "title": "Industrial Electrical Installation",
+        "description": "Industrial Power Systems",
+        "longDescription": "Industrial electricity installation and electrical systems work."
+      },
+      "tmis": {
+        "title": "Motor Control Systems",
+        "description": "Star-Delta, DOL & Forward/Reverse",
+        "longDescription": "Electric motor control using star-delta, direct-on-line and forward/reverse methods."
+      },
+      "menya": {
+        "title": "Electrical Automation",
+        "description": "Automation Systems",
+        "longDescription": "Installation of electrical automation systems."
+      },
+      "marketspot": {
+        "title": "Pneumatic & Hydraulic Systems",
+        "description": "Fluid Power Installation",
+        "longDescription": "Installation of pneumatic and hydraulic systems."
+      },
+      "smartmarket": {
+        "title": "Generator & Transformer Work",
+        "description": "Operation & Maintenance",
+        "longDescription": "Operating and maintaining electric generators and transformers."
+      },
+      "tontinehub": {
+        "title": "Motor Winding & Rewinding",
+        "description": "Electric Motor Work",
+        "longDescription": "Winding and rewinding of electrical motors."
+      },
+      "elverbuena": {
+        "title": "Technical Electrical Drawings",
+        "description": "CAD & Documentation",
+        "longDescription": "Technical electrical drawings for installations and systems."
+      }
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Professional journey and hands-on industry experience in electrical and mechatronics systems.",
+    "types": {
+      "work": "Professional",
+      "teaching": "Teaching",
+      "study": "Education"
+    },
+    "skill_tags": {
+      "software_engineering": "Electrical Installation",
+      "database_systems": "Motor Control",
+      "network_security": "Power Systems",
+      "teaching": "Teaching",
+      "networking": "Electrical Systems",
+      "programming_basics": "Automation",
+      "programming": "TIA Portal",
+      "it_systems": "Mechatronics",
+      "database_management": "System Design",
+      "education": "Education",
+      "code_teaching": "Technical Training",
+      "software_development": "FluidSIM",
+      "database": "MATLAB",
+      "teamwork": "Teamwork",
+      "golang": "SOLIDWORKS",
+      "docker": "CAD",
+      "postgresql": "Electrical Drawing",
+      "redis": "Problem Solving",
+      "microservices": "Motor Control",
+      "rest_api": "Star-Delta",
+      "krakend": "Direct-On-Line",
+      "api_gateway": "Forward/Reverse",
+      "java": "Generators",
+      "flutter": "Transformers"
+    },
+    "items": {
+      "qonics": {
+        "title": "Electrical Technician",
+        "company": "",
+        "location": "",
+        "period": "2018 – 2023",
+        "description": "Installed electrical power protection systems, produced technical electrical drawings, and installed pneumatic and hydraulic systems and electrical automation. Worked on domestic electrical installation and industrial electricity — generation, transmission, distribution and all electrical installations. Controlled electric motors using star-delta, direct-on-line and forward/reverse methods, and operated and maintained electric generators and transformers."
+      },
+      "ukigali": {
+        "title": "Advanced Diploma in Mechatronics Technology",
+        "company": "RP Tumba",
+        "location": "Jan 2021 – May 2025",
+        "period": "Second Upper Class",
+        "description": "Completed Advanced Diploma in Mechatronics Technology with Second Upper Class, gaining comprehensive knowledge in mechatronics system programming and technical problem-solving."
+      },
+      "tumba": {
+        "title": "Diploma A2 in Industrial Electricity",
+        "company": "MIBILIZI Sainte Augustin TSS",
+        "location": "Jan 2017 – Jul 2019",
+        "period": "Grade: A",
+        "description": "Completed Diploma A2 in Industrial Electricity with strong foundations in domestic and industrial installation, winding and rewinding electrical motors, operating and maintaining electrical generators, plus problem-solving and system analysis skills through hands-on projects and teamwork."
+      },
+      "muhura_study": {
+        "title": "Electrical & Mechatronics",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      },
+      "muhura_teach": {
+        "title": "Teacher",
+        "company": "",
+        "location": "",
+        "period": "2024 – 2025",
+        "description": "Teacher (2024 – 2025)."
+      },
+      "bright": {
+        "title": "",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      }
+    },
+    "documents": {
+      "title": "Diplomas & Documents",
+      "view": "View Document",
+      "items": {
+        "advanced_diploma": {
+          "title": "Advanced Diploma in Mechatronics Technology",
+          "issuer": "RP Tumba",
+          "meta": "Second Upper Class",
+          "description": "Completed the Advanced Diploma in Mechatronics Technology with Second Upper Class, covering mechatronics systems, programming and technical problem-solving."
+        },
+        "secondary_diploma": {
+          "title": "Diploma A2 in Industrial Electricity",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Grade: A",
+          "description": "Completed the Diploma A2 in Industrial Electricity with strong foundations in installation, motor winding and generator maintenance."
+        },
+        "transcript": {
+          "title": "Transcript in Industrial Electricity",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Academic Record",
+          "description": "Official academic transcript listing the modules, credits and results of the Industrial Electricity program."
+        }
+      }
+    }
+  },
+  "education": {
+    "title": "Education",
+    "title_highlight": "& Background",
+    "subtitle": "Academic qualifications, degrees and diplomas."
+  },
+  "certificates": {
+    "title": "Certificates",
+    "subtitle": "Professional certificates and credentials.",
+    "featured_badge": "Professional Certificate",
+    "view": "View Document",
+    "items": {
+      "ef_set": {
+        "title": "English Proficiency Certificate",
+        "issuer": "EF Education First",
+        "level": "Level 7 – Intermediate",
+        "description": "Completed a 12-Month English Proficiency Development Program delivered in partnership with the Mastercard Foundation and the Rwanda Development Board, certified by EF Education First."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in",
+    "title_highlight": "touch",
+    "whatsapp": "Message on WhatsApp",
+    "location_value": "Rwanda",
+    "labels": {
+      "email": "EMAIL",
+      "phone": "PHONE",
+      "location": "LOCATION"
+    }
+  },
+  "footer": {
+    "description": "Electrical and Mechatronics Technician with an Advanced Diploma in Mechatronics Technology. Specialized in electrical installation, motor control, automation and technical electrical drawings.",
+    "quick_links": "Quick Links",
+    "connect": "Let's Connect",
+    "connect_desc": "Have an electrical or mechatronics project in mind? Let's discuss how we can work together.",
+    "get_in_touch": "Get in Touch",
+    "back_to_top": "Back to top",
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Made with Heart and code."
+  },
+  "github": {
+    "stats": "Stats",
+    "total_year": "Total contributions in {year}",
+    "total_all_time": "Total contributions (all time)",
+    "view_profile": "View Profile",
+    "loading": "Loading...",
+    "error_load": "Error: Could not load GitHub data. Please check your token and username.",
+    "error_token": "No GitHub token found in environment variables.",
+    "stats_labels": {
+      "total": "Total",
+      "active_days": "Active days",
+      "longest_streak": "Longest streak",
+      "best_day": "Best day",
+      "days": "days"
+    },
+    "contribution_rate": "Contribution Rate",
+    "activity_desc": "days with activity",
+    "legend_less": "Less",
+    "legend_more": "More",
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "days": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+  }
+}

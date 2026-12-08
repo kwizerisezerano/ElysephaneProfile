@@ -1,0 +1,414 @@
+{
+  "navigation": {
+    "home": "Nyumbani",
+    "home_name": "MFITIMANA ELYSEPHANE",
+    "about": "Kuhusu",
+    "skills": "Ujuzi",
+    "services": "Huduma",
+    "projects": "Miradi",
+    "experience": "Uzoefu",
+    "education": "Elimu",
+    "certificates": "Vyeti",
+    "contributions": "Michango",
+    "contact": "Wasiliana Nasi"
+  },
+  "hero": {
+    "badge": "Fundi wa Umeme na Mikmekaniki",
+    "greeting": "ELYSEPHANE",
+    "surname": "MFITIMANA",
+    "description": "Fundi wa Umeme na Mikmekaniki mwenye Diploma ya Juu ya Teknolojia ya Mikmekaniki. Amerelewa katika ufungaji wa umeme wa nyumbani na viwandani, mifumo ya udhibiti wa injini, otomatiki ya umeme, mifumo ya pneumatiki na hidrauliki, na michoro ya kiufundi ya umeme.",
+    "cta": "Kuhusu Mimi",
+    "scroll": "Sogeza chini",
+    "download_resume": "Pakua Wasifu",
+    "view_resume": "Tazama Wasifu"
+  },
+  "about": {
+    "title": "Kuhusu",
+    "title_highlight": "Mimi",
+    "subtitle": "Fundi wa Umeme na Mikmekaniki mwenye Diploma ya Juu ya Teknolojia ya Mikmekaniki, aliyebobea katika ufungaji wa umeme, udhibiti wa injini, mifumo ya otomatiki na michoro ya kiufundi ya umeme.",
+    "description1": "Ninafanya kazi katika mzunguko wote wa umeme — uzalishaji, upitishaji, usambazaji na ufungaji wote wa umeme, wa nyumbani na viwandani. Uzoefu wangu wa vitendo unajumuisha kufunga mifumo ya ulinzi wa umeme, michoro ya kiufundi ya umeme, mifumo ya pneumatiki na hidrauliki, na otomatiki ya umeme.",
+    "description2": "Kazi za viwandani, ninadhibiti injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma, na kuendesha na kutunza jenereta na transfoma za umeme. Pia natumia programu za uhandisi kama FluidSIM, MATLAB, SOLIDWORKS na TIA Portal. Nje ya kazi za kiufundi, nina uzoefu wa kufundisha.",
+    "stats": {
+      "years": {
+        "value": "6+",
+        "label": "Miaka ya Uzoefu"
+      },
+      "projects": {
+        "value": "2",
+        "label": "Diploma Zilizopatikana"
+      },
+      "taught": {
+        "value": "1",
+        "label": "Mwaka wa Kufundisha"
+      }
+    },
+    "highlights": {
+      "backend": {
+        "title": "Ufungaji wa Umeme",
+        "description": "Ufungaji wa umeme wa nyumbani na viwandani, mifumo ya ulinzi wa umeme na michoro ya kiufundi ya umeme"
+      },
+      "problem_solving": {
+        "title": "Udhibiti wa Injini",
+        "description": "Udhibiti wa injini kwa star-delta, direct-on-line na mbele/nyuma, pamoja na uendeshaji wa jenereta na transfoma"
+      },
+      "mentoring": {
+        "title": "Kufundisha",
+        "description": "Uzoefu wa kufundisha kando ya kazi za umeme na mikmekaniki za kiufundi"
+      },
+      "experience": {
+        "title": "Otomatiki na Nguvu ya Maji",
+        "description": "Otomatiki ya umeme, ufungaji wa mifumo ya pneumatiki na hidrauliki, na programu za CAD na usanifu"
+      }
+    }
+  },
+  "skills": {
+    "title": "Ujuzi wa",
+    "title_highlight": "Kiufundi",
+    "subtitle": "Ujuzi katika ufungaji wa umeme, udhibiti wa injini, otomatiki na usanifu wa mikmekaniki, ukichanganya kazi ya vitendo ya shambani na programu za uhandisi.",
+    "top_skills": "Ujuzi wa Juu",
+    "categories": {
+      "backend": "Ufungaji wa Umeme",
+      "microservices": "Udhibiti wa Injini na Mifumo ya Umeme",
+      "databases": "Otomatiki na Nguvu ya Maji",
+      "devops": "Programu za Uhandisi",
+      "mobile": "Mifumo ya Umeme"
+    },
+    "job_titles": [
+      "Fundi wa Umeme",
+      "Fundi wa Mikmekaniki",
+      "Mfugaji wa Umeme",
+      "Fundi wa Otomatiki"
+    ],
+    "top_skills_list": [
+      "Ufungaji wa Umeme",
+      "Mifumo ya Udhibiti wa Injini",
+      "Otomatiki ya Umeme",
+      "Michoro ya Kiufundi ya Umeme",
+      "Utatuzi wa Matatizo"
+    ],
+    "skill_names": {
+      "domestic_installation": "Ufungaji wa Nyumbani",
+      "industrial_installation": "Ufungaji wa Viwandani",
+      "power_protection": "Mifumo ya Ulinzi wa Umeme",
+      "electrical_drawing": "Michoro ya Kiufundi ya Umeme",
+      "star_delta": "Udhibiti wa Star-Delta",
+      "direct_online": "Direct-On-Line (DOL)",
+      "forward_reverse": "Udhibiti wa Mbele na Nyuma",
+      "generators": "Jenereta",
+      "transformers": "Transfoma",
+      "plc": "PLC / TIA Portal",
+      "fluidsim": "FluidSIM",
+      "matlab": "MATLAB",
+      "solidworks": "SOLIDWORKS",
+      "pneumatic": "Mifumo ya Pneumatiki",
+      "hydraulic": "Mifumo ya Hidrauliki",
+      "winding": "Upangaji na Kupangua Injini",
+      "troubleshooting": "Utatuzi wa Matatizo",
+      "system_analysis": "Uchambuzi wa Mifumo"
+    }
+  },
+  "services": {
+    "title": "Huduma",
+    "title_highlight": "Zinazotolewa",
+    "subtitle": "Huduma za umeme na mikmekaniki kwa miradi ya nyumbani na viwandani.",
+    "cta": "Jadili Mradi Wako",
+    "list": {
+      "android": {
+        "title": "Ufungaji wa Umeme wa Nyumbani",
+        "description": "Ufungaji wa umeme wa nyumbani unaohusu uzalishaji, upitishaji, usambazaji na uunganishaji kamili wa nyumba."
+      },
+      "application": {
+        "title": "Ufungaji wa Umeme wa Viwandani",
+        "description": "Ufungaji wa umeme wa viwandani na mifumo ya umeme kwa sekta ya viwanda."
+      },
+      "web_design": {
+        "title": "Mifumo ya Udhibiti wa Injini",
+        "description": "Udhibiti wa injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma."
+      },
+      "web_dev": {
+        "title": "Otomatiki ya Umeme",
+        "description": "Ufungaji wa mifumo ya otomatiki ya umeme."
+      },
+      "ux": {
+        "title": "Mifumo ya Pneumatiki na Hidrauliki",
+        "description": "Ufungaji wa mifumo ya pneumatiki na hidrauliki."
+      },
+      "testing": {
+        "title": "Mifumo ya Ulinzi wa Umeme",
+        "description": "Ufungaji wa mifumo ya ulinzi wa umeme."
+      },
+      "mobile": {
+        "title": "Huduma za Jenereta na Transfoma",
+        "description": "Uendeshaji na matengenezo ya jenereta na transfoma za umeme."
+      },
+      "security": {
+        "title": "Michoro ya Kiufundi ya Umeme",
+        "description": "Michoro ya kiufundi ya umeme kwa ufungaji na mifumo."
+      },
+      "database": {
+        "title": "Upangaji na Kupangua Injini",
+        "description": "Upangaji na kupangua injini za umeme."
+      },
+      "microservices": {
+        "title": "Usanifu wa Mifumo ya Mikmekaniki",
+        "description": "Usanifu na uigaji wa mifumo ya mikmekaniki kwa kutumia FluidSIM, MATLAB na SOLIDWORKS."
+      },
+      "api_gateway": {
+        "title": "Upangaji wa Otomatiki",
+        "description": "Upangaji na usanidi wa otomatiki kwa TIA Portal."
+      },
+      "email": {
+        "title": "Uchambuzi wa Mifumo",
+        "description": "Uchambuzi wa mifumo ya umeme na mikmekaniki."
+      },
+      "sms": {
+        "title": "Utatuzi wa Matatizo",
+        "description": "Utatuzi wa kiufundi wa matatizo ya ufungaji na vifaa vya umeme."
+      },
+      "payment": {
+        "title": "Kufundisha na Mafunzo",
+        "description": "Kufundisha masomo ya umeme na ya kiufundi."
+      },
+      "ai": {
+        "title": "Matengenezo ya Umeme",
+        "description": "Matengenezo ya jenereta za umeme, transfoma na mifumo ya injini."
+      }
+    }
+  },
+  "projects": {
+    "title": "Miradi",
+    "title_highlight": "Muhimu",
+    "other_title": "Miradi",
+    "other_title_highlight": "Mingine",
+    "featured_badge": "Iliyoangaziwa",
+    "cta_discuss": "Jadili Mradi",
+    "cta_github": "Wasiliana Nami",
+    "items": {
+      "leazi": {
+        "title": "Ufungaji wa Umeme wa Nyumbani",
+        "description": "Uunganishaji Kamili wa Nyumba",
+        "longDescription": "Kazi ya ufungaji wa umeme wa nyumbani inayohusu mizunguko ya nyumba na mifumo ya umeme."
+      },
+      "geco": {
+        "title": "Ufungaji wa Umeme wa Viwandani",
+        "description": "Mifumo ya Umeme ya Viwandani",
+        "longDescription": "Ufungaji wa umeme wa viwandani na kazi ya mifumo ya umeme."
+      },
+      "tmis": {
+        "title": "Mifumo ya Udhibiti wa Injini",
+        "description": "Star-Delta, DOL na Mbele/Nyuma",
+        "longDescription": "Udhibiti wa injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma."
+      },
+      "menya": {
+        "title": "Otomatiki ya Umeme",
+        "description": "Mifumo ya Otomatiki",
+        "longDescription": "Ufungaji wa mifumo ya otomatiki ya umeme."
+      },
+      "marketspot": {
+        "title": "Mifumo ya Pneumatiki na Hidrauliki",
+        "description": "Ufungaji wa Nguvu ya Maji",
+        "longDescription": "Ufungaji wa mifumo ya pneumatiki na hidrauliki."
+      },
+      "smartmarket": {
+        "title": "Kazi ya Jenereta na Transfoma",
+        "description": "Uendeshaji na Matengenezo",
+        "longDescription": "Uendeshaji na matengenezo ya jenereta na transfoma za umeme."
+      },
+      "tontinehub": {
+        "title": "Upangaji na Kupangua Injini",
+        "description": "Kazi ya Injini ya Umeme",
+        "longDescription": "Upangaji na kupangua injini za umeme."
+      },
+      "elverbuena": {
+        "title": "Michoro ya Kiufundi ya Umeme",
+        "description": "CAD na Nyaraka",
+        "longDescription": "Michoro ya kiufundi ya umeme kwa ufungaji na mifumo."
+      }
+    }
+  },
+  "experience": {
+    "title": "Uzoefu",
+    "subtitle": "Safari ya kitaaluma na uzoefu wa vitendo wa tasnia katika mifumo ya umeme na mikmekaniki.",
+    "types": {
+      "work": "Kitaaluma",
+      "teaching": "Kufundisha",
+      "study": "Elimu"
+    },
+    "skill_tags": {
+      "software_engineering": "Ufungaji wa Umeme",
+      "database_systems": "Udhibiti wa Injini",
+      "network_security": "Mifumo ya Umeme",
+      "teaching": "Kufundisha",
+      "networking": "Mifumo ya Umeme",
+      "programming_basics": "Otomatiki",
+      "programming": "TIA Portal",
+      "it_systems": "Mikmekaniki",
+      "database_management": "Usanifu wa Mifumo",
+      "education": "Elimu",
+      "code_teaching": "Mafunzo ya Kiufundi",
+      "software_development": "FluidSIM",
+      "database": "MATLAB",
+      "teamwork": "Kazi ya Pamoja",
+      "golang": "SOLIDWORKS",
+      "docker": "CAD",
+      "postgresql": "Michoro ya Umeme",
+      "redis": "Utatuzi wa Matatizo",
+      "microservices": "Udhibiti wa Injini",
+      "rest_api": "Star-Delta",
+      "krakend": "Direct-On-Line",
+      "api_gateway": "Mbele/Nyuma",
+      "java": "Jenereta",
+      "flutter": "Transfoma"
+    },
+    "items": {
+      "qonics": {
+        "title": "Fundi wa Umeme",
+        "company": "",
+        "location": "",
+        "period": "2018 – 2023",
+        "description": "Nilifunga mifumo ya ulinzi wa umeme, kutengeneza michoro ya kiufundi ya umeme, na kufunga mifumo ya pneumatiki na hidrauliki na otomatiki ya umeme. Nilifanya kazi kwenye ufungaji wa umeme wa nyumbani na umeme wa viwandani — uzalishaji, upitishaji, usambazaji na ufungaji wote wa umeme. Nilidhibiti injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma, na kuendesha na kutunza jenereta na transfoma za umeme."
+      },
+      "ukigali": {
+        "title": "Diploma ya Juu ya Teknolojia ya Mikmekaniki",
+        "company": "RP Tumba",
+        "location": "Jan 2021 – Mei 2025",
+        "period": "Daraja la Kwanza ya Juu",
+        "description": "Nilikamilisha Diploma ya Juu ya Teknolojia ya Mikmekaniki kwa Daraja la Kwanza ya Juu, nikipata maarifa kamili katika programu ya mifumo ya mikmekaniki na utatuzi wa kiufundi wa matatizo."
+      },
+      "tumba": {
+        "title": "Diploma A2 ya Umeme wa Viwandani",
+        "company": "MIBILIZI Sainte Augustin TSS",
+        "location": "Jan 2017 – Jul 2019",
+        "period": "Daraja: A",
+        "description": "Nilikamilisha Diploma A2 ya Umeme wa Viwandani kwa misingi imara ya ufungaji wa nyumbani na viwandani, upangaji na kupangua injini za umeme, kuendesha na kutunza jenereta za umeme, pamoja na ujuzi wa utatuzi wa matatizo na uchambuzi wa mifumo kupitia miradi ya vitendo na kazi ya pamoja."
+      },
+      "muhura_study": {
+        "title": "Umeme na Mikmekaniki",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      },
+      "muhura_teach": {
+        "title": "Mwalimu",
+        "company": "",
+        "location": "",
+        "period": "2024 – 2025",
+        "description": "Mwalimu (2024 – 2025)."
+      },
+      "bright": {
+        "title": "",
+        "company": "",
+        "location": "",
+        "period": "",
+        "description": ""
+      }
+    },
+    "documents": {
+      "title": "Diploma na Nyaraka",
+      "view": "Tazama Hati",
+      "items": {
+        "advanced_diploma": {
+          "title": "Diploma ya Juu ya Teknolojia ya Mikmekaniki",
+          "issuer": "RP Tumba",
+          "meta": "Daraja la Kwanza ya Juu",
+          "description": "Nilikamilisha Diploma ya Juu ya Teknolojia ya Mikmekaniki kwa Daraja la Kwanza ya Juu, ikifunika mifumo ya mikmekaniki, programu na utatuzi wa kiufundi wa matatizo."
+        },
+        "secondary_diploma": {
+          "title": "Diploma A2 ya Umeme wa Viwandani",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Daraja: A",
+          "description": "Nilikamilisha Diploma A2 ya Umeme wa Viwandani kwa misingi imara ya ufungaji, upangaji wa injini na matengenezo ya jenereta."
+        },
+        "transcript": {
+          "title": "Rekodi ya Masomo ya Umeme wa Viwandani",
+          "issuer": "MIBILIZI Sainte Augustin TSS",
+          "meta": "Rekodi ya Kitaaluma",
+          "description": "Rekodi rasmi ya masomo inayoorodhesha moduli, mikopo na matokeo ya programu ya Umeme wa Viwandani."
+        }
+      }
+    }
+  },
+  "education": {
+    "title": "Elimu",
+    "title_highlight": "na Historia",
+    "subtitle": "Sifa za kitaaluma, shahada na diploma."
+  },
+  "certificates": {
+    "title": "Vyeti",
+    "subtitle": "Vyeti na ithibati za kitaaluma.",
+    "featured_badge": "Cheti cha kitaalamu",
+    "view": "Tazama Hati",
+    "items": {
+      "ef_set": {
+        "title": "Cheti cha Ustadi wa Kiingereza",
+        "issuer": "EF Education First",
+        "level": "Kiwango 7 – cha Kati",
+        "description": "Alikamilisha Programu ya Maendeleo ya Ustadi wa Kiingereza ya miezi 12 iliyotekelezwa kwa ushirikiano na Mastercard Foundation na Rwanda Development Board, na kuthibitishwa na EF Education First."
+      }
+    }
+  },
+  "contact": {
+    "title": "Wasiliana",
+    "title_highlight": "nasi",
+    "whatsapp": "Tuma ujumbe kwenye WhatsApp",
+    "location_value": "Rwanda",
+    "labels": {
+      "email": "BARUA PEPE",
+      "phone": "SIMU",
+      "location": "MAHALI"
+    }
+  },
+  "footer": {
+    "description": "Fundi wa Umeme na Mikmekaniki mwenye Diploma ya Juu ya Teknolojia ya Mikmekaniki. Amerelewa katika ufungaji wa umeme, udhibiti wa injini, otomatiki na michoro ya kiufundi ya umeme.",
+    "quick_links": "Viungo vya Haraka",
+    "connect": "Wacha Tuungane",
+    "connect_desc": "Una mradi wa umeme au mikmekaniki akilini? Wacha tujadili jinsi tunavyoweza kufanya kazi pamoja.",
+    "get_in_touch": "Wasiliana Nasi",
+    "back_to_top": "Rudi juu",
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Imetengenezwa kwa Moyo na msimbo."
+  },
+  "github": {
+    "stats": "Takwimu",
+    "total_year": "Jumla ya michango katika {year}",
+    "total_all_time": "Jumla ya michango (wakati wote)",
+    "view_profile": "Tazama Wasifu",
+    "loading": "Inapakia...",
+    "error_load": "Hitilafu: Imeshindwa kupakia data ya GitHub. Tafadhali angalia tokeni na jina lako la mtumiaji.",
+    "error_token": "Hakuna tokeni ya GitHub iliyopatikana kwenye vigezo vya mazingira.",
+    "stats_labels": {
+      "total": "Jumla",
+      "active_days": "Siku amilifu",
+      "longest_streak": "Mfululizo mrefu zaidi",
+      "best_day": "Siku bora",
+      "days": "siku"
+    },
+    "contribution_rate": "Kiwango cha Mchango",
+    "activity_desc": "siku zenye shughuli",
+    "legend_less": "Kidogo",
+    "legend_more": "Zaidi",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "Mei",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Des"
+    ],
+    "days": [
+      "Jumapili",
+      "Jumatatu",
+      "Jumanne",
+      "Jumatano",
+      "Alhamisi",
+      "Ijumaa",
+      "Jumamosi"
+    ]
+  }
+}
