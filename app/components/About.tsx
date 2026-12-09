@@ -4,9 +4,20 @@ import React, { useEffect, useRef, useState } from 'react'
 import { Zap, Lightbulb, Users, Briefcase } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
+const GAUGES = [
+  { val: 7, label: 'Years Experience', cy: false },
+  { val: 2, label: 'Diplomas', cy: false },
+  { val: 4, label: 'Modules Taught', cy: true },
+] as const
+
+const CIRC = 289.03
+const BUS_NODES = [8, 68, 148, 232, 312, 392].map((cx, i) => ({ cx, delay: `${i * 0.9}s` }))
+const BUS_RECTS = [56, 136, 220, 300, 380]
+
 export default function About() {
   const [isVisible, setIsVisible] = useState(false)
   const [counts, setCounts] = useState<number[]>([0, 0, 0])
+  const [gCounts, setGCounts] = useState<number[]>([0, 0, 0])
   const sectionRef = useRef<HTMLElement>(null)
   const { t } = useLanguage()
 
@@ -87,6 +98,27 @@ export default function About() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isVisible])
 
+  // Gauge count-up, same reveal trigger
+  useEffect(() => {
+    if (!isVisible) return
+    const target = GAUGES.map((g) => g.val)
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setGCounts(target)
+      return
+    }
+    const duration = 1400
+    const start = performance.now()
+    let frame = 0
+    const tick = (now: number) => {
+      const p = Math.min((now - start) / duration, 1)
+      const eased = 1 - Math.pow(1 - p, 3)
+      setGCounts(target.map((v) => Math.round(v * eased)))
+      if (p < 1) frame = requestAnimationFrame(tick)
+    }
+    frame = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(frame)
+  }, [isVisible])
+
   return (
     <section id="about" ref={sectionRef} className="section">
       <div className="wrap">
@@ -130,27 +162,93 @@ export default function About() {
             </p>
           </div>
 
+          {/* Instrument cluster */}
           <div
-            className={`reveal relative max-w-[420px] overflow-hidden rounded-[5px] border border-[var(--line)] min-[980px]:max-w-none ${isVisible ? 'in' : ''}`}
+            className={`panel brk reveal px-[18px] pt-[18px] pb-5 ${isVisible ? 'in' : ''}`}
             style={{ ['--d' as any]: '120ms' }}
+            role="img"
+            aria-label="Instrument panel showing key career facts and a live power-bus trace"
           >
-            <img
-              src="/profile.png"
-              alt="Portrait of MFITIMANA ELYSEPHANE, Electrical and Mechatronics Technician"
-              loading="lazy"
-              className="w-full aspect-[4/5] object-cover object-[50%_24%]"
-              style={{ filter: 'grayscale(.35) contrast(1.06) brightness(.92)' }}
-            />
-            <div
-              className="pointer-events-none absolute inset-0"
-              style={{
-                background:
-                  'linear-gradient(180deg,rgba(10,15,24,0) 40%,rgba(10,15,24,.82)),linear-gradient(0deg,rgba(53,208,224,.14),transparent 44%)',
-              }}
-            />
-            <span className="absolute bottom-3 left-3 z-[2] rounded-[3px] border border-[var(--line)] bg-[rgba(9,13,21,.72)] px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-ink">
-              MFITIMANA · ELYSEPHANE
-            </span>
+            <div className="mb-4 flex items-center justify-between border-b border-[var(--line)] pb-[14px] font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+              <span className="flex items-center gap-2 text-ink">
+                <span
+                  aria-hidden="true"
+                  className="h-[7px] w-[7px] rounded-full bg-electric"
+                  style={{ boxShadow: '0 0 9px rgb(var(--c-electric))' }}
+                />
+                PWR / SIGNAL BUS — CH 02
+              </span>
+              <span>230 V AC · 50 HZ</span>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3 max-[640px]:gap-[6px]">
+              {GAUGES.map((g, i) => (
+                <div key={g.label} className="text-center">
+                  <svg
+                    className={`gauge${g.cy ? ' cy' : ''}${isVisible ? ' in' : ''}`}
+                    viewBox="0 0 120 120"
+                    style={{
+                      '--circ': CIRC,
+                      '--off': (CIRC * (1 - Math.min(100, g.val * 20) / 100)).toFixed(2),
+                    } as React.CSSProperties}
+                  >
+                    <circle className="g-track" cx="60" cy="60" r="46" />
+                    <circle className="g-val" cx="60" cy="60" r="46" />
+                  </svg>
+                  <div className="-mt-[6px] font-display text-[20px] font-semibold tracking-[0.02em] text-ink">
+                    {gCounts[i]}
+                  </div>
+                  <div className="mt-[5px] font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted">
+                    {g.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-[18px] border-t border-[var(--line)] pt-4">
+              <svg viewBox="0 0 480 78" aria-hidden="true" className="block h-16 w-full overflow-visible">
+                <path className="bus-base" d="M8 40 H472" />
+                <path className="bus-trace" d="M8 40 H472" />
+                <g stroke="rgba(53,208,224,.35)" strokeWidth="1.4" fill="none">
+                  <path d="M68 40 V58 M148 40 V58 M232 40 V58 M312 40 V58 M392 40 V58" />
+                </g>
+                <g fill="none" stroke="var(--line-strong)" strokeWidth="1.3">
+                  {BUS_RECTS.map((x) => (
+                    <rect key={x} x={x} y="58" width="24" height="12" rx="1" />
+                  ))}
+                </g>
+                {BUS_NODES.map((n) => (
+                  <circle
+                    key={n.cx}
+                    className="bus-node hot"
+                    cx={n.cx}
+                    cy="40"
+                    r="5"
+                    style={{ animationDelay: n.delay }}
+                  />
+                ))}
+                <circle className="bus-node" cx="472" cy="40" r="5" />
+              </svg>
+            </div>
+
+            <div className="mt-2 grid grid-cols-3 gap-[10px] border-t border-[var(--line)] pt-[14px] max-[640px]:gap-[6px]">
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Voltage</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
+                  230 <small className="font-mono text-[10px] font-normal text-muted">V AC</small>
+                </div>
+              </div>
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Frequency</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
+                  50.0 <small className="font-mono text-[10px] font-normal text-muted">Hz</small>
+                </div>
+              </div>
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Status</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ok">NOMINAL</div>
+              </div>
+            </div>
           </div>
         </div>
 

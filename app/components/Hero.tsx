@@ -1,16 +1,7 @@
 'use client'
 
-import { useEffect, useRef, useState, type CSSProperties } from 'react'
-import { Mail, MessageCircle } from 'lucide-react'
+import { Mail, MessageCircle, Zap } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
-
-const CIRC = 289.03
-
-const GAUGES = [
-  { val: 5, label: 'Years in Field', cy: false },
-  { val: 2, label: 'Diplomas', cy: false },
-  { val: 4, label: 'Modules Taught', cy: true },
-] as const
 
 const META = [
   { k: 'Location', v: 'Rwanda' },
@@ -26,50 +17,8 @@ const SOCIALS = [
   },
 ] as const
 
-const BUS_NODES = [8, 68, 148, 232, 312, 392].map((cx, i) => ({ cx, delay: `${i * 0.9}s` }))
-const BUS_RECTS = [56, 136, 220, 300, 380]
-
 export default function Hero() {
   const { t } = useLanguage()
-  const clusterRef = useRef<HTMLDivElement>(null)
-  const [inView, setInView] = useState(false)
-  const [counts, setCounts] = useState<number[]>([0, 0, 0])
-
-  useEffect(() => {
-    const el = clusterRef.current
-    if (!el) return
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setInView(true)
-          observer.unobserve(entry.target)
-        }
-      },
-      { threshold: 0.35 }
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
-  }, [])
-
-  useEffect(() => {
-    if (!inView) return
-    const target = GAUGES.map((g) => g.val)
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setCounts(target)
-      return
-    }
-    const duration = 1400
-    const start = performance.now()
-    let frame = 0
-    const tick = (now: number) => {
-      const p = Math.min((now - start) / duration, 1)
-      const eased = 1 - Math.pow(1 - p, 3)
-      setCounts(target.map((v) => Math.round(v * eased)))
-      if (p < 1) frame = requestAnimationFrame(tick)
-    }
-    frame = requestAnimationFrame(tick)
-    return () => cancelAnimationFrame(frame)
-  }, [inView])
 
   const scrollTo = (id: string) => {
     const el = document.querySelector(id)
@@ -90,7 +39,7 @@ export default function Hero() {
               <span className="text-ink">{t('hero.greeting')}</span>
               <span
                 className="block text-transparent"
-                style={{ WebkitTextStroke: '1.4px rgb(var(--c-ink) / 0.55)' } as CSSProperties}
+                style={{ WebkitTextStroke: '1.4px rgb(var(--c-ink) / 0.55)' } as React.CSSProperties}
               >
                 {t('hero.surname')}
               </span>
@@ -152,92 +101,80 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* RIGHT — instrument cluster */}
-          <div
-            ref={clusterRef}
-            className="instrument panel brk reveal in min-w-0 px-[18px] pt-[18px] pb-5"
-            style={{ '--d': '120ms' } as CSSProperties}
-            role="img"
-            aria-label="Instrument panel showing key career facts and a live power-bus trace"
-          >
-            <div className="mb-4 flex items-center justify-between border-b border-[var(--line)] pb-[14px] font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+          {/* RIGHT — portrait panel */}
+          <div className="instrument panel brk reveal in min-w-0 overflow-hidden">
+            <div className="flex items-center justify-between border-b border-[var(--line)] px-[18px] py-[14px] font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
               <span className="flex items-center gap-2 text-ink">
                 <span
                   aria-hidden="true"
                   className="h-[7px] w-[7px] rounded-full bg-electric"
                   style={{ boxShadow: '0 0 9px rgb(var(--c-electric))' }}
                 />
-                PWR / SIGNAL BUS — CH 01
+                OPERATOR FILE — CH 01
               </span>
-              <span>PRI · 50 HZ</span>
+              <span>230 V AC · 50 HZ</span>
             </div>
-
-            <div className="grid grid-cols-3 gap-3 max-[640px]:gap-[6px]">
-              {GAUGES.map((g, i) => (
-                <div key={g.label} className="text-center">
-                  <svg
-                    className={`gauge${g.cy ? ' cy' : ''}${inView ? ' in' : ''}`}
-                    viewBox="0 0 120 120"
-                    style={{
-                      '--circ': CIRC,
-                      '--off': (CIRC * (1 - Math.min(100, g.val * 20) / 100)).toFixed(2),
-                    } as CSSProperties}
-                  >
-                    <circle className="g-track" cx="60" cy="60" r="46" />
-                    <circle className="g-val" cx="60" cy="60" r="46" />
-                  </svg>
-                  <div className="-mt-[6px] font-display text-[20px] font-semibold tracking-[0.02em] text-ink">
-                    {counts[i]}
-                  </div>
-                  <div className="mt-[5px] font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted">
-                    {g.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-[18px] border-t border-[var(--line)] pt-4">
-              <svg viewBox="0 0 480 78" aria-hidden="true" className="block h-16 w-full overflow-visible">
-                <path className="bus-base" d="M8 40 H472" />
-                <path className="bus-trace" d="M8 40 H472" />
-                <g stroke="rgba(53,208,224,.35)" strokeWidth="1.4" fill="none">
-                  <path d="M68 40 V58 M148 40 V58 M232 40 V58 M312 40 V58 M392 40 V58" />
+            <div className="relative">
+              {/* voltage watermark */}
+              <Zap
+                aria-hidden="true"
+                className="pointer-events-none absolute right-4 top-4 z-[1] h-16 w-16 text-electric/25"
+                fill="currentColor"
+                strokeWidth={1}
+              />
+              {/* circuit corner traces */}
+              <svg
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 z-[1] h-full w-full opacity-40"
+                viewBox="0 0 400 500"
+                fill="none"
+              >
+                <g stroke="rgb(var(--c-electric))" strokeWidth="1.2" opacity="0.5">
+                  <path d="M0 60 H70 L95 85 H150" />
+                  <path d="M400 90 H330 L305 115 H250" />
+                  <path d="M0 440 H80 L105 415 H170" />
+                  <path d="M400 460 H320 L295 435 H230" />
                 </g>
-                <g fill="none" stroke="var(--line-strong)" strokeWidth="1.3">
-                  {BUS_RECTS.map((x) => (
-                    <rect key={x} x={x} y="58" width="24" height="12" rx="1" />
-                  ))}
+                <g fill="rgb(var(--c-hazard))">
+                  <circle cx="150" cy="85" r="3.5" />
+                  <circle cx="250" cy="115" r="3.5" />
+                  <circle cx="170" cy="415" r="3.5" />
+                  <circle cx="230" cy="435" r="3.5" />
                 </g>
-                {BUS_NODES.map((n) => (
-                  <circle
-                    key={n.cx}
-                    className="bus-node hot"
-                    cx={n.cx}
-                    cy="40"
-                    r="5"
-                    style={{ animationDelay: n.delay }}
-                  />
-                ))}
-                <circle className="bus-node" cx="472" cy="40" r="5" />
               </svg>
+              <img
+                src="/profile.png"
+                alt="Portrait of MFITIMANA ELYSEPHANE, Electrical and Mechatronics Technician"
+                className="block aspect-[4/5] w-full object-cover object-[50%_24%]"
+                style={{ filter: 'grayscale(.35) contrast(1.06) brightness(.92)' }}
+              />
+              <div
+                className="pointer-events-none absolute inset-0"
+                style={{
+                  background:
+                    'linear-gradient(180deg,rgba(10,15,24,0) 40%,rgba(10,15,24,.82)),linear-gradient(0deg,rgba(53,208,224,.14),transparent 44%)',
+                }}
+              />
+              <span className="absolute bottom-3 left-3 z-[2] rounded-[3px] border border-[var(--line)] bg-[rgba(9,13,21,.72)] px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-ink">
+                MFITIMANA · ELYSEPHANE
+              </span>
+              <span className="absolute bottom-3 right-3 z-[2] flex items-center gap-1.5 rounded-[3px] border border-copper/50 bg-[rgba(9,13,21,.72)] px-2.5 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-copper-2">
+                <Zap className="h-3 w-3" fill="currentColor" strokeWidth={0} />
+                230V
+              </span>
             </div>
-
-            <div className="mt-2 grid grid-cols-3 gap-[10px] border-t border-[var(--line)] pt-[14px] max-[640px]:gap-[6px]">
+            <div className="grid grid-cols-3 gap-[10px] border-t border-[var(--line)] px-[18px] py-[14px] max-[640px]:gap-[6px]">
               <div>
-                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Voltage</div>
-                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
-                  230 <small className="font-mono text-[10px] font-normal text-muted">V AC</small>
-                </div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Field</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">7 yrs</div>
               </div>
               <div>
-                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Frequency</div>
-                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
-                  50.0 <small className="font-mono text-[10px] font-normal text-muted">Hz</small>
-                </div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Diplomas</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">2</div>
               </div>
               <div>
-                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Status</div>
-                <div className="mt-[3px] font-display text-[18px] font-semibold text-ok">NOMINAL</div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Modules</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">4</div>
               </div>
             </div>
           </div>
