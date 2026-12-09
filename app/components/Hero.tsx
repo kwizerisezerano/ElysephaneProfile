@@ -7,15 +7,14 @@ import { useLanguage } from './LanguageProvider'
 const CIRC = 289.03
 
 const GAUGES = [
-  { pct: 92, label: 'Installation', cy: false },
-  { pct: 88, label: 'Motor Control', cy: false },
-  { pct: 85, label: 'Automation', cy: true },
+  { val: 5, label: 'Years in Field', cy: false },
+  { val: 2, label: 'Diplomas', cy: false },
+  { val: 4, label: 'Modules Taught', cy: true },
 ] as const
 
 const META = [
   { k: 'Location', v: 'Rwanda' },
   { k: 'Diploma', v: 'Mechatronics Tech.' },
-  { k: 'Availability', v: 'Open to projects' },
 ] as const
 
 const SOCIALS = [
@@ -54,7 +53,7 @@ export default function Hero() {
 
   useEffect(() => {
     if (!inView) return
-    const target = GAUGES.map((g) => g.pct)
+    const target = GAUGES.map((g) => g.val)
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setCounts(target)
       return
@@ -91,7 +90,7 @@ export default function Hero() {
               <span className="text-ink">{t('hero.greeting')}</span>
               <span
                 className="block text-transparent"
-                style={{ WebkitTextStroke: '1.4px rgba(238,243,251,.55)' } as CSSProperties}
+                style={{ WebkitTextStroke: '1.4px rgb(var(--c-ink) / 0.55)' } as CSSProperties}
               >
                 {t('hero.surname')}
               </span>
@@ -159,7 +158,7 @@ export default function Hero() {
             className="instrument panel brk reveal in min-w-0 px-[18px] pt-[18px] pb-5"
             style={{ '--d': '120ms' } as CSSProperties}
             role="img"
-            aria-label="Instrument panel showing core competency gauges and a live power-bus trace"
+            aria-label="Instrument panel showing key career facts and a live power-bus trace"
           >
             <div className="mb-4 flex items-center justify-between border-b border-[var(--line)] pb-[14px] font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
               <span className="flex items-center gap-2 text-ink">
@@ -181,7 +180,7 @@ export default function Hero() {
                     viewBox="0 0 120 120"
                     style={{
                       '--circ': CIRC,
-                      '--off': (CIRC * (1 - g.pct / 100)).toFixed(2),
+                      '--off': (CIRC * (1 - Math.min(100, g.val * 20) / 100)).toFixed(2),
                     } as CSSProperties}
                   >
                     <circle className="g-track" cx="60" cy="60" r="46" />
@@ -189,7 +188,6 @@ export default function Hero() {
                   </svg>
                   <div className="-mt-[6px] font-display text-[20px] font-semibold tracking-[0.02em] text-ink">
                     {counts[i]}
-                    <small className={`text-[13px] ${g.cy ? 'text-electric' : 'text-copper-2'}`}>%</small>
                   </div>
                   <div className="mt-[5px] font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted">
                     {g.label}

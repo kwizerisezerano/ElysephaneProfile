@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Home",
-    "home_name": "ELYSEPHANE",
+    "home_name": "MFITIMANA ELYSEPHANE",
     "about": "About",
     "skills": "Skills",
     "services": "Services",
@@ -27,7 +27,7 @@
     "description2": "In industrial work, I control electric motors using star-delta, direct-on-line and forward/reverse methods, and I operate and maintain electric generators and transformers. I also use engineering software including FluidSIM, MATLAB, SOLIDWORKS and TIA Portal. Alongside technical work, I have experience as a teacher.",
     "stats": {
       "years": {
-        "value": "6+",
+        "value": "7",
         "label": "Years Experience"
       },
       "projects": {
@@ -35,8 +35,8 @@
         "label": "Diplomas Earned"
       },
       "taught": {
-        "value": "1",
-        "label": "Year Teaching"
+        "value": "4",
+        "label": "Modules Taught"
       }
     },
     "highlights": {
@@ -73,8 +73,8 @@
     "job_titles": [
       "Electrical Technician",
       "Mechatronics Technician",
-      "Electrical Installer",
-      "Automation Technician"
+      "Teacher",
+      "Technical Trainer"
     ],
     "top_skills_list": [
       "Electrical Installation",
@@ -314,6 +314,6 @@
     "connect_desc": "Have an electrical or mechatronics project in mind? Let's discuss how we can work together.",
     "get_in_touch": "Get in Touch",
     "back_to_top": "Back to top",
-    "copyright": "© {year} MFITIMANA ELYSEPHANE. Made with Heart and code."
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Made with dedication."
   }
 }

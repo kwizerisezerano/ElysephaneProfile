@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Accueil",
-    "home_name": "ELYSEPHANE",
+    "home_name": "MFITIMANA ELYSEPHANE",
     "about": "À propos",
     "skills": "Compétences",
     "services": "Services",
@@ -27,16 +27,16 @@
     "description2": "Dans le domaine industriel, je commande les moteurs électriques à l'aide des méthodes étoile-triangle, Direct-On-Line et avant/arrière, et j'exploite et assure la maintenance des générateurs et des transformateurs électriques. J'utilise également des logiciels d'ingénierie tels que FluidSIM, MATLAB, SOLIDWORKS et TIA Portal. En parallèle du travail technique, j'ai de l'expérience dans l'enseignement.",
     "stats": {
       "years": {
-        "value": "6+",
-        "label": "Années d'expérience"
+        "value": "7",
+        "label": "Ans d’expérience"
       },
       "projects": {
         "value": "2",
         "label": "Diplômes obtenus"
       },
       "taught": {
-        "value": "1",
-        "label": "Année d'enseignement"
+        "value": "4",
+        "label": "Modules enseignés"
       }
     },
     "highlights": {
@@ -71,10 +71,10 @@
       "mobile": "Systèmes électriques"
     },
     "job_titles": [
-      "Technicien en électricité",
+      "Technicien électricien",
       "Technicien en mécatronique",
-      "Installateur électrique",
-      "Technicien en automatisation"
+      "Enseignant",
+      "Formateur technique"
     ],
     "top_skills_list": [
       "Installation électrique",
@@ -314,6 +314,6 @@
     "connect_desc": "Vous avez un projet d'électricité ou de mécatronique en tête ? Discutons de la façon dont nous pouvons travailler ensemble.",
     "get_in_touch": "Me contacter",
     "back_to_top": "Retour en haut",
-    "copyright": "© {year} MFITIMANA ELYSEPHANE. Fait avec cœur et code."
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Fait avec dévouement."
   }
 }

@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Inicio",
-    "home_name": "ELYSEPHANE",
+    "home_name": "MFITIMANA ELYSEPHANE",
     "about": "Acerca de",
     "skills": "Habilidades",
     "services": "Servicios",
@@ -27,7 +27,7 @@
     "description2": "En el trabajo industrial, controlo motores eléctricos mediante los métodos star-delta, direct-on-line y marcha/retroceso, y opero y mantengo generadores y transformadores eléctricos. También utilizo software de ingeniería, incluidos FluidSIM, MATLAB, SOLIDWORKS y TIA Portal. Además del trabajo técnico, tengo experiencia como profesor.",
     "stats": {
       "years": {
-        "value": "6+",
+        "value": "7",
         "label": "Años de experiencia"
       },
       "projects": {
@@ -35,8 +35,8 @@
         "label": "Diplomas obtenidos"
       },
       "taught": {
-        "value": "1",
-        "label": "Año de docencia"
+        "value": "4",
+        "label": "Módulos impartidos"
       }
     },
     "highlights": {
@@ -71,10 +71,10 @@
       "mobile": "Sistemas Eléctricos"
     },
     "job_titles": [
-      "Técnico Eléctrico",
-      "Técnico en Mecatrónica",
-      "Instalador Eléctrico",
-      "Técnico de Automatización"
+      "Técnico electricista",
+      "Técnico en mecatrónica",
+      "Profesor",
+      "Instructor técnico"
     ],
     "top_skills_list": [
       "Instalación Eléctrica",
@@ -314,6 +314,6 @@
     "connect_desc": "¿Tienes un proyecto eléctrico o de mecatrónica en mente? Hablemos sobre cómo podemos trabajar juntos.",
     "get_in_touch": "Ponerse en Contacto",
     "back_to_top": "Volver arriba",
-    "copyright": "© {year} MFITIMANA ELYSEPHANE. Hecho con corazón y código."
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Hecho con dedicación."
   }
 }

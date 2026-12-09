@@ -112,14 +112,6 @@ export default function Navigation() {
                 </span>
               </Link>
 
-              <span
-                className="flex items-center gap-[7px] whitespace-nowrap rounded-[30px] border border-[var(--line)] px-[10px] py-[6px] font-mono text-[10px] uppercase tracking-[0.14em] text-muted"
-                aria-label="Availability status: online"
-              >
-                <span className="w-[7px] h-[7px] rounded-full bg-ok animate-pulse" aria-hidden="true" />
-                ONLINE
-              </span>
-
               <span className="h-6 w-px bg-[var(--line)] shrink-0" aria-hidden="true" />
 
               <div className="shrink-0">

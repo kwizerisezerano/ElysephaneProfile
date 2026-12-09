@@ -1,7 +1,7 @@
 {
   "navigation": {
     "home": "Nyumbani",
-    "home_name": "ELYSEPHANE",
+    "home_name": "MFITIMANA ELYSEPHANE",
     "about": "Kuhusu",
     "skills": "Ujuzi",
     "services": "Huduma",
@@ -27,16 +27,16 @@
     "description2": "Kazi za viwandani, ninadhibiti injini za umeme kwa kutumia mbinu za star-delta, direct-on-line na mbele/nyuma, na kuendesha na kutunza jenereta na transfoma za umeme. Pia natumia programu za uhandisi kama FluidSIM, MATLAB, SOLIDWORKS na TIA Portal. Nje ya kazi za kiufundi, nina uzoefu wa kufundisha.",
     "stats": {
       "years": {
-        "value": "6+",
+        "value": "7",
         "label": "Miaka ya Uzoefu"
       },
       "projects": {
         "value": "2",
-        "label": "Diploma Zilizopatikana"
+        "label": "Vyeti Vilivyopatikana"
       },
       "taught": {
-        "value": "1",
-        "label": "Mwaka wa Kufundisha"
+        "value": "4",
+        "label": "Masomo Yaliyofundishwa"
       }
     },
     "highlights": {
@@ -72,9 +72,9 @@
     },
     "job_titles": [
       "Fundi wa Umeme",
-      "Fundi wa Mikmekaniki",
-      "Mfugaji wa Umeme",
-      "Fundi wa Otomatiki"
+      "Fundi wa Mekatroniki",
+      "Mwalimu",
+      "Mafunzo ya Kiufundi"
     ],
     "top_skills_list": [
       "Ufungaji wa Umeme",
@@ -314,6 +314,6 @@
     "connect_desc": "Una mradi wa umeme au mikmekaniki akilini? Wacha tujadili jinsi tunavyoweza kufanya kazi pamoja.",
     "get_in_touch": "Wasiliana Nasi",
     "back_to_top": "Rudi juu",
-    "copyright": "© {year} MFITIMANA ELYSEPHANE. Imetengenezwa kwa Moyo na msimbo."
+    "copyright": "© {year} MFITIMANA ELYSEPHANE. Imetengenezwa kwa kujitolea."
   }
 }
