@@ -15,7 +15,7 @@ export default function Education() {
       location: t('experience.items.ukigali.location'),
       period: t('experience.items.ukigali.period'),
       description: t('experience.items.ukigali.description'),
-      skills: [t('experience.skill_tags.software_engineering'), t('experience.skill_tags.database_systems'), t('experience.skill_tags.network_security')],
+      skills: [t('experience.skill_tags.it_systems'), t('experience.skill_tags.programming'), t('experience.skill_tags.golang'), t('experience.skill_tags.redis')],
     },
     {
       title: t('experience.items.tumba.title'),
@@ -23,7 +23,7 @@ export default function Education() {
       location: t('experience.items.tumba.location'),
       period: t('experience.items.tumba.period'),
       description: t('experience.items.tumba.description'),
-      skills: [t('experience.skill_tags.programming'), t('experience.skill_tags.it_systems'), t('experience.skill_tags.database_management'), t('experience.skill_tags.networking')],
+      skills: [t('experience.skill_tags.software_engineering'), t('experience.skill_tags.database_systems'), t('experience.skill_tags.network_security'), t('experience.skill_tags.postgresql')],
     },
   ]
 
