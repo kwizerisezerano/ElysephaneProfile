@@ -30,32 +30,38 @@ export default function Footer() {
   }
 
   return (
-    <footer id="footer" className="py-12 border-t border-dark-700/50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+    <footer
+      id="footer"
+      className="border-t border-[var(--line)] bg-base-2/60 pt-[clamp(44px,6vw,72px)] pb-[30px] mt-[clamp(20px,4vw,40px)]"
+    >
+      <div className="wrap">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr_1.2fr] gap-[clamp(28px,4vw,54px)]">
           {/* Brand */}
-          <div className="sm:col-span-2 lg:col-span-2">
-            <Link 
+          <div>
+            <Link
               href="/"
-              className="text-2xl font-bold text-white mb-4 block"
+              className="inline-block font-display font-semibold text-[15px] uppercase tracking-[0.14em] leading-none text-ink"
             >
-              {t('navigation.home_name')}
+              {t('hero.greeting')}
             </Link>
-            <p className="text-gray-400 text-sm mb-4 max-w-md">
+            <span className="block text-copper-2 text-[11px] uppercase tracking-[0.24em] mt-0.5">
+              {t('hero.surname')}
+            </span>
+            <p className="text-muted text-[13.5px] mt-4 max-w-[340px]">
               {t('footer.description')}
             </p>
             {/* Social Links */}
-            <div className="flex gap-3">
+            <div className="flex gap-[10px] mt-4">
               {socialLinks.map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
                   target={social.href.startsWith('mailto:') ? '_self' : '_blank'}
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-lg bg-dark-700/50 hover:bg-primary-500/30 flex items-center justify-center text-primary-400 hover:text-primary-300 transition-all duration-200"
                   aria-label={social.label}
+                  className="grid place-items-center w-[38px] h-[38px] rounded-[4px] border border-[var(--line-strong)] text-muted transition-all duration-200 hover:text-copper-2 hover:border-copper hover:bg-copper/[0.08]"
                 >
-                  <social.icon className="w-4 h-4" />
+                  <social.icon className="w-[17px] h-[17px]" />
                 </a>
               ))}
             </div>
@@ -63,13 +69,15 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-white font-semibold mb-4">{t('footer.quick_links')}</h4>
-            <ul className="space-y-2">
+            <h4 className="font-mono text-[10.5px] font-medium uppercase tracking-[0.2em] text-muted mb-[18px]">
+              {t('footer.quick_links')}
+            </h4>
+            <ul className="flex flex-col">
               {footerLinks.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-sm text-gray-400 hover:text-primary-400 transition-colors duration-200"
+                    className="block text-[13.5px] text-ink py-1.5 transition-colors duration-200 hover:text-copper-2"
                   >
                     {link.name}
                   </Link>
@@ -80,34 +88,36 @@ export default function Footer() {
 
           {/* Connect */}
           <div>
-            <h4 className="text-white font-semibold mb-4">{t('footer.connect')}</h4>
-            <p className="text-sm text-gray-400 mb-4">
+            <h4 className="font-mono text-[10.5px] font-medium uppercase tracking-[0.2em] text-muted mb-[18px]">
+              {t('footer.connect')}
+            </h4>
+            <p className="text-[13.5px] text-muted">
               {t('footer.connect_desc')}
             </p>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-sm font-medium rounded-lg transition-colors duration-200"
-            >
+            <Link href="/contact" className="btn btn-amber mt-4 !px-5 !py-3 !text-[11.5px]">
               {t('footer.get_in_touch')}
+              <span className="arw" aria-hidden="true">
+                →
+              </span>
             </Link>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-gray-400 flex items-center gap-1">
+        <div className="flex flex-wrap justify-between items-center gap-[14px] mt-[clamp(34px,4vw,52px)] pt-6 border-t border-[var(--line)]">
+          <p className="flex flex-wrap items-center gap-1 font-mono text-[11px] tracking-[0.06em] text-muted">
             {t('footer.copyright').replace('{year}', currentYear.toString()).split('Heart').map((part, i, arr) => (
               <React.Fragment key={i}>
                 {part}
-                {i < arr.length - 1 && <Heart className="w-4 h-4 text-primary-400 fill-current" />}
+                {i < arr.length - 1 && <Heart className="w-4 h-4 text-copper-2 fill-current" />}
               </React.Fragment>
             ))}
           </p>
-          
+
           {/* Back to Top */}
           <button
             onClick={scrollToTop}
-            className="flex items-center gap-2 text-sm text-gray-400 hover:text-primary-400 transition-colors duration-200"
+            className="inline-flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted border border-[var(--line)] rounded-[3px] px-[12px] py-2 transition-all duration-200 hover:text-copper-2 hover:border-copper"
           >
             {t('footer.back_to_top')}
             <ArrowUp className="w-4 h-4" />

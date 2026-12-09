@@ -1,126 +1,250 @@
 'use client'
 
-import { Mail, ChevronDown, Zap, MessageCircle } from 'lucide-react'
-import { useTheme } from './ThemeProvider'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { Mail, MessageCircle } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
+const CIRC = 289.03
+
+const GAUGES = [
+  { pct: 92, label: 'Installation', cy: false },
+  { pct: 88, label: 'Motor Control', cy: false },
+  { pct: 85, label: 'Automation', cy: true },
+] as const
+
+const META = [
+  { k: 'Location', v: 'Rwanda' },
+  { k: 'Diploma', v: 'Mechatronics Tech.' },
+  { k: 'Availability', v: 'Open to projects' },
+] as const
+
+const SOCIALS = [
+  { icon: Mail, href: 'mailto:elymfite961@gmail.com', label: 'Email' },
+  {
+    icon: MessageCircle,
+    href: 'https://wa.me/250785446472?text=Hi%20ELYSEPHANE%2C%20I%20visited%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.',
+    label: 'WhatsApp',
+  },
+] as const
+
+const BUS_NODES = [8, 68, 148, 232, 312, 392].map((cx, i) => ({ cx, delay: `${i * 0.9}s` }))
+const BUS_RECTS = [56, 136, 220, 300, 380]
+
 export default function Hero() {
-  const { theme } = useTheme()
   const { t } = useLanguage()
-  const isDark = theme === 'dark'
-  const scrollToAbout = () => {
-    const element = document.querySelector('#about')
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+  const clusterRef = useRef<HTMLDivElement>(null)
+  const [inView, setInView] = useState(false)
+  const [counts, setCounts] = useState<number[]>([0, 0, 0])
+
+  useEffect(() => {
+    const el = clusterRef.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true)
+          observer.unobserve(entry.target)
+        }
+      },
+      { threshold: 0.35 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
+    if (!inView) return
+    const target = GAUGES.map((g) => g.pct)
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setCounts(target)
+      return
     }
+    const duration = 1400
+    const start = performance.now()
+    let frame = 0
+    const tick = (now: number) => {
+      const p = Math.min((now - start) / duration, 1)
+      const eased = 1 - Math.pow(1 - p, 3)
+      setCounts(target.map((v) => Math.round(v * eased)))
+      if (p < 1) frame = requestAnimationFrame(tick)
+    }
+    frame = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(frame)
+  }, [inView])
+
+  const scrollTo = (id: string) => {
+    const el = document.querySelector(id)
+    if (el) el.scrollIntoView({ behavior: 'smooth' })
   }
 
   return (
     <section
       id="home"
-      className={`min-h-screen flex items-center justify-center relative overflow-hidden pt-20 ${isDark ? '' : 'bg-gray-50'}`}
+      className="relative overflow-hidden pt-[clamp(120px,16vw,180px)] pb-[clamp(60px,8vw,110px)]"
     >
-      {/* Background Pattern */}
-      <div className={`absolute inset-0 transition-colors duration-300 ${isDark ? 'bg-dark-900' : 'bg-gray-50'}`}>
-        <div className={`absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] ${isDark ? 'from-primary-900/20 via-dark-900 to-dark-900' : 'from-primary-100/50 via-gray-50 to-gray-50'}`} />
-        <div className="absolute inset-0 dot-pattern" style={{
-          backgroundImage: isDark 
-            ? `radial-gradient(circle at 1px 1px, rgba(119, 147, 203, 0.18) 1px, transparent 0)`
-            : `radial-gradient(circle at 1px 1px, rgba(90, 117, 184, 0.12) 1px, transparent 0)`,
-          backgroundSize: '40px 40px'
-        }} />
-      </div>
-
-      {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          {/* Left Column - Text */}
-          <div className="text-center lg:text-left">
-            {/* Badge */}
-            <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 animate-fade-in ${isDark ? 'glass' : 'bg-white border border-gray-200 shadow-sm'}`}>
-              <Zap className="w-4 h-4 text-volt-400" />
-              <span className={`text-sm ${isDark ? 'text-gray-300' : 'text-gray-600'}`}>{t('hero.badge')}</span>
-            </div>
-
-            {/* Name */}
-            <h1 className="text-[clamp(1.6rem,7vw,3.75rem)] font-bold mb-4 animate-slide-up whitespace-nowrap leading-tight">
-              <span className={isDark ? 'text-white' : 'text-gray-900'}>{t('hero.greeting')}</span>{' '}
-              <span className="text-gradient-volt">{t('hero.surname')}</span>
+      <div className="wrap">
+        <div className="grid grid-cols-1 items-center gap-11 min-[980px]:grid-cols-[1.05fr_.95fr] min-[980px]:gap-[clamp(30px,5vw,66px)]">
+          {/* LEFT — identity */}
+          <div className="reveal in min-w-0">
+            <span className="ref">REF: HERO-00 · SHEET 01 / 09</span>
+            <h1 className="mt-[22px] font-display font-bold uppercase leading-[0.92] tracking-[-0.005em] text-[clamp(44px,7.6vw,88px)] max-[640px]:text-[clamp(38px,12vw,58px)]">
+              <span className="text-ink">{t('hero.greeting')}</span>
+              <span
+                className="block text-transparent"
+                style={{ WebkitTextStroke: '1.4px rgba(238,243,251,.55)' } as CSSProperties}
+              >
+                {t('hero.surname')}
+              </span>
             </h1>
-
-            {/* Description */}
-            <p className={`text-base sm:text-lg md:text-xl mb-8 sm:mb-10 max-w-2xl lg:max-w-none animate-slide-up px-2 sm:px-0 ${isDark ? 'text-gray-300' : 'text-gray-600'}`} style={{ animationDelay: '0.2s' }}>
+            <p className="mt-[22px] font-mono uppercase tracking-[0.16em] text-copper-2 text-[clamp(12px,1.5vw,14px)]">
+              {t('hero.badge')}
+            </p>
+            <p className="mt-4 max-w-[560px] text-muted text-[clamp(14.5px,1.55vw,16.5px)]">
               {t('hero.description')}
             </p>
 
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row items-center lg:items-start gap-3 sm:gap-4 mb-8 sm:mb-12 animate-slide-up" style={{ animationDelay: '0.3s' }}>
-              {/* CTA Button - Same style in both modes: primary-500 bg, white text */}
+            <div className="mt-8 flex flex-wrap gap-[13px]">
               <a
                 href="#about"
                 onClick={(e) => {
                   e.preventDefault()
-                  const element = document.querySelector('#about')
-                  if (element) element.scrollIntoView({ behavior: 'smooth' })
+                  scrollTo('#about')
                 }}
-                className="px-6 sm:px-8 py-3 bg-primary-500 hover:bg-primary-600 text-white rounded-lg font-medium transition-all duration-200 hover:scale-105 w-full sm:w-auto text-center shadow-lg shadow-primary-500/25"
+                className="btn btn-amber"
               >
-                {t('hero.cta')}
+                {t('hero.cta')} <span className="arw">→</span>
               </a>
-
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault()
+                  scrollTo('#contact')
+                }}
+                className="btn btn-outline"
+              >
+                {t('navigation.contact')} <span className="arw">→</span>
+              </a>
             </div>
 
-            {/* Social Links */}
-            <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-4 animate-slide-up" style={{ animationDelay: '0.4s' }}>
-              {[
-                { icon: Mail, href: 'mailto:elymfite961@gmail.com', label: 'Email' },
-                { icon: MessageCircle, href: 'https://wa.me/250785446472?text=Hi%20ELYSEPHANE%2C%20I%20visited%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.', label: 'WhatsApp' },
-              ].map((social) => (
+            <div className="mt-[38px] flex flex-wrap gap-x-[30px] gap-y-[14px] border-t border-[var(--line)] pt-6">
+              {META.map((m) => (
+                <div key={m.k}>
+                  <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">{m.k}</span>
+                  <div className="mt-1 font-display text-[17px] font-semibold tracking-[0.02em] text-ink">
+                    {m.v}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 flex items-center gap-3">
+              {SOCIALS.map((s) => (
                 <a
-                  key={social.label}
-                  href={social.href}
-                  target={social.href.startsWith('mailto:') ? '_self' : '_blank'}
+                  key={s.label}
+                  href={s.href}
+                  target={s.href.startsWith('mailto:') ? '_self' : '_blank'}
                   rel="noopener noreferrer"
-                  className={`w-10 h-10 rounded-lg flex items-center justify-center transition-all duration-200 ${
-                    isDark 
-                      ? 'bg-dark-700/50 hover:bg-primary-500/30 text-primary-400 hover:text-primary-300' 
-                      : 'bg-white border border-gray-200 hover:border-primary-500/50 text-primary-600 hover:text-primary-700 shadow-sm'
-                  }`}
-                  aria-label={social.label}
-                 >
-                   <social.icon className="w-4 h-4" />
-                 </a>
+                  aria-label={s.label}
+                  className="flex h-10 w-10 items-center justify-center rounded-[4px] border border-[var(--line-strong)] text-muted transition-colors duration-200 hover:border-copper-2 hover:text-copper-2"
+                >
+                  <s.icon className="h-[18px] w-[18px]" />
+                </a>
               ))}
             </div>
           </div>
 
-          {/* Right Column - Profile Image */}
-          <div className="flex justify-center lg:justify-end order-last lg:order-none mb-8 lg:mb-0">
-            <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
-              {/* Glow Effect */}
-              <div className="absolute inset-0 bg-primary-500/20 rounded-full blur-3xl scale-110" />
-              {/* Image Container */}
-              <div className="relative w-40 h-40 xs:w-44 xs:h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-64 lg:h-64 xl:w-72 xl:h-72 rounded-full overflow-hidden glass border-2 border-primary-500/20">
-                {/* Profile Image */}
-                <img 
-                  src="/profile.png" 
-                  alt={`${t('navigation.home_name')} Profile`}
-                  className="w-full h-full object-cover object-top"
+          {/* RIGHT — instrument cluster */}
+          <div
+            ref={clusterRef}
+            className="instrument panel brk reveal in min-w-0 px-[18px] pt-[18px] pb-5"
+            style={{ '--d': '120ms' } as CSSProperties}
+            role="img"
+            aria-label="Instrument panel showing core competency gauges and a live power-bus trace"
+          >
+            <div className="mb-4 flex items-center justify-between border-b border-[var(--line)] pb-[14px] font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+              <span className="flex items-center gap-2 text-ink">
+                <span
+                  aria-hidden="true"
+                  className="h-[7px] w-[7px] rounded-full bg-electric"
+                  style={{ boxShadow: '0 0 9px rgb(var(--c-electric))' }}
                 />
+                PWR / SIGNAL BUS — CH 01
+              </span>
+              <span>PRI · 50 HZ</span>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3 max-[640px]:gap-[6px]">
+              {GAUGES.map((g, i) => (
+                <div key={g.label} className="text-center">
+                  <svg
+                    className={`gauge${g.cy ? ' cy' : ''}${inView ? ' in' : ''}`}
+                    viewBox="0 0 120 120"
+                    style={{
+                      '--circ': CIRC,
+                      '--off': (CIRC * (1 - g.pct / 100)).toFixed(2),
+                    } as CSSProperties}
+                  >
+                    <circle className="g-track" cx="60" cy="60" r="46" />
+                    <circle className="g-val" cx="60" cy="60" r="46" />
+                  </svg>
+                  <div className="-mt-[6px] font-display text-[20px] font-semibold tracking-[0.02em] text-ink">
+                    {counts[i]}
+                    <small className={`text-[13px] ${g.cy ? 'text-electric' : 'text-copper-2'}`}>%</small>
+                  </div>
+                  <div className="mt-[5px] font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted">
+                    {g.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-[18px] border-t border-[var(--line)] pt-4">
+              <svg viewBox="0 0 480 78" aria-hidden="true" className="block h-16 w-full overflow-visible">
+                <path className="bus-base" d="M8 40 H472" />
+                <path className="bus-trace" d="M8 40 H472" />
+                <g stroke="rgba(53,208,224,.35)" strokeWidth="1.4" fill="none">
+                  <path d="M68 40 V58 M148 40 V58 M232 40 V58 M312 40 V58 M392 40 V58" />
+                </g>
+                <g fill="none" stroke="var(--line-strong)" strokeWidth="1.3">
+                  {BUS_RECTS.map((x) => (
+                    <rect key={x} x={x} y="58" width="24" height="12" rx="1" />
+                  ))}
+                </g>
+                {BUS_NODES.map((n) => (
+                  <circle
+                    key={n.cx}
+                    className="bus-node hot"
+                    cx={n.cx}
+                    cy="40"
+                    r="5"
+                    style={{ animationDelay: n.delay }}
+                  />
+                ))}
+                <circle className="bus-node" cx="472" cy="40" r="5" />
+              </svg>
+            </div>
+
+            <div className="mt-2 grid grid-cols-3 gap-[10px] border-t border-[var(--line)] pt-[14px] max-[640px]:gap-[6px]">
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Voltage</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
+                  230 <small className="font-mono text-[10px] font-normal text-muted">V AC</small>
+                </div>
+              </div>
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Frequency</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ink">
+                  50.0 <small className="font-mono text-[10px] font-normal text-muted">Hz</small>
+                </div>
+              </div>
+              <div>
+                <div className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted">Status</div>
+                <div className="mt-[3px] font-display text-[18px] font-semibold text-ok">NOMINAL</div>
               </div>
             </div>
           </div>
         </div>
       </div>
-
-      {/* Scroll Indicator */}
-      <button
-        onClick={scrollToAbout}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-gray-400 hover:text-primary-400 transition-colors duration-200 animate-pulse-slow"
-        aria-label={t('hero.scroll')}
-      >
-        <ChevronDown className="w-8 h-8" />
-      </button>
     </section>
   )
 }

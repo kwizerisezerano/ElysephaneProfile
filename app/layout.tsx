@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter } from 'next/font/google'
+import { Inter, Oswald, IBM_Plex_Mono } from 'next/font/google'
 import './globals.css'
 import { ThemeProvider } from './components/ThemeProvider'
 import { LanguageProvider } from './components/LanguageProvider'
 import { Analytics } from '@vercel/analytics/react'
 import VisitorTracker from './components/VisitorTracker'
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
+const oswald = Oswald({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-oswald', display: 'swap' })
+const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-plex-mono', display: 'swap' })
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://elysephane-profile.vercel.app'),
@@ -48,8 +50,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="scroll-smooth dark">
-      <body className={inter.className}>
+    <html lang="en" className={`scroll-smooth dark ${oswald.variable} ${plexMono.variable} ${inter.variable}`}>
+      <body className={`${inter.className} font-sans`}>
         <LanguageProvider>
           <ThemeProvider>{children}</ThemeProvider>
         </LanguageProvider>

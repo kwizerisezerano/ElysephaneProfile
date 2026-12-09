@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Briefcase, GraduationCap, MapPin, Building2 } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
 export default function Experience() {
@@ -61,87 +60,73 @@ export default function Experience() {
   }, [])
 
   return (
-    <section
-      id="experience"
-      ref={sectionRef}
-      className="py-20 sm:py-32 relative"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="experience" ref={sectionRef} className="section">
+      <div className="wrap">
         {/* Section Header */}
-        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-            {t('experience.title')}
-          </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-volt-500 mx-auto rounded-full mb-4" />
-          <p className="text-gray-400 max-w-2xl mx-auto">
-            {t('experience.subtitle')}
-          </p>
+        <div className={`sec-head reveal ${isVisible ? 'in' : ''}`}>
+          <span className="ref">REF: EXP-05 · SHEET 06 / 09</span>
+          <h2 className="sec-title">{t('experience.title')}</h2>
+          <p className="sec-sub">{t('experience.subtitle')}</p>
         </div>
 
-        {/* Work & Teaching */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {experiences.map((exp, index) => (
-            <div
-              key={index}
-              className={`glass rounded-xl p-5 sm:p-6 hover:bg-dark-700/50 transition-all duration-700 h-full flex flex-col ${
-                isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-              }`}
-              style={{ transitionDelay: `${index * 100}ms` }}
-            >
-              {/* Header */}
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-8 h-8 rounded-lg bg-primary-500/10 flex items-center justify-center">
-                  {exp.type === 'work' ? (
-                    <Briefcase className="w-4 h-4 text-primary-400" />
-                  ) : (
-                    <GraduationCap className="w-4 h-4 text-primary-400" />
+        {/* Timeline */}
+        <div className="relative pl-[26px] sm:pl-[38px]">
+          {/* copper vertical rail */}
+          <div
+            aria-hidden="true"
+            className="absolute left-[8px] top-[6px] bottom-[6px] w-[2px] bg-[linear-gradient(180deg,rgb(var(--c-copper)),rgba(217,130,43,0.15))]"
+          />
+
+          {experiences.map((exp, index) => {
+            const org = [exp.company, exp.location].filter(Boolean).join(' · ')
+            return (
+              <article
+                key={index}
+                className={`xp relative pb-[clamp(34px,4vw,52px)] last:pb-0 reveal ${isVisible ? 'in' : ''}`}
+                style={{ ['--d' as any]: `${index * 120}ms` }}
+              >
+                {/* node dot */}
+                <span
+                  aria-hidden="true"
+                  className="absolute -left-[25px] sm:-left-[37px] top-[5px] h-4 w-4 rounded-full bg-base border-2 border-copper shadow-[0_0_14px_rgba(217,130,43,0.6)]"
+                />
+
+                {/* head */}
+                <div className="flex flex-wrap items-center gap-3 mb-2.5">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-copper-2 border border-copper/35 px-[9px] py-[5px] rounded-[3px]">
+                    {exp.type === 'work' ? t('experience.types.work') : t('experience.types.teaching')}
+                  </span>
+                  <h3 className="font-display text-[clamp(18px,2.4vw,24px)] tracking-[0.02em]">
+                    {exp.title}
+                  </h3>
+                  {exp.period && (
+                    <span className="font-mono text-[11px] tracking-[0.06em] text-electric">
+                      {exp.period}
+                    </span>
                   )}
                 </div>
-                <span className="text-sm font-medium text-primary-400 uppercase tracking-wider">
-                  {exp.type === 'work' ? t('experience.types.work') : t('experience.types.teaching')}
-                </span>
-              </div>
 
-              {/* Title */}
-              <h4 className="text-lg font-semibold text-white mb-2">{exp.title}</h4>
-
-              {/* Company/Institution */}
-              <div className="flex flex-wrap items-center gap-3 text-sm text-gray-400 mb-3">
-                {exp.company && (
-                  <span className="flex items-center gap-1">
-                    <Building2 className="w-4 h-4" />
-                    {exp.company}
-                  </span>
+                {/* org / location */}
+                {org && (
+                  <div className="font-mono text-[12px] text-muted tracking-[0.04em] mt-[7px]">
+                    {org}
+                  </div>
                 )}
-                {exp.location && (
-                  <span className="flex items-center gap-1">
-                    <MapPin className="w-4 h-4" />
-                    {exp.location}
-                  </span>
-                )}
-                {exp.period && (
-                  <span className="px-2 py-1 text-xs rounded-full bg-primary-500/20 text-primary-300">
-                    {exp.period}
-                  </span>
-                )}
-              </div>
 
-              {/* Description */}
-              <p className="text-gray-300 mb-4 leading-relaxed">{exp.description}</p>
+                {/* description */}
+                <p className="text-muted text-[14.5px] mt-3 max-w-[820px]">{exp.description}</p>
 
-              {/* Skills */}
-              <div className="flex flex-wrap gap-2">
-                {exp.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="px-3 py-1 text-xs rounded-full bg-primary-500/10 text-primary-300 border border-primary-500/20"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
+                {/* skills */}
+                <div className="flex flex-wrap gap-2 mt-4">
+                  {exp.skills.map((skill) => (
+                    <span key={skill} className="chip">
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            )
+          })}
         </div>
       </div>
     </section>

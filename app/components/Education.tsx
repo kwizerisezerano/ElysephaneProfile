@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { GraduationCap, MapPin, Building2 } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
 export default function Education() {
@@ -47,83 +46,52 @@ export default function Education() {
   }, [])
 
   return (
-    <section
-      id="education"
-      ref={sectionRef}
-      className="py-20 sm:py-32 relative"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="education" ref={sectionRef} className="section">
+      <div className="wrap">
         {/* Section Header */}
-        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-            {t('education.title')} <span className="text-gradient">{t('education.title_highlight')}</span>
+        <div className={`sec-head reveal ${isVisible ? 'in' : ''}`}>
+          <span className="ref">REF: EDU-06 · SHEET 07 / 09</span>
+          <h2 className="sec-title">
+            {t('education.title')} <span className="accent">{t('education.title_highlight')}</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-volt-500 mx-auto rounded-full mb-4" />
-          <p className="text-gray-400 max-w-2xl mx-auto">
-            {t('education.subtitle')}
-          </p>
+          <p className="sec-sub">{t('education.subtitle')}</p>
         </div>
 
         {/* Education entries */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {studies.map((exp, index) => (
-            <div
-              key={index}
-              className={`glass rounded-xl p-5 sm:p-6 hover:bg-dark-700/50 transition-all duration-700 h-full flex flex-col ${
-                isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-              }`}
-              style={{ transitionDelay: `${index * 100}ms` }}
-            >
-              {/* Header */}
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-8 h-8 rounded-lg bg-primary-500/10 flex items-center justify-center">
-                  <GraduationCap className="w-4 h-4 text-primary-400" />
-                </div>
-                <span className="text-sm font-medium text-primary-400 uppercase tracking-wider">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-[18px]">
+          {studies.map((exp, index) => {
+            const meta = [exp.location, exp.period].filter(Boolean).join(' · ')
+            return (
+              <article
+                key={index}
+                className={`edu panel brk p-[26px] reveal ${isVisible ? 'in' : ''}`}
+                style={{ ['--d' as any]: `${index * 120}ms` }}
+              >
+                <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-copper-2">
                   {t('experience.types.study')}
                 </span>
-              </div>
-
-              {/* Title */}
-              <h4 className="text-lg font-semibold text-white mb-2">{exp.title}</h4>
-
-              {/* Institution */}
-              <div className="flex flex-wrap items-center gap-3 text-sm text-gray-400 mb-3">
-                <span className="flex items-center gap-1">
-                  <Building2 className="w-4 h-4" />
-                  {exp.company}
-                </span>
-                {exp.location && (
-                  <span className="flex items-center gap-1">
-                    <MapPin className="w-4 h-4" />
-                    {exp.location}
-                  </span>
+                <h3 className="font-display text-[clamp(17px,2.2vw,21px)] mt-3.5 mb-2 tracking-[0.02em]">
+                  {exp.title}
+                </h3>
+                <div className="font-mono text-[12px] text-electric tracking-[0.04em]">{exp.company}</div>
+                {meta && (
+                  <div className="font-mono text-[11px] text-muted mt-1.5 tracking-[0.04em]">{meta}</div>
                 )}
-                {exp.period && (
-                  <span className="px-2 py-1 text-xs rounded-full bg-primary-500/20 text-primary-300">
-                    {exp.period}
-                  </span>
-                )}
-              </div>
-
-              {/* Description */}
-              <p className="text-gray-300 mb-4 leading-relaxed">{exp.description}</p>
-
-              {/* Skills */}
-              <div className="flex flex-wrap gap-2">
-                {exp.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="px-3 py-1 text-xs rounded-full bg-primary-500/10 text-primary-300 border border-primary-500/20"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
+                <p className="text-muted text-[14px] mt-3.5">{exp.description}</p>
+                <div className="flex flex-wrap gap-2 mt-4">
+                  {exp.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="font-mono text-[10px] uppercase tracking-[0.05em] text-muted border border-[var(--line)] px-[9px] py-1 rounded-[30px]"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            )
+          })}
         </div>
-
       </div>
     </section>
   )

@@ -1,11 +1,12 @@
 'use client'
 
 import React, { useEffect, useRef, useState } from 'react'
-import { Zap, GraduationCap, Briefcase, Lightbulb, Users } from 'lucide-react'
+import { Zap, Lightbulb, Users, Briefcase } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 
 export default function About() {
   const [isVisible, setIsVisible] = useState(false)
+  const [counts, setCounts] = useState<number[]>([0, 0, 0])
   const sectionRef = useRef<HTMLElement>(null)
   const { t } = useLanguage()
 
@@ -32,6 +33,12 @@ export default function About() {
     },
   ]
 
+  const stats = [
+    { value: t('about.stats.years.value'), label: t('about.stats.years.label') },
+    { value: t('about.stats.projects.value'), label: t('about.stats.projects.label') },
+    { value: t('about.stats.taught.value'), label: t('about.stats.taught.label') },
+  ]
+
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -50,79 +57,146 @@ export default function About() {
     return () => observer.disconnect()
   }, [])
 
+  // Count-up for the stats wall, driven by the section reveal.
+  useEffect(() => {
+    if (!isVisible) return
+    const targets = [
+      parseInt(t('about.stats.years.value'), 10) || 0,
+      parseInt(t('about.stats.projects.value'), 10) || 0,
+      parseInt(t('about.stats.taught.value'), 10) || 0,
+    ]
+    const reduce =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reduce) {
+      setCounts(targets)
+      return
+    }
+    const duration = 1400
+    let raf = 0
+    let start = 0
+    const step = (ts: number) => {
+      if (!start) start = ts
+      const p = Math.min((ts - start) / duration, 1)
+      const eased = 1 - Math.pow(1 - p, 3)
+      setCounts(targets.map((target) => Math.round(eased * target)))
+      if (p < 1) raf = requestAnimationFrame(step)
+    }
+    raf = requestAnimationFrame(step)
+    return () => cancelAnimationFrame(raf)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isVisible])
+
   return (
-    <section
-      id="about"
-      ref={sectionRef}
-      className="py-20 sm:py-32 relative"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" ref={sectionRef} className="section">
+      <div className="wrap">
         {/* Section Header */}
-        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-            {t('about.title')} <span className="text-gradient">{t('about.title_highlight')}</span>
+        <div className={`sec-head reveal ${isVisible ? 'in' : ''}`}>
+          <span className="ref">REF: ABOUT-01 · SHEET 02 / 09</span>
+          <h2 className="sec-title">
+            {t('about.title')} <span className="accent">{t('about.title_highlight')}</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-volt-500 mx-auto rounded-full" />
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-stretch">
-          {/* About Text */}
-          <div className={`transition-all duration-700 delay-100 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-            <div className="glass rounded-2xl p-8">
-              <p className="text-gray-300 leading-relaxed mb-6">
-                {t('about.subtitle')}
-              </p>
-              <p className="text-gray-300 leading-relaxed mb-6">
-                {t('about.description1').split('star-delta').map((part, i, arr) => (
+        {/* Copy + portrait */}
+        <div className="grid grid-cols-1 items-start gap-9 min-[980px]:grid-cols-[1.15fr_.85fr] min-[980px]:gap-[clamp(30px,5vw,64px)]">
+          <div className={`reveal max-w-[640px] ${isVisible ? 'in' : ''}`}>
+            <p className="mb-5 text-[clamp(14.5px,1.5vw,16.5px)] text-muted">
+              {t('about.subtitle')}
+            </p>
+            <p className="mb-5 text-[clamp(14.5px,1.5vw,16.5px)] text-muted">
+              {t('about.description1')
+                .split('star-delta')
+                .map((part, i, arr) => (
                   <React.Fragment key={i}>
                     {part}
-                    {i < arr.length - 1 && <span className="text-primary-400 font-medium">star-delta</span>}
+                    {i < arr.length - 1 && (
+                      <span className="text-copper-2 font-medium">star-delta</span>
+                    )}
                   </React.Fragment>
                 ))}
-              </p>
-              <p className="text-gray-300 leading-relaxed">
-                {t('about.description2').split('TIA Portal').map((part, i, arr) => (
+            </p>
+            <p className="text-[clamp(14.5px,1.5vw,16.5px)] text-muted">
+              {t('about.description2')
+                .split('TIA Portal')
+                .map((part, i, arr) => (
                   <React.Fragment key={i}>
                     {part}
-                    {i < arr.length - 1 && <span className="text-primary-400 font-medium">TIA Portal</span>}
+                    {i < arr.length - 1 && (
+                      <span className="text-copper-2 font-medium">TIA Portal</span>
+                    )}
                   </React.Fragment>
                 ))}
-              </p>
-            </div>
-
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 mt-8">
-              <div className="glass rounded-xl p-4 text-center">
-                <div className="text-2xl sm:text-3xl font-bold text-primary-400">{t('about.stats.years.value')}</div>
-                <div className="text-xs sm:text-sm text-gray-400 mt-1">{t('about.stats.years.label')}</div>
-              </div>
-              <div className="glass rounded-xl p-4 text-center">
-                <div className="text-2xl sm:text-3xl font-bold text-primary-400">{t('about.stats.projects.value')}</div>
-                <div className="text-xs sm:text-sm text-gray-400 mt-1">{t('about.stats.projects.label')}</div>
-              </div>
-              <div className="glass rounded-xl p-4 text-center">
-                <div className="text-2xl sm:text-3xl font-bold text-primary-400">{t('about.stats.taught.value')}</div>
-                <div className="text-xs sm:text-sm text-gray-400 mt-1">{t('about.stats.taught.label')}</div>
-              </div>
-            </div>
+            </p>
           </div>
 
-          {/* Highlights Grid */}
-          <div className={`grid sm:grid-cols-2 gap-4 h-full transition-all duration-700 delay-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-            {highlights.map((item, index) => (
+          <div
+            className={`reveal relative max-w-[420px] overflow-hidden rounded-[5px] border border-[var(--line)] min-[980px]:max-w-none ${isVisible ? 'in' : ''}`}
+            style={{ ['--d' as any]: '120ms' }}
+          >
+            <img
+              src="/profile.png"
+              alt="Portrait of MFITIMANA ELYSEPHANE, Electrical and Mechatronics Technician"
+              loading="lazy"
+              className="w-full aspect-[4/5] object-cover object-[50%_24%]"
+              style={{ filter: 'grayscale(.35) contrast(1.06) brightness(.92)' }}
+            />
+            <div
+              className="pointer-events-none absolute inset-0"
+              style={{
+                background:
+                  'linear-gradient(180deg,rgba(10,15,24,0) 40%,rgba(10,15,24,.82)),linear-gradient(0deg,rgba(53,208,224,.14),transparent 44%)',
+              }}
+            />
+            <span className="absolute bottom-3 left-3 z-[2] rounded-[3px] border border-[var(--line)] bg-[rgba(9,13,21,.72)] px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-ink">
+              MFITIMANA · ELYSEPHANE
+            </span>
+          </div>
+        </div>
+
+        {/* Stats wall */}
+        <div
+          className={`reveal mt-[clamp(40px,5vw,64px)] grid grid-cols-3 gap-px overflow-hidden rounded-[5px] border border-[var(--line)] max-[640px]:grid-cols-1 ${isVisible ? 'in' : ''}`}
+          style={{ background: 'var(--line)' }}
+        >
+          {stats.map((stat, index) => (
+            <div
+              key={stat.label}
+              className="relative px-[clamp(16px,2.4vw,28px)] py-[clamp(22px,3vw,36px)]"
+              style={{
+                background: 'linear-gradient(180deg, rgb(var(--c-panel)), rgb(var(--c-panel2)))',
+              }}
+            >
               <div
-                key={item.title}
-                className="glass rounded-xl p-6 hover:bg-dark-700/50 transition-all duration-300 group h-full"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="w-12 h-12 rounded-lg bg-primary-500/10 flex items-center justify-center mb-4 group-hover:bg-primary-500/20 transition-colors duration-300">
-                  <item.icon className="w-6 h-6 text-primary-400" />
-                </div>
-                <h3 className="text-white font-semibold mb-2">{item.title}</h3>
-                <p className="text-sm text-gray-400">{item.description}</p>
+                className="absolute left-0 top-0 h-0.5 w-full opacity-50"
+                style={{ background: 'linear-gradient(90deg, rgb(var(--c-copper)), transparent)' }}
+              />
+              <div className="font-display font-bold leading-[0.9] text-ink text-[clamp(40px,6vw,72px)]">
+                {counts[index]}
+                <span className="text-copper-2">{stat.value.replace(/[0-9]/g, '')}</span>
               </div>
-            ))}
-          </div>
+              <div className="mt-3.5 font-mono text-[10.5px] uppercase tracking-[0.18em] text-muted">
+                {stat.label}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Highlights */}
+        <div className="mt-4 grid grid-cols-1 gap-4 min-[640px]:grid-cols-2 min-[980px]:grid-cols-4">
+          {highlights.map((item, index) => (
+            <article
+              key={item.title}
+              className={`panel brk reveal p-5 ${isVisible ? 'in' : ''}`}
+              style={{ ['--d' as any]: `${index * 90}ms` }}
+            >
+              <div className="mb-4 grid h-[38px] w-[38px] place-items-center rounded-[4px] border border-[var(--line-strong)] text-copper-2">
+                <item.icon className="h-[19px] w-[19px]" />
+              </div>
+              <h3 className="mb-2 text-[15.5px] tracking-[0.03em]">{item.title}</h3>
+              <p className="text-[13px] leading-[1.55] text-muted">{item.description}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>

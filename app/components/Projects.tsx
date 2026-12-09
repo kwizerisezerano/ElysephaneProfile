@@ -1,9 +1,7 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { ArrowUpRight, Star, Store, BarChart3 } from 'lucide-react'
-import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
 
 interface Project {
@@ -14,15 +12,13 @@ interface Project {
   image: string
   tags: string[]
   link: string
-  github?: string
   featured: boolean
 }
 
 export default function Projects() {
-  const [hoveredId, setHoveredId] = useState<number | null>(null)
-  const { theme } = useTheme()
+  const [isVisible, setIsVisible] = useState(false)
+  const sectionRef = useRef<HTMLElement>(null)
   const { t } = useLanguage()
-  const isDark = theme === 'dark'
 
   const projects: Project[] = [
     {
@@ -107,122 +103,106 @@ export default function Projects() {
     }
   ]
 
-  const featuredProjects = projects.filter(p => p.featured)
-  const otherProjects = projects.filter(p => !p.featured)
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true)
+          observer.unobserve(entry.target)
+        }
+      },
+      { threshold: 0.1 }
+    )
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current)
+    }
+
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <section id="projects" className={`py-20 ${isDark ? 'bg-dark-900' : 'bg-gray-50'}`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="projects" ref={sectionRef} className="section">
+      <div className="wrap">
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <h2 className={`text-3xl sm:text-4xl font-bold mb-4 ${isDark ? 'text-white' : 'text-gray-900'}`}>
-            {t('navigation.projects')}
+        <div className={`sec-head reveal ${isVisible ? 'in' : ''}`}>
+          <span className="ref">REF: PRJ-06 · SHEET 07 / 09</span>
+          <h2 className="sec-title">
+            {t('navigation.projects')} <span className="accent">{t('projects.featured_badge')}</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-volt-500 mx-auto rounded-full mb-4" />
-          <p className={`max-w-2xl mx-auto ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-            {t('services.subtitle')}
-          </p>
+          <p className="sec-sub">{t('services.subtitle')}</p>
         </div>
 
-        {/* Featured Projects Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-          {featuredProjects.map((project) => (
-            <div
+        {/* Projects Grid */}
+        <div className="grid grid-cols-1 gap-5 min-[760px]:grid-cols-2">
+          {projects.map((project, index) => (
+            <article
               key={project.id}
-              className={`group relative overflow-hidden border transition-all duration-300 ${isDark ? 'bg-dark-800 border-dark-700 hover:border-primary-500/50' : 'bg-white border-gray-200 hover:border-primary-500/50 shadow-lg'}`}
-              onMouseEnter={() => setHoveredId(project.id)}
-              onMouseLeave={() => setHoveredId(null)}
+              className={`proj panel brk reveal flex flex-col overflow-hidden ${isVisible ? 'in' : ''}`}
+              style={{ ['--d' as any]: `${(index % 2) * 90}ms` }}
             >
-              {/* Project Image */}
-              <div className={`relative min-h-[200px] max-h-[300px] overflow-hidden ${isDark ? 'bg-dark-800' : 'bg-gray-100'}`}>
-                {/* Project Image or Video */}
+              {/* Media */}
+              <div className="relative border-b border-[var(--line)] bg-[rgb(var(--c-panel2))]">
+                <span className="absolute left-3 top-3 z-10 font-mono text-[10px] uppercase tracking-[0.16em] text-electric bg-[rgb(var(--c-bg)/0.75)] border border-[var(--line-strong)] px-2 py-1 rounded-[3px]">
+                  PRJ-{String(index + 1).padStart(2, '0')}
+                </span>
                 {/\.(mp4|webm|mov)$/i.test(project.image) ? (
                   <video
                     src={project.image}
                     controls
                     preload="metadata"
-                    className="w-full h-auto max-h-[300px] object-contain mx-auto group-hover:scale-105 transition-transform duration-500"
+                    className="block h-auto max-h-[280px] w-full object-contain"
                   />
                 ) : (
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-auto max-h-[300px] object-contain mx-auto group-hover:scale-105 transition-transform duration-500"
-                  onError={(e) => {
-                    // Fallback to gradient if image fails to load
-                    const target = e.currentTarget;
-                    target.style.display = 'none';
-                    const parent = target.parentElement;
-                    if (parent) {
-                      const fallback = parent.querySelector('.image-fallback');
-                      if (fallback) fallback.classList.remove('hidden');
-                    }
-                  }}
-                />
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="block h-auto max-h-[280px] w-full object-contain"
+                    onError={(e) => {
+                      const target = e.currentTarget
+                      target.style.display = 'none'
+                      const fallback = target.parentElement?.querySelector('.image-fallback')
+                      if (fallback) fallback.classList.remove('hidden')
+                    }}
+                  />
                 )}
-                {/* Fallback Gradient (shown if image fails) */}
-                <div 
-                  className="image-fallback hidden absolute inset-0 w-full h-full flex items-center justify-center"
-                  style={{
-                    background: `linear-gradient(135deg, 
-                      hsl(${150 + project.id * 30}, 60%, 30%) 0%, 
-                      hsl(${180 + project.id * 20}, 50%, 25%) 100%)`
-                  }}
-                >
-                  <div className="text-center">
-                    <div 
-                      className="w-20 h-20 mx-auto rounded-2xl flex items-center justify-center shadow-xl"
-                      style={{
-                        background: `linear-gradient(135deg, 
-                          hsl(${120 + project.id * 40}, 70%, 50%) 0%, 
-                          hsl(${160 + project.id * 30}, 60%, 40%) 100%)`
-                      }}
-                    >
-                      <span className="text-4xl font-bold text-white">
-                        {project.title.charAt(0)}
-                      </span>
-                    </div>
-                  </div>
+                {/* Fallback */}
+                <div className="image-fallback hidden absolute inset-0 flex items-center justify-center">
+                  <span className="font-display text-6xl font-bold text-[rgb(var(--c-muted))]">
+                    {project.title.charAt(0)}
+                  </span>
                 </div>
               </div>
 
-              {/* Content */}
-              <div className="p-6 pb-14">
-                <div className="flex items-start justify-between mb-3">
-                  <h3 className={`text-xl font-bold group-hover:text-primary-400 transition-colors ${isDark ? 'text-white' : 'text-gray-900'}`}>
-                    {project.title}
-                  </h3>
-                </div>
-
-                <p className={`text-sm font-medium mb-2 ${isDark ? 'text-primary-400' : 'text-primary-600'}`}>
+              {/* Body */}
+              <div className="flex flex-1 flex-col p-[22px]">
+                <h3 className="font-display text-[clamp(17px,2vw,21px)] tracking-[0.02em] text-ink">
+                  {project.title}
+                </h3>
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.14em] text-copper-2">
                   {project.description}
                 </p>
-
-                <p className={`text-sm leading-relaxed ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
+                <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
                   {project.longDescription}
                 </p>
-              </div>
-              
-              {/* Featured Badge - Bottom Right */}
-              <div className="absolute bottom-4 right-4">
-                <div className="bg-primary-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1">
-                  <Star className="w-3 h-3 text-white" />
-                  {t('projects.featured_badge')}
+                <div className="mt-auto flex flex-wrap gap-2 pt-4">
+                  {project.tags.map((tag) => (
+                    <span key={tag} className="chip">
+                      <span className="tick" aria-hidden="true" />
+                      {tag}
+                    </span>
+                  ))}
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
 
-        {/* CTA Buttons - Same style in both modes: primary-500 bg, white text */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-full bg-primary-500 hover:bg-primary-600 text-white font-medium transition-all duration-300 shadow-lg shadow-primary-500/25"
-          >
-            {t('projects.cta_discuss')}
+        {/* CTA */}
+        <div className={`reveal mt-[clamp(32px,4vw,48px)] text-center ${isVisible ? 'in' : ''}`}>
+          <Link href="/contact" className="btn btn-amber">
+            {t('projects.cta_discuss')} <span className="arw">→</span>
           </Link>
-          
         </div>
       </div>
     </section>

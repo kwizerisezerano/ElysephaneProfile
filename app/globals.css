@@ -3,157 +3,393 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --c-bg: 10 15 24;
+    --c-bg2: 13 20 32;
+    --c-panel: 18 27 43;
+    --c-panel2: 15 24 38;
+    --c-ink: 238 243 251;
+    --c-muted: 147 164 189;
+    --c-copper: 217 130 43;
+    --c-copper2: 240 165 66;
+    --c-electric: 53 208 224;
+    --c-hazard: 255 212 0;
+    --line: rgba(255, 255, 255, 0.09);
+    --line-strong: rgba(255, 255, 255, 0.16);
+  }
+
+  html.light {
+    --c-bg: 243 245 249;
+    --c-bg2: 233 238 245;
+    --c-panel: 255 255 255;
+    --c-panel2: 247 249 253;
+    --c-ink: 15 23 32;
+    --c-muted: 88 104 127;
+    --c-copper: 182 104 32;
+    --c-copper2: 214 127 40;
+    --c-electric: 24 128 142;
+    --c-hazard: 205 168 0;
+    --line: rgba(15, 23, 32, 0.1);
+    --line-strong: rgba(15, 23, 32, 0.18);
+  }
+
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 
   body {
-    @apply bg-dark-900 text-gray-100 antialiased;
+    @apply bg-base text-ink antialiased;
+    font-family: var(--font-inter), system-ui, sans-serif;
+    line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(1200px 720px at 84% -12%, rgb(var(--c-electric) / 0.1), transparent 58%),
+      radial-gradient(1000px 820px at -6% 108%, rgb(var(--c-copper) / 0.09), transparent 55%),
+      linear-gradient(180deg, rgb(var(--c-bg)) 0%, rgb(var(--c-bg2)) 100%);
+    background-attachment: fixed;
   }
 
-  /* Light mode - Professional white theme */
-  html.light body {
-    @apply bg-white text-gray-800;
+  /* schematic grid + vignette overlay */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 46px 46px;
+    -webkit-mask-image: radial-gradient(150% 130% at 50% 0%, #000 52%, transparent 100%);
+    mask-image: radial-gradient(150% 130% at 50% 0%, #000 52%, transparent 100%);
   }
 
-  html.light h1, html.light h2, html.light h3, html.light h4, html.light h5, html.light h6 {
-    @apply text-gray-900;
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(120% 100% at 50% 50%, transparent 62%, rgb(var(--c-bg) / 0.5) 100%);
   }
 
-  /* Text colors for light mode */
-  html.light .text-gray-300,
-  html.light .text-gray-400 {
-    @apply text-gray-600;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-oswald), system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.05;
   }
 
-  html.light .text-primary-400 {
-    color: #485e9c;
+  ::selection {
+    background: rgb(var(--c-copper) / 0.35);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-electric));
+    outline-offset: 3px;
+    border-radius: 3px;
   }
 }
 
-@layer utilities {
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-400 to-primary-600;
+@layer components {
+  /* ---------- layout ---------- */
+  .wrap {
+    @apply relative z-[1] w-full mx-auto max-w-[1200px];
+    padding-left: clamp(18px, 4vw, 44px);
+    padding-right: clamp(18px, 4vw, 44px);
   }
 
-  html.light .text-gradient {
-    @apply bg-gradient-to-r from-primary-600 to-primary-800;
+  .section {
+    padding-top: clamp(96px, 11vw, 128px);
+    padding-bottom: clamp(64px, 9vw, 116px);
+    position: relative;
   }
 
-  .text-gradient-volt {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-400 via-primary-300 to-volt-400;
+  section[id] {
+    scroll-margin-top: 84px;
   }
 
-  html.light .text-gradient-volt {
-    @apply bg-gradient-to-r from-primary-500 to-volt-500;
-  }
-  
-  .glass {
-    @apply bg-dark-800/80 backdrop-blur-lg border border-dark-700/50;
-  }
-
-  html.light .glass {
-    @apply bg-white/90 backdrop-blur-lg border border-gray-200 shadow-md;
+  /* ---------- corner-bracket panel ---------- */
+  .panel {
+    @apply relative rounded-[5px];
+    background: linear-gradient(180deg, rgb(255 255 255 / 0.022), transparent), rgb(var(--c-panel));
+    border: 1px solid var(--line);
   }
 
-  /* Background colors for light mode */
-  html.light .bg-dark-900 {
-    @apply bg-gray-50;
+  .brk::before,
+  .brk::after {
+    content: '';
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    z-index: 3;
+  }
+  .brk::before {
+    top: -1px;
+    left: -1px;
+    border-top: 2px solid rgb(var(--c-copper));
+    border-left: 2px solid rgb(var(--c-copper));
+  }
+  .brk::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 2px solid rgb(var(--c-copper));
+    border-right: 2px solid rgb(var(--c-copper));
   }
 
-  html.light .bg-dark-800 {
-    @apply bg-gray-100;
+  /* ---------- section headings ---------- */
+  .ref {
+    @apply inline-flex items-center gap-[11px] font-mono text-[10.5px] uppercase tracking-[0.24em] text-muted;
+  }
+  .ref::before {
+    content: '';
+    width: 28px;
+    height: 1px;
+    background: rgb(var(--c-copper));
   }
 
-  html.light .border-dark-700 {
-    @apply border-gray-200;
+  .sec-head {
+    @apply mb-[clamp(30px,4.4vw,52px)] max-w-[780px];
+  }
+  .sec-title {
+    @apply font-display font-bold uppercase text-[clamp(30px,4.7vw,56px)] mt-4 tracking-[0.005em];
+  }
+  .sec-title .accent {
+    color: rgb(var(--c-copper2));
+  }
+  .sec-sub {
+    @apply text-muted mt-4 text-[clamp(14.5px,1.5vw,16.5px)] max-w-[640px];
   }
 
-  /* Scrollbar for light mode */
-  html.light ::-webkit-scrollbar-track {
-    background: #f1f5f9;
+  /* ---------- chips ---------- */
+  .chip {
+    @apply inline-flex items-center gap-[7px] font-mono text-[11px] uppercase tracking-[0.06em] text-ink rounded-[30px] px-3 py-[7px];
+    border: 1px solid var(--line-strong);
+    background: rgb(255 255 255 / 0.03);
+  }
+  html.light .chip {
+    background: rgb(var(--c-panel2));
+  }
+  .chip .tick {
+    @apply inline-block w-[6px] h-[6px] rounded-full;
+    background: rgb(var(--c-electric));
+    box-shadow: 0 0 8px rgb(var(--c-electric));
   }
 
-  html.light ::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
+  /* ---------- buttons ---------- */
+  .btn {
+    @apply inline-flex items-center gap-[10px] font-mono font-semibold text-[12.5px] uppercase tracking-[0.08em] px-6 py-[15px] rounded-[4px] cursor-pointer transition-all duration-200;
+    border: 1px solid transparent;
+  }
+  .btn .arw {
+    @apply transition-transform duration-200;
+  }
+  .btn:hover .arw {
+    transform: translateX(4px);
+  }
+  .btn-amber {
+    background: linear-gradient(180deg, rgb(var(--c-copper2)), rgb(var(--c-copper)));
+    color: #15100a;
+    box-shadow: 0 10px 26px -12px rgb(var(--c-copper) / 0.8);
+  }
+  .btn-amber:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px -12px rgb(var(--c-copper) / 0.95);
+  }
+  .btn-outline {
+    background: transparent;
+    border-color: rgb(var(--c-hazard) / 0.55);
+    color: rgb(var(--c-hazard));
+  }
+  .btn-outline:hover {
+    background: rgb(var(--c-hazard) / 0.08);
+    border-color: rgb(var(--c-hazard));
+    transform: translateY(-2px);
+  }
+  .btn-ghost {
+    background: rgb(255 255 255 / 0.04);
+    border-color: var(--line-strong);
+    color: rgb(var(--c-ink));
+  }
+  html.light .btn-ghost {
+    background: rgb(var(--c-panel2));
+  }
+  .btn-ghost:hover {
+    background: rgb(255 255 255 / 0.08);
+    transform: translateY(-2px);
+  }
+  html.light .btn-ghost:hover {
+    background: rgb(15 23 32 / 0.06);
   }
 
-  html.light ::-webkit-scrollbar-thumb:hover {
-    background: #94a3b8;
+  /* ---------- hazard bar ---------- */
+  .hazard {
+    @apply fixed top-0 left-0 right-0 h-[3px] z-[70];
+    background: linear-gradient(90deg, rgb(var(--c-hazard)), #ffb800 40%, rgb(var(--c-hazard)));
+    box-shadow: 0 0 14px rgb(var(--c-hazard) / 0.35);
   }
 
-  /* Hero section light mode */
-  html.light .dark-mode-bg {
-    background: radial-gradient(circle at center, rgba(90, 117, 184, 0.08) 0%, #f8fafc 50%, #f8fafc 100%) !important;
+  /* ---------- gauges ---------- */
+  .gauge {
+    @apply block w-full mx-auto max-w-[118px];
+  }
+  .g-track {
+    fill: none;
+    stroke: rgb(255 255 255 / 0.09);
+    stroke-width: 7;
+  }
+  html.light .g-track {
+    stroke: rgb(15 23 32 / 0.12);
+  }
+  .g-val {
+    fill: none;
+    stroke: rgb(var(--c-copper2));
+    stroke-width: 7;
+    stroke-linecap: round;
+    stroke-dasharray: var(--circ);
+    stroke-dashoffset: var(--circ);
+    transform: rotate(-90deg);
+    transform-origin: 60px 60px;
+    transition: stroke-dashoffset 1.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .gauge.cy .g-val {
+    stroke: rgb(var(--c-electric));
+  }
+  .gauge.in .g-val {
+    stroke-dashoffset: var(--off);
   }
 
-  html.light .dot-pattern {
-    background-image: radial-gradient(circle at 1px 1px, rgba(90, 117, 184, 0.15) 1px, transparent 0) !important;
+  /* ---------- power bus ---------- */
+  .bus-base {
+    stroke: rgba(255, 255, 255, 0.12);
+    stroke-width: 1.4;
+    fill: none;
+  }
+  html.light .bus-base {
+    stroke: rgba(15, 23, 32, 0.15);
+  }
+  .bus-trace {
+    stroke: rgb(var(--c-copper));
+    stroke-width: 1.6;
+    fill: none;
+    stroke-dasharray: 480;
+    stroke-dashoffset: 480;
+    animation: busflow 5.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+  .bus-node {
+    fill: rgb(var(--c-panel));
+    stroke: var(--line-strong);
+    stroke-width: 1.4;
+  }
+  .bus-node.hot {
+    animation: nodeHot 5.4s infinite;
   }
 
-  /* Navigation light mode */
-  html.light nav .text-gray-300 {
-    @apply text-gray-600;
+  /* ---------- skill meters ---------- */
+  .meter-track {
+    @apply h-[7px] rounded-full overflow-hidden relative;
+    background: rgb(255 255 255 / 0.07);
+  }
+  html.light .meter-track {
+    background: rgb(15 23 32 / 0.08);
+  }
+  .meter-fill {
+    @apply h-full rounded-full relative;
+    width: 0;
+    background: linear-gradient(90deg, rgb(var(--c-copper)), rgb(var(--c-copper2)));
+    transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .meter-fill::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 22px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5));
+  }
+  .meter-fill.cy {
+    background: linear-gradient(90deg, #1f9fb0, rgb(var(--c-electric)));
   }
 
-  html.light nav .text-gray-300:hover {
-    color: #485e9c;
+  /* ---------- scroll reveal ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--d, 0ms);
   }
-
-  /* Card hover states for light mode */
-  html.light .hover\:bg-dark-700\/50:hover {
-    @apply bg-gray-100;
+  .reveal.in {
+    opacity: 1;
+    transform: none;
   }
+}
 
-  html.light .group:hover .group-hover\:bg-primary-500\/20 {
-    background-color: rgba(90, 117, 184, 0.15);
+@layer base {
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
   }
+}
 
-  /* Primary green colors for light mode */
-  html.light .text-primary-400,
-  html.light .text-primary-500 {
-    color: #485e9c;
+@keyframes nodeHot {
+  0%,
+  16% {
+    fill: rgb(var(--c-panel));
+    stroke: var(--line-strong);
+    filter: none;
   }
-
-  html.light .text-primary-600 {
-    color: #3b4d80;
+  22% {
+    fill: rgb(var(--c-electric));
+    stroke: rgb(var(--c-electric));
+    filter: drop-shadow(0 0 6px rgb(var(--c-electric)));
   }
-
-  html.light .text-primary-300 {
-    color: #5a75b8;
+  32% {
+    fill: rgb(var(--c-electric));
+    stroke: rgb(var(--c-electric));
+    filter: drop-shadow(0 0 6px rgb(var(--c-electric)));
   }
-
-  /* Better contrast for skill badges in light mode */
-  html.light .bg-primary-500\/10 {
-    background-color: rgba(90, 117, 184, 0.1);
+  46%,
+  100% {
+    fill: rgb(var(--c-panel));
+    stroke: var(--line-strong);
+    filter: none;
   }
+}
 
-  html.light .border-primary-500\/20 {
-    border-color: rgba(90, 117, 184, 0.2);
+@keyframes busflow {
+  0% {
+    stroke-dashoffset: 480;
   }
-
-  /* Footer styling for light mode */
-  html.light .border-dark-700\/50 {
-    border-color: rgba(156, 163, 175, 0.5);
+  55% {
+    stroke-dashoffset: 0;
   }
-
-  html.light .bg-dark-700\/50 {
-    background-color: rgba(243, 244, 246, 0.8);
-  }
-
-  html.light .hover\:bg-primary-500\/20:hover {
-    background-color: rgba(90, 117, 184, 0.15);
-  }
-
-  /* Glass button in light mode */
-  html.light button.glass,
-  html.light .glass button {
-    @apply bg-white border-gray-300 text-gray-700;
-  }
-
-  html.light button.glass:hover,
-  html.light .glass button:hover {
-    @apply bg-gray-50 border-gray-400;
+  100% {
+    stroke-dashoffset: -480;
   }
 }
 
@@ -161,16 +397,13 @@
 ::-webkit-scrollbar {
   width: 8px;
 }
-
 ::-webkit-scrollbar-track {
-  background: #0f172a;
+  background: rgb(var(--c-bg));
 }
-
 ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: rgb(93 107 130);
   border-radius: 4px;
 }
-
 ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
+  background: rgb(var(--c-copper));
 }

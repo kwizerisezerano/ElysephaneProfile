@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <main className="min-h-screen bg-dark-900">
+    <main className="min-h-screen relative z-[1]">
       <Navigation />
       <Projects />
       <Footer />

@@ -1,15 +1,12 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { useTheme } from './ThemeProvider'
 import { useLanguage } from './LanguageProvider'
 
 export default function Skills() {
   const [isVisible, setIsVisible] = useState(false)
   const sectionRef = useRef<HTMLElement>(null)
-  const { theme } = useTheme()
   const { t } = useLanguage()
-  const isDark = theme === 'dark'
 
   const skillCategories = [
     {
@@ -80,82 +77,87 @@ export default function Skills() {
   }, [])
 
   return (
-    <section
-      id="skills"
-      ref={sectionRef}
-      className="py-20 sm:py-32 relative"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="skills" ref={sectionRef} className="section">
+      <div className="wrap">
         {/* Section Header */}
-        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <h2 className={`text-3xl sm:text-4xl font-bold mb-4 ${isDark ? 'text-white' : 'text-gray-900'}`}>
-            {t('skills.title')} <span className="text-gradient">{t('skills.title_highlight')}</span>
+        <div className={`sec-head reveal ${isVisible ? 'in' : ''}`}>
+          <span className="ref">REF: SKILLS-02 · SHEET 03 / 09</span>
+          <h2 className="sec-title">
+            {t('skills.title')} <span className="accent">{t('skills.title_highlight')}</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-volt-500 mx-auto rounded-full mb-4" />
-          <p className={`max-w-2xl mx-auto ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-            {t('skills.subtitle')}
-          </p>
+          <p className="sec-sub">{t('skills.subtitle')}</p>
         </div>
 
-        {/* Job Titles */}
-        <div className={`flex flex-wrap justify-center gap-3 mb-16 transition-all duration-700 delay-100 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+        {/* Job titles */}
+        <div
+          className={`reveal mb-[clamp(32px,4vw,48px)] flex flex-wrap gap-[9px] ${isVisible ? 'in' : ''}`}
+        >
           {jobTitles.map((title) => (
-            <span
-              key={title}
-              className={`px-4 py-2 rounded-full text-sm border transition-colors ${isDark ? 'glass text-primary-300 border-primary-500/20' : 'bg-primary-50 text-primary-600 border-primary-200'}`}
-            >
+            <span key={title} className="chip">
+              <span className="tick" aria-hidden="true" />
               {title}
             </span>
           ))}
         </div>
 
-        {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 gap-6">
-          {skillCategories.map((category, categoryIndex) => (
-            <div
-              key={category.name}
-              className={`rounded-2xl p-6 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'} ${isDark ? 'glass' : 'bg-white border border-gray-200 shadow-sm'}`}
-              style={{ transitionDelay: `${(categoryIndex + 1) * 100}ms` }}
-            >
-              <h3 className={`text-xl font-semibold mb-6 ${isDark ? 'text-white' : 'text-gray-900'}`}>{category.name}</h3>
-              <div className="space-y-4">
+        {/* Skills grid */}
+        <div className="grid grid-cols-1 gap-4 min-[640px]:grid-cols-2 min-[980px]:grid-cols-6">
+          {skillCategories.map((category, index) => {
+            const isCyan = index >= 3
+            const span = index >= 3 ? 'min-[980px]:col-span-3' : 'min-[980px]:col-span-2'
+            return (
+              <article
+                key={category.name}
+                className={`skill-card panel brk reveal px-[22px] pt-6 pb-[26px] ${span} ${isVisible ? 'in' : ''}`}
+                style={{ ['--d' as any]: `${(index % 3) * 80}ms` }}
+              >
+                <h3 className="mb-[18px] flex items-center gap-[10px] border-b border-[var(--line)] pb-[14px] text-[14px] tracking-[0.05em] text-ink">
+                  <span className="font-mono text-[10px] tracking-[0.1em] text-copper-2">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  {category.name}
+                </h3>
                 {category.skills.map((skill) => (
-                  <div key={skill.name}>
-                    <div className="flex justify-between items-center mb-2">
-                      <span className={`text-sm ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>{skill.name}</span>
-                      <span className="text-primary-400 text-sm font-medium">{skill.level}%</span>
+                  <div key={skill.name} className="mb-4 last:mb-0">
+                    <div className="mb-2 flex items-baseline justify-between gap-[10px]">
+                      <span className="text-[13px] font-medium text-ink">{skill.name}</span>
+                      <span
+                        className={`font-mono text-[12px] tracking-[0.04em] ${
+                          isCyan ? 'text-electric' : 'text-copper-2'
+                        }`}
+                      >
+                        {skill.level}%
+                      </span>
                     </div>
-                    <div className={`h-2 rounded-full overflow-hidden ${isDark ? 'bg-dark-700' : 'bg-gray-200'}`}>
+                    <div className="meter-track">
                       <div
-                        className="h-full bg-gradient-to-r from-primary-500 to-volt-500 rounded-full transition-all duration-1000 ease-out"
+                        className={`meter-fill ${isCyan ? 'cy' : ''}`}
                         style={{
                           width: isVisible ? `${skill.level}%` : '0%',
-                          transitionDelay: `${(categoryIndex + 1) * 100 + 200}ms`,
+                          transitionDelay: `${index * 80 + 200}ms`,
                         }}
                       />
                     </div>
                   </div>
                 ))}
-              </div>
-            </div>
-          ))}
+              </article>
+            )
+          })}
         </div>
 
-        {/* Top Skills */}
-        <div className={`mt-16 transition-all duration-700 delay-500 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <h3 className={`text-center text-xl font-semibold mb-8 ${isDark ? 'text-white' : 'text-gray-900'}`}>{t('skills.top_skills')}</h3>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
-            {topSkillsList.map((skill, index) => (
-              <div
-                key={skill}
-                className={`rounded-xl p-5 text-center transition-all duration-300 group ${isDark ? 'glass hover:bg-primary-600/10' : 'bg-white border border-gray-200 hover:bg-primary-50 shadow-sm'}`}
-                style={{ transitionDelay: `${index * 50}ms` }}
-              >
-                <div className={`w-10 h-10 rounded-lg flex items-center justify-center mx-auto mb-3 transition-colors ${isDark ? 'bg-primary-500/20 group-hover:bg-primary-500/30' : 'bg-primary-50 group-hover:bg-primary-100'}`}>
-                  <span className="text-primary-400 font-bold text-lg">{index + 1}</span>
-                </div>
-                <span className={`font-medium ${isDark ? 'text-white' : 'text-gray-900'}`}>{skill}</span>
-              </div>
+        {/* Top skills */}
+        <div
+          className={`topskills reveal mt-[clamp(36px,4.5vw,52px)] border-t border-[var(--line)] pt-[clamp(28px,3.5vw,40px)] ${isVisible ? 'in' : ''}`}
+        >
+          <div className="mb-[18px] font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted">
+            {t('skills.top_skills')}
+          </div>
+          <div className="flex flex-wrap gap-[10px]">
+            {topSkillsList.map((skill) => (
+              <span key={skill} className="chip">
+                <span className="tick" aria-hidden="true" />
+                {skill}
+              </span>
             ))}
           </div>
         </div>

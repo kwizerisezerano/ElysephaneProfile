@@ -2,7 +2,6 @@
 
 import { useLanguage } from './LanguageProvider'
 import { useState, useRef, useEffect } from 'react'
-import { useTheme } from './ThemeProvider'
 
 const languages = [
   { code: 'en', name: 'English', country: 'us' },
@@ -14,8 +13,6 @@ const languages = [
 
 export default function LanguageSwitcher() {
   const { locale, setLocale } = useLanguage()
-  const { theme } = useTheme()
-  const isDark = theme === 'dark'
   const [isOpen, setIsOpen] = useState(false)
   const dropdownRef = useRef<HTMLDivElement>(null)
 
@@ -35,25 +32,21 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`flex items-center gap-2 px-3 py-2 rounded-lg transition-all border ${
-          isDark 
-            ? 'bg-dark-800/50 border-dark-700 hover:border-primary-500/50 text-gray-300 hover:text-white' 
-            : 'bg-white border-gray-200 hover:border-primary-500/50 text-gray-600 hover:text-primary-600 shadow-sm'
-        }`}
+        className="flex items-center gap-2 rounded-[4px] border border-[var(--line)] bg-panel px-2.5 py-2 text-muted transition-colors duration-200 hover:text-ink hover:border-[var(--line-strong)]"
         aria-label="Select Language"
+        aria-haspopup="listbox"
+        aria-expanded={isOpen}
       >
-        <img 
-          src={`https://flagcdn.com/w40/${currentLang.country}.png`} 
+        <img
+          src={`https://flagcdn.com/w40/${currentLang.country}.png`}
           alt=""
           className="w-5 h-3.5 object-cover rounded-sm shadow-sm"
         />
-        <span className="text-sm font-medium uppercase">{currentLang.code}</span>
+        <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink">{currentLang.code}</span>
       </button>
 
       {isOpen && (
-        <div className={`absolute right-0 mt-2 w-48 rounded-xl border shadow-xl z-[60] overflow-hidden animate-in fade-in slide-in-from-top-2 duration-200 ${
-          isDark ? 'bg-dark-800 border-dark-700' : 'bg-white border-gray-200'
-        }`}>
+        <div className="absolute right-0 z-[60] mt-2 w-48 overflow-hidden rounded-[5px] border border-[var(--line)] bg-panel shadow-2xl">
           <div className="py-1">
             {languages.map((lang) => (
               <button
@@ -62,22 +55,20 @@ export default function LanguageSwitcher() {
                   setLocale(lang.code)
                   setIsOpen(false)
                 }}
-                className={`flex items-center gap-3 w-full px-4 py-2 text-sm transition-colors ${
+                className={`flex items-center gap-3 w-full px-4 py-2 text-[13px] transition-colors duration-200 ${
                   locale === lang.code
-                    ? 'bg-primary-500/10 text-primary-400'
-                    : isDark 
-                      ? 'text-gray-400 hover:bg-dark-700 hover:text-white' 
-                      : 'text-gray-600 hover:bg-gray-50 hover:text-primary-600'
+                    ? 'text-copper-2'
+                    : 'text-muted hover:text-ink hover:bg-ink/5'
                 }`}
               >
-                <img 
-                  src={`https://flagcdn.com/w40/${lang.country}.png`} 
+                <img
+                  src={`https://flagcdn.com/w40/${lang.country}.png`}
                   alt=""
                   className="w-5 h-3.5 object-cover rounded-sm shadow-sm"
                 />
                 <span className="flex-1 text-left">{lang.name}</span>
                 {locale === lang.code && (
-                  <div className="w-1.5 h-1.5 rounded-full bg-primary-400" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-copper-2" aria-hidden="true" />
                 )}
               </button>
             ))}
